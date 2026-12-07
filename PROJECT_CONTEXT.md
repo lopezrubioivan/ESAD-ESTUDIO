@@ -7,7 +7,7 @@ Los documentos de referencia se encuentran en la carpeta padre (`../`):
 
 ## Estado actual
 - **FASE 1 (Análisis de documentos y arquitectura)**: COMPLETADA. Ver `docs/FASE1_ANALISIS.md`.
-- **FASE 2 (Generación de 17 simulacros temáticos + 6 generales)**: COMPLETADA (23 simulacros, 920 preguntas test, 46 preguntas de desarrollo con rúbrica y `supabase/seed.sql` validados). Pendiente únicamente sustituir el marcador `[FRAGMENTO AUTORIZADO PENDIENTE DE AÑADIR]` en Tema 10 (*El tragaluz*, PDF sin texto extraíble) y Tema 14 (*La tortuga de Darwin*, archivo en carpeta era un TFM).
+- **FASE 2 (Generación de 17 simulacros temáticos + 6 generales)**: COMPLETADA (23 simulacros, 920 preguntas test, 46 preguntas de desarrollo con rúbrica, todos los fragmentos literales completos y `supabase/seed.sql` validados).
 - **FASE 3 (Desarrollo de la aplicación web)**: COMPLETADA (`src/`, `api/send-notification.js`, `supabase/schema.sql` con RLS y triggers). Pendiente ejecutar `supabase/schema.sql` y `supabase/seed.sql` en el SQL Editor de Supabase y promover la cuenta de la profesora a `admin`.
 - **FASE 4 (Pruebas)**: PENDIENTE.
 - **FASE 5 (Puesta en marcha)**: PENDIENTE.

@@ -2527,7 +2527,28 @@ insert into public.questions (exam_id, position, topic_number, syllabus_ref, sta
 
 insert into public.exams (id, title, description, exam_type, topic_number, is_active, fragment_author, fragment_work, fragment_act_scene, fragment_edition, fragment_text, dev_q1_prompt, dev_q2_prompt, dev_rubric) values (
   'thematic-10', 'Simulacro Temático 10: Antonio Buero Vallejo y El tragaluz', 'El realismo simbólico en la posguerra, tragedia esperanzada, efectos de inmersión, memoria histórica y análisis de El tragaluz.', 'thematic', 10, true,
-  'Antonio Buero Vallejo', 'El tragaluz', 'Pendiente de incorporar fragmento literal autorizado', 'Edición autorizada pendiente de añadir', '[FRAGMENTO AUTORIZADO PENDIENTE DE AÑADIR]',
+  'Antonio Buero Vallejo', 'El tragaluz', 'Parte Primera (en el semisótano: El Padre, Mario y La Madre)', 'Edición digital de El tragaluz (PDF biblioteca)', 'EL PADRE.— (Musita, mientras abre un cajón.) Estos tienen que aguardar en la sala de espera. (Deja los monigotes y revuelve el contenido del cajón, sacando un par de postales.) Recortaré a esta linda señorita. (Canturrea, mientras vuelve a la mesa.) La Rosenda está estupenda. La Vicenta está opulenta... (Se sienta y se dispone a recortar.)
+MARIO.— ¿Por qué la recorta? ¿No está mejor en la postal?
+EL PADRE.— (Sin mirarlo.) Sólo cuando hay mucha gente. Si los recortas entonces, los partes, porque se tapan unos a otros. Pero yo tengo que velar por todos, y, al que puedo, lo salvo.
+MARIO.— ¿De qué?
+EL PADRE.— De la postal. (Recorta. Se abre la puerta de la casa y entra La madre con un paquete. Es una mujer agradable y de aire animoso. Aparenta unos sesenta y cinco años. El padre se interrumpe.) ¿Quién anda en la puerta?
+MARIO.— Es madre.
+...
+MARIO.— Padre.
+EL PADRE.— (Lo mira.) ¿Eh?
+MARIO.— ¿De qué tren habla? ¿De qué sala de espera? Nunca ha hablado de ningún tren...
+EL PADRE.— De ése. (Señala al frente.)
+MARIO.— No hay ningún tren ahí.
+EL PADRE.— Es usted bobo, señorito. ¿No ve la ventanilla?
+...
+LA MADRE.— Las ensaimadas ya no son como las de antes, pero a tu hermano le siguen gustando. Si quisiera quedarse a cenar...
+MARIO.— No lo hará.
+LA MADRE.— Está muy ocupado. Bastante hace ahora con venir él a traernos el sobre cada mes. (Ha ido poniendo las ensaimadas en una bandeja.)
+MARIO.— Habrán despedido al botones. (Ella lo mira, molesta.) ¿Sabes que ya tiene coche?
+...
+EL PADRE.— (Se levanta y va hacia la cómoda.) La linda señorita ya está lista. Pero no sé quién es.
+LA MADRE.— (Ríe.) Pues una linda señorita. ¿No te basta?
+EL PADRE.— (Súbitamente irritado.) ¡No, no basta! (Y abre el cajón bruscamente para dejar el muñeco.)',
   'Analiza el conflicto moral e histórico entre Vicente y Mario en El tragaluz: explica cómo encarnan dos actitudes opuestas ante el pasado de la Guerra Civil, la culpa y la responsabilidad ética en el presente.', 'Examina la poética del realismo simbólico de Antonio Buero Vallejo en El tragaluz: comenta el valor metafórico del tragaluz y del tren, la función metateatral de los investigadores del futuro y la superposición temporal.', '{"q1_max_points": 30, "q1_criteria": ["Identificación del hecho traumático del pasado (Vicente subiendo al tren durante la huida en la Guerra Civil y dejando atrás a la familia, provocando la muerte de su hermana menor) (10 pts).", "Análisis del contraste ético entre Vicente (integración en el sistema, éxito profesional, negación/autojustificación y olvido) y Mario (memoria, conciencia moral, estancamiento) y del papel del padre, la madre y Encarna (12 pts).", "Explicación del final abierto y la ''tragedia esperanzada'' que traslada la pregunta ética al espectador (8 pts)."], "q1_model_answer": "El conflicto central de El tragaluz enfrenta dos actitudes ante la historia reciente de España tras la Guerra Civil: Vicente representa al triunfador integrado que construye su éxito sobre la autojustificación y el olvido de su traición familiar (subir al tren y dejar morir a su hermana pequeña); Mario encarna la memoria crítica y la fidelidad moral, aunque paralizado en el sótano. La confrontación progresiva de la verdad desarma las excusas de Vicente y culmina en un desenlace abierto que interpela éticamente al espectador sobre su propia responsabilidad.", "q2_max_points": 30, "q2_criteria": ["Explicación del realismo simbólico y de la estrategia para sortear la censura franquista mediante un conflicto familiar con lectura histórica (10 pts).", "Interpretación precisa de los símbolos clave: el tragaluz (visión parcial y fragmentaria de la realidad y la historia), el tren (elección decisiva y ruptura) y luz/oscuridad (conocimiento y conciencia) (10 pts).", "Análisis de la estructura compleja: marco metateatral de los investigadores del futuro, superposición de pasado/presente/futuro y efectos de inmersión (10 pts)."], "q2_model_answer": "En El tragaluz (1967), Buero Vallejo fusiona el realismo cotidiano de un sótano humilde con un potente aparato simbólico. El tragaluz —una ventana a ras de suelo que solo muestra piernas y fragmentos de la calle— simboliza la percepción parcial y sesgada de la realidad y del pasado; el tren remite a la elección moral irreversible. La estructura rompe la linealidad simple al superponer pasado, presente y el marco futuro de los Investigadores, quienes observan la acción como un experimento histórico, generando distancia reflexiva sin anular la implicación emocional.", "spelling_penalty": 0.2}'::jsonb
 ) on conflict (id) do update set
   title = excluded.title, description = excluded.description, exam_type = excluded.exam_type,
@@ -3104,7 +3125,30 @@ insert into public.questions (exam_id, position, topic_number, syllabus_ref, sta
 
 insert into public.exams (id, title, description, exam_type, topic_number, is_active, fragment_author, fragment_work, fragment_act_scene, fragment_edition, fragment_text, dev_q1_prompt, dev_q2_prompt, dev_rubric) values (
   'thematic-14', 'Simulacro Temático 14: Juan Mayorga y La tortuga de Darwin', 'Teatro filosófico y de la memoria histórica, influencia de Brecht, manipulación del lenguaje, fábula alegórica y análisis de La tortuga de Darwin.', 'thematic', 14, true,
-  'Juan Mayorga', 'La tortuga de Darwin', 'Pendiente de incorporar fragmento literal autorizado', 'Edición autorizada pendiente de añadir', '[FRAGMENTO AUTORIZADO PENDIENTE DE AÑADIR]',
+  'Juan Mayorga', 'La tortuga de Darwin', 'Escena en casa del Profesor (Harriet, Beti y el Profesor)', 'Edición digital de La tortuga de Darwin (PDF biblioteca)', 'PROFESOR.— Yo como en el despacho, y no duermo en el despacho porque la cama no cabe. Si por mí fuera, toda mi vida la haría en el despacho.
+BETI.— (Sirviendo.) Espero que sean de su gusto, Harriet.
+HARRIET.— Tienen una pinta estupenda, Beti.
+(HARRIET devora sus salchichas. Atrapa una mosca al vuelo y la engulle, ante las miradas de asco de BETI y el PROFESOR. Cae dormida. Silencio.)
+BETI.— ¿Y en qué universidad enseña la señora Harriet?
+PROFESOR.— La señora Harriet no es docente. La señora Harriet es un testigo.
+BETI.— ¿Testigo de qué?
+PROFESOR.— La señora Harriet ha visto mucho. Pero lo más importante es la perspectiva. Ella ha visto la Historia desde abajo. A ras de tierra.
+BETI.— Así que te está contando cosas que ha visto. Desde abajo.
+PROFESOR.— Es un testigo excepcional y quiere un notario excepcional. Está poniendo bajo mi custodia sus valiosos recuerdos.
+BETI.— ¿Y os queda mucho?
+PROFESOR.— Lo que quede, Beti, lo que quede.
+BETI.— Qué piel más rara. Si no tiene pelos.
+(EL PROFESOR zarandea a HARRIET.)
+PROFESOR.— ¿Podemos continuar, Harriet?
+BETI.— Qué sueño más profundo.
+PROFESOR.— (Zarandeándola más fuerte.) ¿Seguimos?
+HARRIET.— (Despertando.) Cuando guste, profesor.
+PROFESOR.— Beti, si nos disculpas.
+(BETI recoge la mesa demorándose todo lo que puede, con las orejas muy abiertas, hasta que el PROFESOR le señala la salida.)
+PROFESOR.— Estamos en suelo francés, el año... ¿En qué año estamos?
+HARRIET.— 1882. Lo recuerdo bien porque... (Se emociona.) Por un periódico tirado en el suelo me entero de que... Allí está él, su foto: ¡Charly! He visto partir a mucha gente, pero lo de Charly me dolió como si se hubiese muerto mi padre...
+PROFESOR.— La acompaño en el sentimiento, Harriet, pero la vida tiene que continuar. Hemos cruzado el Canal buscando el fantasma del comunismo. ¿Lo encontramos?
+HARRIET.— Lo que encuentro es a media Francia queriéndose merendar al capitán Dreyfus, que por ser judío...',
   'Analiza el conflicto ético, histórico y filosófico planteado en La tortuga de Darwin a través de la figura alegórica de Harriet: explica qué representa su memoria de la historia europea y su enfrentamiento con el profesor y el médico.', 'Examina la poética de Juan Mayorga en La tortuga de Darwin (combinación de fábula y reflexión política, economía expresiva, el lenguaje como instrumento de poder y la herencia brechtiana del espectador activo).', '{"q1_max_points": 30, "q1_criteria": ["Identificación del recurso alegórico central: Harriet, la tortuga recogida por Charles Darwin en las Galápagos que ha evolucionado en mujer y ha sido testigo de la violencia europea del siglo XX (10 pts).", "Análisis del conflicto moral e histórico: la memoria viva y crítica frente a la versión oficial manipulada de los libros de historia (el profesor) y la cosificación científica/médica (el doctor) (12 pts).", "Reflexión sobre la idea de progreso, violencia histórica y deshumanización (8 pts)."], "q1_model_answer": "En La tortuga de Darwin (2008), Juan Mayorga utiliza la fábula alegórica de Harriet —una tortuga longeva que ha atravesado los grandes traumas de Europa desde Darwin— para confrontar la historia oficial con la memoria de los testigos y las víctimas. Harriet se enfrenta tanto al profesor de historia, que pretende reducir el pasado a un relato cómodo y manipulable, como al médico, que solo ve en ella un objeto de experimento. El conflicto cuestiona si el supuesto progreso humano ha supuesto una verdadera evolución ética.", "q2_max_points": 30, "q2_criteria": ["Análisis de la mezcla de realismo, fábula fantástica y pensamiento filosófico-político, con humor irónico y densidad conceptual (10 pts).", "Estudio de la concepción del lenguaje en Mayorga como herramienta de poder, ocultamiento o resistencia y del peso de la elipsis y el silencio (10 pts).", "Contextualización en el teatro contemporáneo español (Teatro del Astillero, formación filosófica de Mayorga, influencia de Bertolt Brecht en el espectador crítico y activo) (10 pts)."], "q2_model_answer": "Mayorga construye una escritura depurada, precisa y cargada de subtexto donde la fábula se convierte en laboratorio filosófico. Como en Brecht, la obra exige un espectador activo y crítico que desconfíe de las versiones cerradas de la verdad y analice cómo el lenguaje y la ciencia pueden servir al poder. Lejos del panfleto, La tortuga de Darwin combina humor, paradoja y rigor ético para interrogar la memoria colectiva europea.", "spelling_penalty": 0.2}'::jsonb
 ) on conflict (id) do update set
   title = excluded.title, description = excluded.description, exam_type = excluded.exam_type,
