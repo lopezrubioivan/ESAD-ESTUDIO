@@ -1,0 +1,1270 @@
+[
+  {
+    "id": "thematic-15",
+    "title": "Simulacro Temático 15: Angélica Liddell y El matrimonio Palavrakis",
+    "description": "Teatro posdramático y performativo, Teatro de la Crueldad (Artaud), cuerpo como territorio político, violencia y análisis de El matrimonio Palavrakis.",
+    "exam_type": "thematic",
+    "topic_number": 15,
+    "is_active": true,
+    "fragment_author": "Angélica Liddell",
+    "fragment_work": "El matrimonio Palavrakis",
+    "fragment_act_scene": "Escena: Los señores Palavrakis ensayan para el concurso de baile",
+    "fragment_edition": "Texto digital de El matrimonio Palavrakis (2002)",
+    "fragment_text": "LOS SEÑORES PALAVRAKIS ENSAYAN PARA EL CONCURSO DE BAILE\n\nNARRADORA.— Los señores Palavrakis se presentaban al concurso de baile todos los años. Y todos los años perdían. El primer año que concursaron fue el año en que concibieron a su hijita, la pequeña Chloé. Y esto fue lo que sucedió aquella noche, después de perder el primer concurso.\nELSA.— ¡Quiero que mis hijos sean tan hermosos como los rascacielos de Nueva York!\nMATEO.— ¡Quiero que mis hijos sean tan hermosos como los rascacielos de Nueva York!\n...\nMATEO.— No se puede ir más allá de las tumbas. Estamos en el lugar más remoto de la tierra. ¿Te gusta, te gusta el final del mundo?\nELSA.— Aquí es donde quiero vivir.\nMATEO.— ¡Ganaremos, algún día ganaremos el maldito concurso, bailaremos mejor que nadie, ni siquiera tocaremos el suelo con los pies, volaremos por encima de sus estúpidas cabezas, les clavaremos los tacones en el cráneo! ¡Ganaremos y nos dedicaremos a odiar el mundo!\nMATEO.— ¡Te odio mundo, te odio con todas mis fuerzas! ¡Te odio, mundo chapuza, mugriento, roñoso! ¡Hasta que vomitemos de tanto bailar!\nELSA.— ¡Y mis hijos crecerán tanto que atravesarán las nubes! ¡Nadie volverá a pudrirse en este cementerio! ¡Necesitamos hijos hermosos para vencer a la muerte, para saltar por encima de ella! ¡Quiero que mis hijos sean tan hermosos como los rascacielos de Nueva York!\nNARRADORA.— Y Mateo embarazó a Elsa, y se casaron, y una tormenta de arroz cayó directamente del cielo. Porque al cielo le gusta apostar por el amor cuando los novios no están muy convencidos de la eternidad.\nELSA.— Es tan difícil calcular el agua que necesita el arroz. Cualquier cosa relacionada con el amor y el odio es más fácil, mucho más fácil. Sé que debo amarte y odiarte al mismo tiempo si deseo sobrevivir. Pero esta cuestión del agua y el arroz me llena de ansiedad. Si la ansiedad pudiera crecer sería como dos trenzas inmensas, dos trenzas interminables de color negro, cargadas de chinchetas y de larvas, dos trenzas negras y eternas surgiendo directamente de mi esternón. Todo lenguaje es inútil cuando se trata de decir la verdad. Si me amas coge un puñado de arroz y cómetelo.",
+    "dev_q1_prompt": "Analiza cómo se manifiesta en este fragmento de El matrimonio Palavrakis la desestructuración familiar y emocional, la convivencia extrema de amor y odio, y la obsesión por la belleza, la muerte y el fracaso.",
+    "dev_q2_prompt": "Examina los rasgos formales y estilísticos del pasaje (presencia de la Narradora, mezcla de lirismo y brutalidad, repeticiones obsesivas, imágenes surrealistas y corporales), situando la obra dentro del teatro posdramático y del Teatro de la Crueldad en la dramaturgia de Angélica Liddell.",
+    "dev_rubric": {
+      "q1_max_points": 30,
+      "q1_criteria": [
+        "Identificación de la tensión extrema entre deseo de belleza/trascendencia ('hijos tan hermosos como los rascacielos de Nueva York', 'vencer a la muerte') y degradación/odio ('mundo chapuza, mugriento, roñoso', 'les clavaremos los tacones en el cráneo') (12 pts).",
+        "Análisis de la relación destructiva y ambivalente de Elsa y Mateo ('Sé que debo amarte y odiarte al mismo tiempo si deseo sobrevivir') y de la angustia ante la vida cotidiana y la maternidad (10 pts).",
+        "Conexión con los temas centrales de Liddell: dolor, fracaso, violencia estructural en la familia y crisis de los vínculos afectivos (8 pts)."
+      ],
+      "q1_model_answer": "El fragmento expone la dinámica extrema y destructiva del matrimonio Palavrakis tras perder el concurso de baile. Elsa y Mateo oscilan entre un anhelo desesperado de grandeza y belleza para vencer a la muerte ('hijos tan hermosos como los rascacielos de Nueva York') y un odio visceral hacia un mundo que sienten podrido ('les clavaremos los tacones en el cráneo'). La convivencia paradójica de amor y odio ('debo amarte y odiarte al mismo tiempo') y la ansiedad asfixiante ante lo doméstico ('el agua y el arroz') anticipan la tragedia familiar y la destrucción afectiva.",
+      "q2_max_points": 30,
+      "q2_criteria": [
+        "Análisis de recursos formales posdramáticos: intervención de la Narradora rompiendo la cuarta pared, estructura fragmentaria con títulos de escena, repeticiones obsesivas y ruptura de la linealidad psicológica tradicional (10 pts).",
+        "Estudio del lenguaje híbrido que mezcla lirismo poético, brutalidad verbal e imaginería corporal/surrealista ('dos trenzas negras... cargadas de chinchetas y de larvas... surgiendo directamente de mi esternón') y cuestionamiento del lenguaje ('Todo lenguaje es inútil') (10 pts).",
+        "Contextualización en la poética de Angélica Liddell (1999/2002), el Teatro de la Crueldad de Artaud, el teatro posdramático de Hans-Thies Lehmann y el 'teatro de shock' (10 pts)."
+      ],
+      "q2_model_answer": "Formalmente, el texto rompe con el drama realista clásico: incorpora una Narradora que comenta desde fuera con ironía amarga, encabezamientos escénicos y parlamentos que funcionan como descargas poéticas y emocionales más que como diálogo verosímil. Liddell combina imágenes poéticas y surrealistas extremas ('trenzas cargadas de chinchetas y de larvas' brotando del esternón) con violencia verbal y desprecio hacia el mundo, reflejando la influencia del Teatro de la Crueldad de Artaud y del teatro posdramático teorizado por Lehmann.",
+      "spelling_penalty": 0.2
+    },
+    "questions": [
+      {
+        "position": 1,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.1: Liddell en el teatro contemporáneo",
+        "statement": "¿Cómo definió el dramaturgo Juan Mayorga el teatro radical de Angélica Liddell?",
+        "options": [
+          "Como un 'teatro de shock'.",
+          "Como un 'realismo burgués amable'.",
+          "Como una 'comedia de enredo'.",
+          "Como un 'sainete neoclásico'."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Mayorga definió su teatro como un 'teatro de shock' por su voluntad de confrontación extrema con el espectador.",
+        "explanation_incorrect": "Liddell rechaza la comodidad burguesa y la comedia tradicional."
+      },
+      {
+        "position": 2,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.2: Poética e influencias",
+        "statement": "¿Con qué teórico del teatro del siglo XX y qué corriente contemporánea se vincula directamente la poética de Angélica Liddell?",
+        "options": [
+          "Con el Teatro de la Crueldad de Antonin Artaud y con el teatro posdramático (Hans-Thies Lehmann), la performance y el happening.",
+          "Con la Poética neoclásica de Moratín y el naturalismo de Zola.",
+          "Con la comedia nueva de Lope de Vega.",
+          "Con el teatro épico racionalista de Piscator."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Liddell concibe la escena como experiencia física, ritual y extrema, ligada a Artaud, la performance y el teatro posdramático.",
+        "explanation_incorrect": "Se aleja por completo de la mímesis realista o neoclásica."
+      },
+      {
+        "position": 3,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.2: Lugar del texto",
+        "statement": "En la escena de Angélica Liddell, ¿qué lugar ocupa el texto verbal frente al cuerpo y la acción?",
+        "options": [
+          "El texto deja de ser el centro absoluto y se integra en una composición escénica junto al cuerpo, la voz, la acción directa, la música y la exposición autobiográfica.",
+          "El texto es lo único que importa y los actores permanecen inmóviles.",
+          "Está prohibido pronunciar palabras.",
+          "Sigue estrictamente la métrica octosílaba barroca."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Como práctica posdramática, la presencia corporal, la imagen y la acción física tienen tanta o más fuerza que la palabra.",
+        "explanation_incorrect": "El cuerpo es territorio político y emocional central."
+      },
+      {
+        "position": 4,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.3: El cuerpo en Liddell",
+        "statement": "¿Cómo aparece tratado el cuerpo en la dramaturgia de Angélica Liddell?",
+        "options": [
+          "Expuesto, herido, violentado, erotizado y convertido en territorio político, emocional y sacrificial.",
+          "Oculto bajo convenciones de decoro neoclásico.",
+          "Tratado como una marioneta mecánica sin dolor.",
+          "Ausente de la escena."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El cuerpo expuesto y vulnerable es el vehículo principal de verdad emocional y confrontación ética en Liddell.",
+        "explanation_incorrect": "El cuerpo sufre y se expone de manera directa."
+      },
+      {
+        "position": 5,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.5: Principales obras",
+        "statement": "¿En qué año se estrenó El matrimonio Palavrakis, una de las primeras obras más reconocidas de Angélica Liddell?",
+        "options": [
+          "En 1999.",
+          "En 1967.",
+          "En 1934.",
+          "En 1953."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El matrimonio Palavrakis (estrenada en 1999) anticipa todo el universo radical de su autora.",
+        "explanation_incorrect": "Las otras fechas corresponden a Buero, Lorca y Arrabal."
+      },
+      {
+        "position": 6,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.5: La casa de la fuerza",
+        "statement": "¿Qué obra fundamental de Angélica Liddell (2009) reflexiona sobre la violencia contra las mujeres, el dolor y el cuerpo como espacio político?",
+        "options": [
+          "La casa de la fuerza.",
+          "La malquerida.",
+          "El tragaluz.",
+          "Pared."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La casa de la fuerza (2009) es una de sus creaciones más celebradas internacionalmente (Premio Nacional de Literatura Dramática).",
+        "explanation_incorrect": "Pared es de Itziar Pascual."
+      },
+      {
+        "position": 7,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.5: Obras recientes",
+        "statement": "¿Qué obra de Liddell (2016) reflexiona sobre el terrorismo, la violencia y la representación a partir de los atentados del Bataclan en París?",
+        "options": [
+          "¿Qué haré yo con esta espada?",
+          "Once upon a time in West Asphixia.",
+          "Ping Pang Qiu.",
+          "Y los peces salieron a combatir contra los hombres."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "¿Qué haré yo con esta espada? (2016) aborda los atentados de París desde una dimensión ritual y desgarrada.",
+        "explanation_incorrect": "Las otras son también obras de Liddell sobre otros ejes."
+      },
+      {
+        "position": 8,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Argumento",
+        "statement": "¿Qué presenta El matrimonio Palavrakis?",
+        "options": [
+          "El universo degradado y violento de Elsa y Mateo Palavrakis, marcado por el abuso, la humillación, la crueldad familiar y la destrucción afectiva.",
+          "Una comedia amable sobre un matrimonio feliz en Murcia.",
+          "Una trama lineal de detectives en Madrid.",
+          "Un drama histórico sobre los Reyes Católicos."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La obra expone la imposibilidad de vínculos sanos en un entorno familiar atravesado por el dolor y la violencia.",
+        "explanation_incorrect": "Lejos de ser amable o lineal, es una obra extrema y perturbadora."
+      },
+      {
+        "position": 9,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Estructura",
+        "statement": "¿Cómo está estructurada El matrimonio Palavrakis?",
+        "options": [
+          "De forma fragmentaria y posdramática: escenas discontinuas, monólogos, fragmentos poéticos y acumulación de imágenes más que trama lineal clásica.",
+          "En cinco actos neoclásicos con unidad de tiempo.",
+          "En tres jornadas en verso octosílabo.",
+          "Como un sainete costumbrista."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Se rompe la causalidad dramática tradicional en favor de la acumulación emocional y poética.",
+        "explanation_incorrect": "No respeta la estructura lineal clásica."
+      },
+      {
+        "position": 10,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Personajes",
+        "statement": "¿Cómo funcionan los personajes en El matrimonio Palavrakis frente al realismo psicológico tradicional?",
+        "options": [
+          "Funcionan como cuerpos escénicos, voces emocionales o presencias simbólicas con identidad fragmentada, oscilando entre fragilidad y violencia extrema.",
+          "Como personajes burgueses coherentes y moderados.",
+          "Como tipos cómicos de la commedia dell'arte.",
+          "Como héroes épicos medievales."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El personaje clásico entra en crisis y se convierte en dispositivo de dolor y confesión.",
+        "explanation_incorrect": "No son moderados ni realistas convencionales."
+      },
+      {
+        "position": 11,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Lenguaje y estilo",
+        "statement": "¿Qué mezcla estilística caracteriza el lenguaje de El matrimonio Palavrakis?",
+        "options": [
+          "La convivencia constante entre lirismo poético elevado y brutalidad verbal, obscenidad y violencia extrema.",
+          "La prosa fría, elegante y didáctica de la Ilustración.",
+          "El habla rural costumbrista castellana.",
+          "El silencio absoluto sin texto."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Oscila continuamente entre lo íntimo, lo poético, lo obsceno y lo ritual.",
+        "explanation_incorrect": "No es ni ilustrado ni costumbrista."
+      },
+      {
+        "position": 12,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Espacio y tiempo",
+        "statement": "¿Cómo funcionan el espacio y el tiempo en El matrimonio Palavrakis?",
+        "options": [
+          "El espacio es un territorio emocional opresivo y degradado; el tiempo es ambiguo y fragmentado, subordinado a la intensidad emocional y la repetición del sufrimiento.",
+          "Un salón burgués realista durante diez horas exactas.",
+          "Una plaza de pueblo en 1476.",
+          "Un café madrileño de 1920."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Espacio y tiempo se subjetivizan como proyección del trauma y la destrucción afectiva.",
+        "explanation_incorrect": "Las demás opciones pertenecen a Moratín, Lope y Valle-Inclán."
+      },
+      {
+        "position": 13,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Simbolismo familiar",
+        "statement": "¿Qué simboliza la familia Palavrakis en el plano social?",
+        "options": [
+          "Funciona como metáfora de una sociedad atravesada por dinámicas de dominación, violencia estructural e incomunicación.",
+          "El modelo ideal de felicidad doméstica.",
+          "La armonía entre clases sociales.",
+          "La defensa de la tradición patriarcal."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La destrucción familiar refleja la violencia profunda de las relaciones sociales contemporáneas.",
+        "explanation_incorrect": "Es una visión radicalmente crítica y desoladora."
+      },
+      {
+        "position": 14,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.3: Autobiografía y ficción",
+        "statement": "¿Qué ambigüedad introduce Liddell en sus obras al mezclar autobiografía, confesión y ficción?",
+        "options": [
+          "Difumina la frontera entre experiencia real de la creadora y representación escénica, reforzando la sensación de verdad brutal.",
+          "Convierte sus obras en manuales de historia oficial.",
+          "Impide que el público sienta incomodidad.",
+          "Reproduce la cuarta pared naturalista."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La exposición íntima y confesional convierte la escena en un ritual de verdad.",
+        "explanation_incorrect": "Busca precisamente incomodar y romper la distancia segura."
+      },
+      {
+        "position": 15,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.4: Relación con el espectador",
+        "statement": "¿Qué busca provocar Angélica Liddell en el espectador?",
+        "options": [
+          "Incomodidad, impacto, perturbación y cuestionamiento ético, lejos de la comodidad o identificación sentimental tradicional.",
+          "Risa amable y evasión dominical.",
+          "Adormecimiento pasivo.",
+          "Consuelo moral fácil."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Su teatro interpela brutalmente al público para sacudirlo de la indiferencia.",
+        "explanation_incorrect": "Rechaza el entretenimiento cómodo."
+      },
+      {
+        "position": 16,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: La Narradora",
+        "statement": "¿Qué función cumple la figura de la Narradora al inicio de las escenas de El matrimonio Palavrakis?",
+        "options": [
+          "Introduce distancia irónica y macabra, enmarca los cuadros fragmentarios y rompe la ilusión dramática tradicional.",
+          "Resume las reglas de Aristóteles.",
+          "Es la madre de Elsa que busca casarla por dinero.",
+          "Es un personaje cómico de capa y espada."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La Narradora cuenta los hechos con frialdad irónica ('no sabían que esa misma noche iban a estar muertos'), contrastando con la violencia emocional.",
+        "explanation_incorrect": "Es un recurso narrativo-posdramático."
+      },
+      {
+        "position": 17,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: La infancia",
+        "statement": "¿Cómo aparece representada la infancia en El matrimonio Palavrakis (la infancia de Elsa, de Mateo y su hija Chloé)?",
+        "options": [
+          "Como un territorio traumático de crueldad, abuso, miedo y destrucción, lejos de cualquier idealización inocente.",
+          "Como una etapa idílica y feliz.",
+          "Como una comedia escolar.",
+          "No se menciona la infancia en la obra."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La infancia herida y destruida es uno de los núcleos temáticos más desgarradores de Liddell.",
+        "explanation_incorrect": "Los relatos de infancia (los galgos ahorcados, el padre violento) son clave."
+      },
+      {
+        "position": 18,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.2: Dimensión ritual",
+        "statement": "¿Por qué se compara la escena de Liddell con una ceremonia o ritual sacrificial?",
+        "options": [
+          "Porque emplea repeticiones, exposición corporal extrema, imágenes religiosas y catarsis violenta más cercanas al rito que al entretenimiento.",
+          "Porque reproduce exactamente una misa barroca de Calderón.",
+          "Porque solo se representa en iglesias.",
+          "Porque los actores leen un misal en latín."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Conecta con la idea artaudiana del teatro como ceremonia transformadora y sacrificial.",
+        "explanation_incorrect": "Es un ritual profano y poético contemporáneo."
+      },
+      {
+        "position": 19,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Temas",
+        "statement": "¿Cuál de los siguientes temas NO aparece en El matrimonio Palavrakis?",
+        "options": [
+          "La violencia familiar y la destrucción emocional.",
+          "La imposibilidad de redención y la crueldad.",
+          "El dolor corporal y la incomunicación.",
+          "La defensa ilustrada de la educación moderada en una posada."
+        ],
+        "correct_index": 3,
+        "explanation_correct": "La defensa ilustrada de la educación pertenece a El sí de las niñas de Moratín.",
+        "explanation_incorrect": "Los otros temas definen El matrimonio Palavrakis."
+      },
+      {
+        "position": 20,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Comparación con Pascual",
+        "statement": "¿En qué se diferencia el tratamiento de la violencia en El matrimonio Palavrakis (Liddell) frente a Pared (Itziar Pascual)?",
+        "options": [
+          "Liddell exhibe la violencia de forma extrema, visceral y explícita en lenguaje y cuerpo; Pascual la insinúa desde el fuera de escena, el silencio y lo cotidiano.",
+          "Pascual es más explícita y obscena que Liddell.",
+          "Ninguna aborda la violencia.",
+          "Ambas están escritas en verso barroco."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Son dos formas opuestas de abordar el dolor y la violencia en la dramaturgia española contemporánea.",
+        "explanation_incorrect": "Liddell apuesta por el shock explícito y Pascual por la contención sugerida."
+      },
+      {
+        "position": 21,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.5: Todo el cielo sobre la tierra",
+        "statement": "¿Qué obra de Liddell (2013) aborda el dolor contemporáneo y la cultura mediática bajo el subtítulo El síndrome de Wendy?",
+        "options": [
+          "Todo el cielo sobre la tierra.",
+          "Maldito sea el hombre que confía en el hombre.",
+          "Génesis 6, 6-7.",
+          "El triciclo."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Todo el cielo sobre la tierra (El síndrome de Wendy) (2013) explora la soledad contemporánea y la violencia.",
+        "explanation_incorrect": "El triciclo es de Arrabal."
+      },
+      {
+        "position": 22,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Repetición",
+        "statement": "¿Qué efecto producen las repeticiones obsesivas de frases en el texto de Liddell (como 'Quiero que mis hijos sean tan hermosos como los rascacielos de Nueva York')?",
+        "options": [
+          "Generan ritmo incantatorio, intensidad ritual y sensación de obsesión psíquica sin salida.",
+          "Imitan la comedia de enredo de Tirso.",
+          "Sirven para alargar la obra por falta de ideas.",
+          "Buscan hacer reír como un chiste fácil."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La repetición y acumulación son procedimientos centrales de su escritura poética y performativa.",
+        "explanation_incorrect": "Tienen una clara función rítmica y obsesiva."
+      },
+      {
+        "position": 23,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.4: Crisis del personaje",
+        "statement": "¿Qué significa que en el teatro posdramático de Liddell hay 'crisis del personaje tradicional'?",
+        "options": [
+          "Que el personaje pierde estabilidad psicológica coherente y funciona más como voz poética, cuerpo presente o dispositivo emocional.",
+          "Que los personajes son siempre animales.",
+          "Que solo hay personajes históricos del siglo XVII.",
+          "Que los actores no salen a escena."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Se abandona la psicología cerrada realista para dar paso a la presencia performativa.",
+        "explanation_incorrect": "Los actores están intensamente presentes en escena."
+      },
+      {
+        "position": 24,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Límites del lenguaje",
+        "statement": "¿Qué paradoja expresa Elsa al afirmar en el texto 'Todo lenguaje es inútil cuando se trata de decir la verdad'?",
+        "options": [
+          "La desconfianza contemporánea en la palabra racional para expresar el trauma y el dolor, abriendo paso al gesto físico y al símbolo brutal.",
+          "Que no sabe leer ni escribir.",
+          "Que prefiere hablar en francés.",
+          "Que la obra debería ser un diccionario."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Subraya la insuficiencia del lenguaje convencional y justifica el recurso al cuerpo y a la imagen extrema.",
+        "explanation_incorrect": "Es una reflexión metateatral propia de la crisis posdramática."
+      },
+      {
+        "position": 25,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.1: Ruptura en España",
+        "statement": "¿Qué lugar ocupa Angélica Liddell en el teatro español contemporáneo?",
+        "options": [
+          "Representa una de las rupturas más radicales y una de las voces más internacionales del teatro performativo y posdramático europeo.",
+          "Es la continuadora fiel del realismo burgués de Benavente.",
+          "Es una autora exclusivamente dedicada al teatro infantil.",
+          "Pertenece a la Generación del 27."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Su radicalidad estética la sitúa en la primera línea de la creación escénica europea contemporánea.",
+        "explanation_incorrect": "Su obra rompe con cualquier convencionalismo burgués."
+      },
+      {
+        "position": 26,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Imagen de la montaña",
+        "statement": "¿Qué imagen escénica abre la obra El matrimonio Palavrakis en sus primeras acotaciones?",
+        "options": [
+          "Los señores Palavrakis sobre una montaña de muñecos desmembrados con velas encendidas en la boca.",
+          "Una posada limpia con cuatro puertas numeradas.",
+          "Un jardín neoclásico con fuentes.",
+          "Una taberna madrileña."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La montaña de muñecos desmembrados condensa visualmente la infancia destruida, la muerte y el grotesco.",
+        "explanation_incorrect": "Las demás imágenes corresponden a Moratín y Sastre."
+      },
+      {
+        "position": 27,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Imposibilidad de redención",
+        "statement": "Frente a obras como Don Juan Tenorio donde el amor redime, ¿qué ocurre con el amor en El matrimonio Palavrakis?",
+        "options": [
+          "El amor convive de forma enfermiza con el odio, la agresión y la imposibilidad de redención.",
+          "El amor salva milagrosamente a los protagonistas al final.",
+          "No existe ninguna mención al amor ni al odio.",
+          "Se resuelve con una boda feliz."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Liddell muestra un mundo sin salvación ni consuelo fácil, donde ternura y crueldad se confunden.",
+        "explanation_incorrect": "La imposibilidad de redención es un tema explícito."
+      },
+      {
+        "position": 28,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.2: Influencias performativas",
+        "statement": "¿Qué prácticas artísticas contemporáneas dialogan con el teatro de Liddell además del texto dramático?",
+        "options": [
+          "La performance, el happening, las artes visuales, la danza y la instalación.",
+          "Únicamente la zarzuela.",
+          "El teatro de marionetas del siglo XVII.",
+          "La comedia sentimental del XVIII."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Su escena híbrida integra lenguajes performativos y visuales.",
+        "explanation_incorrect": "Es un teatro multidisciplinar contemporáneo."
+      },
+      {
+        "position": 29,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Fragmentación del discurso",
+        "statement": "¿Qué simboliza la fragmentación del discurso en El matrimonio Palavrakis?",
+        "options": [
+          "La ruptura de la identidad, la imposibilidad de comunicación y la crisis del sujeto contemporáneo.",
+          "La falta de tiempo para corregir el texto.",
+          "El respeto a la unidad de acción clásica.",
+          "La alegría vital de los personajes."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La forma fragmentaria es espejo directo de la quiebra psíquica y social.",
+        "explanation_incorrect": "Responde a una estética consciente."
+      },
+      {
+        "position": 30,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.5: Génesis 6, 6-7",
+        "statement": "¿Qué dimensión destaca en obras recientes de Liddell como Génesis 6, 6-7 (2018)?",
+        "options": [
+          "Una fuerte dimensión ritual y religiosa vinculada al sufrimiento y la destrucción humana.",
+          "Una comedia ligera de enredo amoroso.",
+          "Un drama rural costumbrista.",
+          "Un análisis marxista de una fábrica."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Las referencias bíblicas y sacrificiales son recurrentes en su obra tardía.",
+        "explanation_incorrect": "No es comedia ni drama rural."
+      },
+      {
+        "position": 31,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: El concurso de baile",
+        "statement": "¿Qué función irónica cumple el motivo del 'concurso de baile' en El matrimonio Palavrakis?",
+        "options": [
+          "Contrasta la ilusión grotesca de éxito y triunfo social ('volaremos por encima de sus estúpidas cabezas') con la miseria moral y el fracaso absoluto.",
+          "Convierte la obra en un musical alegre de Broadway.",
+          "Sirve para enseñar pasos de vals clásico.",
+          "No tiene ninguna relevancia."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El baile es a la vez anhelo desesperado de superación y danza macabra del odio.",
+        "explanation_incorrect": "Tiene un fuerte tono grotesco y trágico."
+      },
+      {
+        "position": 32,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.4: Registros lingüísticos",
+        "statement": "¿Qué registros combina la escritura de El matrimonio Palavrakis?",
+        "options": [
+          "Registros cultos y poéticos mezclados con expresiones vulgares, obscenas, confesionales y violentas.",
+          "Únicamente lenguaje administrativo.",
+          "Solo vocabulario infantil ingenuo.",
+          "Exclusivamente prosa neoclásica."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Esa fricción entre belleza lírica y crudeza obscena genera la tensión característica de Liddell.",
+        "explanation_incorrect": "No es administrativo ni neoclásico."
+      },
+      {
+        "position": 33,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Comparación con Benavente",
+        "statement": "Mientras Benavente en La malquerida sugiere las tensiones familiares mediante silencios y decoro, ¿cómo aborda Liddell el ámbito familiar?",
+        "options": [
+          "Desnudando brutalmente la crueldad, el abuso y el odio sin filtros ni contención realista.",
+          "Con mayor contención y elegancia que Benavente.",
+          "Mediante chistes amables de salón.",
+          "Evitando cualquier conflicto familiar."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Liddell lleva la crisis de la familia a la exposición más cruda y posdramática.",
+        "explanation_incorrect": "Es el polo opuesto a la contención benaventina."
+      },
+      {
+        "position": 34,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.2: Hans-Thies Lehmann",
+        "statement": "¿Qué rasgo del teatro posdramático de Lehmann se cumple plenamente en El matrimonio Palavrakis?",
+        "options": [
+          "El predominio de la intensidad y la presencia escénica sobre la narración lineal y la representación realista cerrada.",
+          "La recuperación de las tres unidades de Aristóteles.",
+          "La separación estricta entre tragedia y comedia.",
+          "La cuarta pared cerrada."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La escena funciona como experiencia sensorial y emocional directa.",
+        "explanation_incorrect": "Las demás opciones pertenecen al modelo clásico."
+      },
+      {
+        "position": 35,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Violencia estructural",
+        "statement": "¿Por qué la violencia en El matrimonio Palavrakis no es gratuita?",
+        "options": [
+          "Porque funciona como metáfora y denuncia de las dinámicas de dominación, trauma y deshumanización en la sociedad contemporánea.",
+          "Porque solo busca divertir con sangre falsa.",
+          "Porque es una obra de artes marciales.",
+          "Porque no hay violencia en el texto."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Tiene una profunda carga política, poética y ética de confrontación.",
+        "explanation_incorrect": "La violencia es eje poético y crítico."
+      },
+      {
+        "position": 36,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.5: Maldito sea el hombre...",
+        "statement": "¿Qué obra de Liddell (2010) profundiza en la relación entre violencia, religión y sufrimiento humano?",
+        "options": [
+          "Maldito sea el hombre que confía en el hombre: un proyect d'alphabétisation.",
+          "Ninette y un señor de Murcia.",
+          "El sí de las niñas.",
+          "La dama duende."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Maldito sea el hombre que confía en el hombre (2010) es una de sus piezas más intensas.",
+        "explanation_incorrect": "Las demás pertenecen a Mihura, Moratín y Calderón."
+      },
+      {
+        "position": 37,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: El actor",
+        "statement": "En la concepción escénica de Liddell, ¿qué papel asume el intérprete?",
+        "options": [
+          "Más que un intérprete psicológico convencional, es un creador y cuerpo expuesto que asume un compromiso físico y emocional extremo.",
+          "Un recitador inmóvil de versos.",
+          "Una marioneta sin emoción.",
+          "Un humorista de chistes."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La exposición física y psíquica del actor-creador es central en su poética.",
+        "explanation_incorrect": "Exige una entrega corporal y vocal total."
+      },
+      {
+        "position": 38,
+        "topic_number": 15,
+        "syllabus_ref": "Tema 15.3: Temas centrales",
+        "statement": "¿Qué binomio de sentimientos contradictorios atraviesa El matrimonio Palavrakis?",
+        "options": [
+          "Necesidad de afecto y deseo de destrucción (amor y odio simultáneos).",
+          "Prudencia ilustrada y obediencia filial.",
+          "Honor feudal y lealtad al rey.",
+          "Alegría festiva y optimismo."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Los personajes viven atrapados entre la dependencia afectiva y la agresión mutua.",
+        "explanation_incorrect": "Las demás opciones pertenecen a Moratín o Lope."
+      },
+      {
+        "position": 39,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Valoración",
+        "statement": "¿Qué límites cuestiona El matrimonio Palavrakis según el temario?",
+        "options": [
+          "Los límites entre representación y realidad, cuerpo y lenguaje, violencia y poesía, arte y experiencia personal.",
+          "Los límites geográficos entre Madrid y Murcia.",
+          "Los límites métricos del soneto.",
+          "Los límites horarios de una posada."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Es una obra bisagra que desafía las fronteras estéticas del teatro tradicional.",
+        "explanation_incorrect": "Su radicalidad es estética, corporal y ética."
+      },
+      {
+        "position": 40,
+        "topic_number": 15,
+        "syllabus_ref": "El matrimonio Palavrakis: Síntesis",
+        "statement": "¿Qué resume mejor la aportación de Angélica Liddell y El matrimonio Palavrakis?",
+        "options": [
+          "Una dramaturgia radical y posdramática que convierte el dolor, el cuerpo y la crueldad en materia poética y confrontación ética.",
+          "Una comedia ligera de posguerra.",
+          "Un drama histórico del siglo XV.",
+          "Un ejercicio de realismo costumbrista tradicional."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Liddell cierra el recorrido del programa mostrando la transformación posdramática de la escena española.",
+        "explanation_incorrect": "Es la antítesis del costumbrismo o la comedia ligera."
+      }
+    ]
+  },
+  {
+    "id": "thematic-16",
+    "title": "Simulacro Temático 16: Itziar Pascual y Pared",
+    "description": "Dramaturgias de la memoria y perspectiva de género, violencias invisibles, el fuera de escena, el silencio colectivo y análisis de Pared.",
+    "exam_type": "thematic",
+    "topic_number": 16,
+    "is_active": true,
+    "fragment_author": "Itziar Pascual",
+    "fragment_work": "Pared",
+    "fragment_act_scene": "Primer acto (pág. 36: María Amparo y Mujer)",
+    "fragment_edition": "Edición impresa de Pared (PDF biblioteca)",
+    "fragment_text": "(En el ambiente de MUJER se escucha \"Señora\", de Rocío Jurado).\n\nMARÍA AMPARO.—\nYa estás aquí, le digo, y me pienso, no lo ves que sí.\nSi los paseos que él hace ya sabes donde terminan.\nEn el bar de la esquina, viendo los partidos del Madrid.\nY ahora con las dichosas Olimpiadas todo son deportes.\nDesde que empezaron los Juegos no va ni a por el pan.\nDe ahí vendrá ese dicho, el de pasar olímpicamente.\nCuando le veo me entran ganas de hacer cosas, lo que sea.\nRecoger la ropa y colocarla en los armarios, eso hago.\nSerá que me pone nerviosa este vacío de hace tanto.\nSerá que mi único sitio en esta casa es no estar quieta.\n\nMUJER.—\nEste sería un buen momento para bailar, me digo.\nCon el salón vacío, lo que nunca pude hacer en casa.\nUn baile de despedida, un adiós muchachas, un tango.\nAlgo nostálgico con el sabor de las puertas que se cierran.\nClaro que la música no acompaña mucho para esto.\nLas folklóricas no son lo mío, no les pillo el ritmo.\nLa música siempre entró en esta casa por los tabiques.\nAzúcar Moreno, Camela, Rocío Jurado, Niña Pastori.\nY el bakalao infernal del macarra de hijo, qué tío.\nAhora es tarde, Señora, dice la Jurado, y me quedo quieta.\nLa música y los gritos en la noche entraron siempre.\n(Silencio).\n\nMARÍA AMPARO.—\nQuita esto, me dice, mientras coloco la ropa planchada.\nEn esta casa el que llega le quita la música y el mando al otro.\nY a mí me entran más ganas de correr, de colocarlo todo.",
+    "dev_q1_prompt": "Analiza cómo se manifiesta en este fragmento de Pared la violencia cotidiana e invisible en el ámbito doméstico, el aislamiento emocional de los personajes femeninos y la presencia del otro lado de la pared.",
+    "dev_q2_prompt": "Examina los recursos formales y simbólicos del pasaje (el papel de los tabiques/pared y del fuera de escena sonoro, el discurso contenido y poético, los silencios, la rutina doméstica), situando Pared dentro de la poética de Itziar Pascual y las dramaturgias contemporáneas con perspectiva de género.",
+    "dev_rubric": {
+      "q1_max_points": 30,
+      "q1_criteria": [
+        "Identificación de las formas sutiles de violencia doméstica, soledad y opresión cotidiana: el vacío emocional y la hiperactividad ansiosa de María Amparo ('mi único sitio en esta casa es no estar quieta', 'el que llega le quita la música y el mando al otro') (10 pts).",
+        "Análisis de la vivencia de Mujer: la memoria del encierro y la escucha involuntaria de los vecinos ('La música y los gritos en la noche entraron siempre') (10 pts).",
+        "Conexión con los temas centrales de la obra: violencia de género, miedo, silencio colectivo, normalización del sufrimiento e invisibilización (10 pts)."
+      ],
+      "q1_model_answer": "El fragmento muestra cómo la violencia y el malestar se instalan en la rutina doméstica sin necesidad de estallidos explícitos en escena. María Amparo canaliza su angustia y el vacío afectivo de su matrimonio ordenando compulsivamente la ropa ('mi único sitio en esta casa es no estar quieta'), sometida a pequeñas imposiciones diarias ('le quita la música y el mando al otro'). Paralelamente, Mujer recuerda cómo los sonidos y gritos vecinos atravesaban los tabiques, evidenciando esa frontera permeable entre lo privado y lo público que convierte al vecindario en testigo silencioso del sufrimiento.",
+      "q2_max_points": 30,
+      "q2_criteria": [
+        "Análisis del símbolo de la pared/tabiques y del fuera de escena sonoro (la canción 'Señora' de Rocío Jurado, la música y los gritos nocturnos que penetran el espacio íntimo) (10 pts).",
+        "Estudio del lenguaje contenido, cotidiano y poético a la vez (monólogos paralelos/interiores en versículos rítmicos, juegos cotidianos como 'pasar olímpicamente', uso del silencio) (10 pts).",
+        "Contextualización en Itziar Pascual (2004, dramaturgias de la memoria, perspectiva de género, realismo poético contemporáneo cercano a Mayorga y José Ramón Fernández, evitando el panfleto) (10 pts)."
+      ],
+      "q2_model_answer": "Itziar Pascual construye un discurso contenido, de gran cadencia poética pese a su vocabulario cotidiano ('partidos del Madrid', 'ropa planchada', 'mando'). Los parlamentos de María Amparo y Mujer no son diálogo convencional sino voces paralelas que revelan su mundo interior. La música fuera de escena y los sonidos a través de los tabiques ('La música y los gritos en la noche') dotan a la pared de valor simbólico como frontera entre indiferencia y escucha ética. Escrita en 2004, Pared ejemplifica el realismo poético contemporáneo con perspectiva de género.",
+      "spelling_penalty": 0.2
+    },
+    "questions": [
+      {
+        "position": 1,
+        "topic_number": 16,
+        "syllabus_ref": "Tema 16.1: Itziar Pascual en su contexto",
+        "statement": "¿Con qué líneas teatrales contemporáneas se vincula especialmente la dramaturgia de Itziar Pascual (Madrid, 1967)?",
+        "options": [
+          "Con las dramaturgias de la memoria, la perspectiva de género, el realismo poético y el compromiso ético.",
+          "Con el teatro del absurdo pánico.",
+          "Con la comedia de capa y espada del Siglo de Oro.",
+          "Con el Neoclasicismo ilustrado."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Pascual combina sensibilidad poética, perspectiva de género y visibilización de las violencias cotidianas e invisibles.",
+        "explanation_incorrect": "Su obra se sitúa en la dramaturgia española contemporánea post-transición."
+      },
+      {
+        "position": 2,
+        "topic_number": 16,
+        "syllabus_ref": "Tema 16.1: Labor polifacética",
+        "statement": "Además de dramaturga, ¿qué importante labor ha desarrollado Itziar Pascual en el ámbito teatral?",
+        "options": [
+          "Investigadora, pedagoga, crítica y teórica teatral comprometida con el papel de las mujeres en la escena.",
+          "Empresaria de corrales de comedias.",
+          "Directora de cine mudo.",
+          "Censora oficial."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Pascual une la creación dramática con la docencia, la investigación y la crítica teatral.",
+        "explanation_incorrect": "Es una destacada pedagoga e investigadora teatral."
+      },
+      {
+        "position": 3,
+        "topic_number": 16,
+        "syllabus_ref": "Tema 16.2: Poética de Pascual",
+        "statement": "Frente a formas de teatro político más directas o panfletarias, ¿en qué basa Itziar Pascual su escritura?",
+        "options": [
+          "En la sugerencia, el detalle cotidiano, el silencio, la escucha y la acumulación progresiva de tensión emocional.",
+          "En los gritos y la violencia física explícita sobre el escenario.",
+          "En discursos políticos en verso.",
+          "En chistes de bulevar."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Evita el sensacionalismo y el panfleto para construir el conflicto desde lo íntimo y cotidiano.",
+        "explanation_incorrect": "Su poética se basa en la contención y el subtexto."
+      },
+      {
+        "position": 4,
+        "topic_number": 16,
+        "syllabus_ref": "Tema 16.4: El fuera de escena",
+        "statement": "¿Qué recurso escénico adquiere una importancia fundamental en Pared para abordar la violencia?",
+        "options": [
+          "El fuera de escena: los acontecimientos más violentos rara vez se muestran explícitamente, sino insinuados a través de sonidos, ruidos tras la pared, silencios y reacciones.",
+          "La exhibición sangrienta en primer plano.",
+          "Las batallas con espadas en el escenario.",
+          "La proyección de películas documentales."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Lo que se oye o se intuye al otro lado de la pared vuelve constante y perturbadora la amenaza sin mostrarla.",
+        "explanation_incorrect": "La violencia explícita corresponde más a Liddell o Arrabal."
+      },
+      {
+        "position": 5,
+        "topic_number": 16,
+        "syllabus_ref": "Tema 16.5: Principales obras",
+        "statement": "¿Qué obra de Itziar Pascual (1997) realiza una relectura contemporánea de un mito clásico desde una perspectiva femenina y crítica?",
+        "options": [
+          "Las voces de Penélope.",
+          "Pared.",
+          "Mascando ortigas.",
+          "El domador de sombras."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Las voces de Penélope (1997) reescribe el mito homérico dando voz propia a lo femenino.",
+        "explanation_incorrect": "Las demás son también obras importantes de Pascual sobre otros temas."
+      },
+      {
+        "position": 6,
+        "topic_number": 16,
+        "syllabus_ref": "Tema 16.5: Variaciones sobre Rosa Parks",
+        "statement": "¿Sobre qué reflexiona Itziar Pascual en Variaciones sobre Rosa Parks (2007)?",
+        "options": [
+          "Sobre la resistencia pacífica, la dignidad y la lucha contra la discriminación.",
+          "Sobre la bohemia madrileña.",
+          "Sobre la astrología barroca.",
+          "Sobre un concurso de baile."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Toma la figura histórica de Rosa Parks para reflexionar sobre la dignidad y el compromiso frente a la injusticia.",
+        "explanation_incorrect": "Las demás opciones pertenecen a otros autores."
+      },
+      {
+        "position": 7,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Fecha y argumento",
+        "statement": "¿En qué año se escribió Pared y cuál es su situación dramática central?",
+        "options": [
+          "2004; varias mujeres en un entorno vecinal cotidiano perciben señales de violencia doméstica tras una pared, debatiéndose entre el miedo, el silencio y la dificultad de intervenir.",
+          "1985; unos jóvenes delincuentes beben en una taberna.",
+          "2008; una tortuga recuerda la historia de Europa.",
+          "1999; un matrimonio destruye muñecos."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Pared (2004) aborda la violencia de género y la complicidad del silencio colectivo desde la vida cotidiana.",
+        "explanation_incorrect": "Las demás fechas y argumentos pertenecen a Sastre, Mayorga y Liddell."
+      },
+      {
+        "position": 8,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Símbolo de la pared",
+        "statement": "¿Qué simboliza la 'pared' en la obra de Itziar Pascual?",
+        "options": [
+          "La frontera ambigua entre lo público y lo privado, que separa y oculta la violencia pero convierte al vecindario en testigo indirecto del sufrimiento ajeno.",
+          "Un muro medieval de defensa militar.",
+          "La cuarta pared del realismo stanislavskiano exclusivamente.",
+          "Un decorado neutro sin valor simbólico."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La pared representa el límite físico y moral tras el cual la violencia queda protegida por la indiferencia o el miedo.",
+        "explanation_incorrect": "Es el símbolo estructural que da título y sentido a la pieza."
+      },
+      {
+        "position": 9,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Personajes",
+        "statement": "¿Cómo están construidas las protagonistas de Pared?",
+        "options": [
+          "Como mujeres corrientes vinculadas al entorno vecinal y doméstico, marcadas por la vulnerabilidad, la empatía, el miedo o la impotencia.",
+          "Como heroínas épicas guerreras.",
+          "Como caricaturas grotescas.",
+          "Como figuras alegóricas medievales."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Encarnan distintas reacciones humanas y sociales (miedo, negación, deseo de ayuda) frente al sufrimiento cercano.",
+        "explanation_incorrect": "Su fuerza reside precisamente en su verosimilitud cotidiana."
+      },
+      {
+        "position": 10,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: La víctima",
+        "statement": "¿Qué rasgo significativo destaca el temario respecto a la presencia escénica de la víctima directa de la violencia en Pared?",
+        "options": [
+          "Permanece en gran medida fuera de escena, reforzando la idea de ocultamiento, invisibilización y silencio social.",
+          "Es la narradora cómica que dirige toda la obra.",
+          "Aparece armada con una espada desde el inicio.",
+          "No existe ninguna víctima en la obra."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Al mantenerla fuera de escena, Pascual pone el foco en la responsabilidad y la pasividad de quienes la rodean y escuchan.",
+        "explanation_incorrect": "La invisibilización de la víctima es un recurso ético clave."
+      },
+      {
+        "position": 11,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Temas",
+        "statement": "¿Cuál de los siguientes temas NO pertenece a Pared?",
+        "options": [
+          "La violencia de género y doméstica.",
+          "El silencio colectivo y la dificultad de intervenir.",
+          "La normalización de la violencia en la rutina diaria.",
+          "El libre albedrío frente a una profecía astrológica."
+        ],
+        "correct_index": 3,
+        "explanation_correct": "La profecía astrológica pertenece a La vida es sueño de Calderón.",
+        "explanation_incorrect": "Los otros temas articulan Pared."
+      },
+      {
+        "position": 12,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Estructura",
+        "statement": "¿Cómo se organiza la estructura dramática de Pared?",
+        "options": [
+          "Relativamente fragmentaria, mediante escenas breves, conversaciones cotidianas, repeticiones y acumulación gradual de incomodidad y tensión.",
+          "En cinco actos neoclásicos cerrados.",
+          "En tres jornadas barrocas en verso.",
+          "Como un ensayo académico."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La tensión no nace de grandes golpes de efecto sino de la acumulación lenta de rutinas, sospechas y silencios.",
+        "explanation_incorrect": "No sigue modelos clásicos cerrados."
+      },
+      {
+        "position": 13,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Tiempo dramático",
+        "statement": "¿Qué efecto produce el tiempo cotidiano y repetitivo en Pared?",
+        "options": [
+          "Refuerza la sensación de permanencia, rutina y normalización de la violencia en la vida diaria.",
+          "Acelera el ritmo hasta la farsa cómica.",
+          "Sitúa la acción en el futuro lejano.",
+          "Rompe toda conexión con la realidad."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La repetición de hábitos domésticos evidencia cómo el horror convive con la normalidad.",
+        "explanation_incorrect": "No es una farsa ni futurista."
+      },
+      {
+        "position": 14,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Lenguaje y estilo",
+        "statement": "¿Cómo es el lenguaje de Pared?",
+        "options": [
+          "Natural, contenido, sencillo y cotidiano, pero con fuerte carga poética implícita, frases incompletas, silencios y subtexto.",
+          "Exaltado, retórico y grandilocuente.",
+          "Vulgar y obsceno de forma extrema.",
+          "Culterano y metafísico."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La violencia casi nunca se nombra directamente, sino que se insinúa bajo el habla diaria.",
+        "explanation_incorrect": "Evita tanto el exceso retórico como la obscenidad extrema."
+      },
+      {
+        "position": 15,
+        "topic_number": 16,
+        "syllabus_ref": "Tema 16.3: Responsabilidad ética",
+        "statement": "¿Qué pregunta ética central plantea Itziar Pascual al espectador en Pared?",
+        "options": [
+          "Cuál es nuestra responsabilidad frente al sufrimiento ajeno y hasta qué punto el silencio colectivo nos hace cómplices.",
+          "Cómo ganar dinero en una editorial.",
+          "Si el destino está escrito en las estrellas.",
+          "Cómo burlar a un pretendiente con un disfraz."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Pascual apela a la escucha, la empatía y la responsabilidad compartida frente a la indiferencia.",
+        "explanation_incorrect": "Las demás preguntas corresponden a Buero, Calderón y Tirso."
+      },
+      {
+        "position": 16,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Sonidos en escena",
+        "statement": "¿Qué valor simbólico adquieren los ruidos, canciones y voces que se filtran desde el otro lado?",
+        "options": [
+          "Convierten la ausencia visual de la violencia en una presencia acústica constante e incómoda que invade el espacio propio.",
+          "Sirven únicamente para animar una fiesta vecinal.",
+          "Son errores técnicos de sonido.",
+          "Imitan la música barroca."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El sonido traspasa los tabiques y rompe la falsa seguridad del hogar.",
+        "explanation_incorrect": "Tienen una clara función dramática y simbólica."
+      },
+      {
+        "position": 17,
+        "topic_number": 16,
+        "syllabus_ref": "Tema 16.1: Afinidades",
+        "statement": "¿Con qué otros dramaturgos españoles contemporáneos del temario comparte Itziar Pascual la atención a la memoria y el compromiso ético?",
+        "options": [
+          "Con Juan Mayorga y José Ramón Fernández.",
+          "Con José Zorrilla y Moratín.",
+          "Con Lope de Vega.",
+          "Con Jacinto Benavente."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Forma parte de la generación de dramaturgos contemporáneos comprometidos con la memoria y la ética (junto a Mayorga, Fernández o Laila Ripoll).",
+        "explanation_incorrect": "Los demás pertenecen a épocas anteriores."
+      },
+      {
+        "position": 18,
+        "topic_number": 16,
+        "syllabus_ref": "Tema 16.5: Mascando ortigas",
+        "statement": "¿Sobre qué etapa vital y problemática trata la obra Mascando ortigas (2005) de Itziar Pascual?",
+        "options": [
+          "Sobre la adolescencia, la exclusión y la construcción de la identidad.",
+          "Sobre la vejez en la corte de Felipe IV.",
+          "Sobre el matrimonio en el siglo XVIII.",
+          "Sobre la bohemia de 1920."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Mascando ortigas (2005) explora la adolescencia y la marginalidad.",
+        "explanation_incorrect": "La infancia y la juventud vulnerables son temas recurrentes en Pascual."
+      },
+      {
+        "position": 19,
+        "topic_number": 16,
+        "syllabus_ref": "Tema 16.5: El domador de sombras",
+        "statement": "¿Con qué eje temático se vincula El domador de sombras (2012) de Itziar Pascual?",
+        "options": [
+          "Con la memoria histórica y las consecuencias emocionales de la violencia.",
+          "Con una comedia de viajes a París.",
+          "Con el teatro del absurdo pánico.",
+          "Con un auto sacramental."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Continúa su línea de indagación en la memoria y las heridas de la violencia.",
+        "explanation_incorrect": "No es comedia ni auto sacramental."
+      },
+      {
+        "position": 20,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Espacio doméstico",
+        "statement": "¿En qué se transforma el espacio doméstico cotidiano en Pared?",
+        "options": [
+          "En un lugar ambiguo de miedo, silencio, encierro e intimidad vulnerada.",
+          "En un palacio luminoso.",
+          "En una taberna de delincuentes.",
+          "En un parque infantil."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Lejos de ser un refugio seguro, la casa aparece atravesada por la ansiedad y la amenaza.",
+        "explanation_incorrect": "El hogar refleja tensión y opresión cotidiana."
+      },
+      {
+        "position": 21,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Comparación con Lorca",
+        "statement": "¿Qué hilo temático conecta Pared (2004) de Itziar Pascual con Yerma (1934) de Lorca?",
+        "options": [
+          "La atención a la experiencia de mujeres atrapadas en normas domésticas y sociales opresivas, expresada con lenguaje poético.",
+          "El humor absurdo de bulevar.",
+          "El uso del verso octosílabo en décimas.",
+          "La ambientación en una posada de Alcalá."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Ambas exploran el encierro femenino y la represión cotidiana con sensibilidad poética, aunque en épocas y formas distintas.",
+        "explanation_incorrect": "Las demás opciones pertenecen a otros autores."
+      },
+      {
+        "position": 22,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: La escucha",
+        "statement": "¿Por qué la 'escucha' es un concepto clave en la poética de Itziar Pascual?",
+        "options": [
+          "Porque propone la escucha empática como respuesta ética frente a la sordera social y el silencio cómplice ante el dolor ajeno.",
+          "Porque los personajes tienen problemas auditivos físicos.",
+          "Porque la obra es un programa de radio.",
+          "Porque prohíbe hablar en escena."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Saber escuchar lo que ocurre al otro lado de la pared es el primer paso hacia la solidaridad.",
+        "explanation_incorrect": "Tiene un sentido ético y relacional."
+      },
+      {
+        "position": 23,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Pequeñas acciones",
+        "statement": "¿Cómo construye Itziar Pascual los grandes conflictos sociales en sus obras?",
+        "options": [
+          "A partir de gestos mínimos, hábitos domésticos (planchar, recoger la ropa), conversaciones simples y tensiones acumuladas.",
+          "Mediante grandes batallas históricas.",
+          "Mediante discursos filosóficos abstractos.",
+          "Mediante efectos especiales pirotécnicos."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Lo cotidiano y mínimo revela las estructuras profundas de poder y miedo.",
+        "explanation_incorrect": "Evita el espectáculo grandilocuente."
+      },
+      {
+        "position": 24,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Invisibilización",
+        "statement": "¿Qué significa que Pared denuncia la 'invisibilización' de la violencia?",
+        "options": [
+          "Muestra cómo la violencia doméstica permanece oculta tras las paredes de lo privado y es tolerada pasivamente por el entorno.",
+          "Que los personajes son fantasmas invisibles.",
+          "Que se representa a oscuras totalmente.",
+          "Que la violencia no existe en la sociedad."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Visibiliza una violencia normalizada que la sociedad prefiere no ver ni oír.",
+        "explanation_incorrect": "No se refiere a fantasmas sobrenaturales."
+      },
+      {
+        "position": 25,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Tono de la obra",
+        "statement": "¿Cómo evita Itziar Pascual el sensacionalismo al tratar la violencia de género en Pared?",
+        "options": [
+          "Trabajando desde la contención, la sugerencia, el silencio y la experiencia emocional de las testigos cotidianas.",
+          "Mostrando golpes explícitos en cada escena.",
+          "Convirtiendo el tema en una farsa cómica.",
+          "Ignorando por completo el conflicto."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La sutileza y la contención hacen más profunda e inquietante la reflexión ética.",
+        "explanation_incorrect": "Rechaza el morbo y la caricatura."
+      },
+      {
+        "position": 26,
+        "topic_number": 16,
+        "syllabus_ref": "Tema 16.5: Fuga",
+        "statement": "¿Sobre qué trata la obra Fuga (1999) de Itziar Pascual?",
+        "options": [
+          "Sobre la memoria y la necesidad de escapar de situaciones de opresión y violencia.",
+          "Sobre la vida de Lope de Vega.",
+          "Sobre una posada del siglo XVIII.",
+          "Sobre un concurso de baile."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Fuga (1999) forma parte de sus primeros textos centrados en la opresión y la memoria.",
+        "explanation_incorrect": "Las demás opciones pertenecen a otros autores."
+      },
+      {
+        "position": 27,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Frases incompletas",
+        "statement": "¿Qué expresan las frases incompletas y las interrupciones en los diálogos de Pared?",
+        "options": [
+          "El miedo, la autocensura, la dificultad para nombrar la violencia y las emociones reprimidas.",
+          "Errores tipográficos de edición.",
+          "Falta de memoria de los personajes.",
+          "Un juego cómico de equívocos."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El lenguaje entrecortado traduce la incomodidad y el temor a traspasar la frontera del silencio.",
+        "explanation_incorrect": "Es un rasgo estilístico deliberado."
+      },
+      {
+        "position": 28,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Función colectiva de las mujeres",
+        "statement": "¿Por qué las protagonistas de Pared funcionan tanto individual como colectivamente?",
+        "options": [
+          "Porque cada una tiene su propia historia cotidiana, pero juntas reflejan los mecanismos sociales compartidos de miedo, tolerancia pasiva e impotencia.",
+          "Porque todas dicen exactamente las mismas palabras al unísono como un coro griego.",
+          "Porque pertenecen a un sindicato político.",
+          "Porque son hermanas gemelas."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Sus reacciones individuales componen un retrato coral del entorno vecinal ante la violencia.",
+        "explanation_incorrect": "No hablan al unísono ni son gemelas."
+      },
+      {
+        "position": 29,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Realismo poético",
+        "statement": "¿Por qué se clasifica Pared dentro del 'realismo poético contemporáneo'?",
+        "options": [
+          "Porque parte de situaciones domésticas reconocibles y reales, pero eleva su lenguaje y estructura mediante el símbolo, el ritmo y la sugerencia poética.",
+          "Porque está escrita en sonetos barrocos.",
+          "Porque niega cualquier referencia a la vida cotidiana.",
+          "Porque aplica el naturalismo científico de Zola."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Une verosimilitud cotidiana y densidad poética y simbólica.",
+        "explanation_incorrect": "No usa sonetos ni naturalismo decimonónico."
+      },
+      {
+        "position": 30,
+        "topic_number": 16,
+        "syllabus_ref": "Tema 16.1: Nuevas voces femeninas",
+        "statement": "¿Qué fenómeno caracteriza el teatro español posterior a la transición en el que destaca Itziar Pascual?",
+        "options": [
+          "La diversificación de lenguajes y la consolidación de nuevas voces femeninas centradas en identidad, violencia y memoria.",
+          "La prohibición de autoras mujeres en los teatros.",
+          "El retorno exclusivo al drama romántico en verso.",
+          "La desaparición del teatro en España."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Desde los años noventa se consolida una brillante generación de dramaturgas (Pascual, Liddell, Ripoll, Pallín).",
+        "explanation_incorrect": "Al contrario, supuso una eclosión de dramaturgas contemporáneas."
+      },
+      {
+        "position": 31,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Lo íntimo y lo político",
+        "statement": "¿Cómo se relacionan lo íntimo y lo político en la obra de Itziar Pascual?",
+        "options": [
+          "Están estrechamente unidos: las tensiones privadas y domésticas revelan problemas estructurales de la sociedad (como la violencia de género).",
+          "Están completamente separados y nunca trata temas sociales.",
+          "Solo escribe discursos políticos parlamentarios.",
+          "Rechaza cualquier dimensión ética."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Lo personal y doméstico se convierte en espacio de reflexión política y ética.",
+        "explanation_incorrect": "La conexión entre intimidad y compromiso social define su teatro."
+      },
+      {
+        "position": 32,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Actitud de María Amparo",
+        "statement": "En el fragmento leído de Pared, ¿qué expresa la necesidad compulsiva de María Amparo de 'recoger la ropa y colocarla en los armarios'?",
+        "options": [
+          "Su ansiedad ante el vacío afectivo y la sensación de no tener otro lugar ni autonomía en la casa.",
+          "Su enorme felicidad matrimonial.",
+          "Su profesión de diseñadora de moda.",
+          "Un pasatiempo cómico."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Ordenar sin parar funciona como síntoma físico de nerviosismo y opresión doméstica.",
+        "explanation_incorrect": "Revela malestar, no felicidad."
+      },
+      {
+        "position": 33,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Valor de la música en el fragmento",
+        "statement": "¿Qué función cumple la canción 'Señora' de Rocío Jurado que suena en el fragmento de Pared?",
+        "options": [
+          "Ancla el espacio en la cultura popular cotidiana y subraya emocionalmente el paso del tiempo ('Ahora es tarde, Señora') y la atmósfera vecinal.",
+          "Convierte la obra en una comedia musical alegre.",
+          "Es un error de grabación.",
+          "Representa la música clásica del XVII."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Los referentes musicales populares refuerzan la cercanía realista y resuenan simbólicamente con el estado anímico.",
+        "explanation_incorrect": "No es una comedia musical sino un contrapunto emocional."
+      },
+      {
+        "position": 34,
+        "topic_number": 16,
+        "syllabus_ref": "Tema 16.5: Blue Mountain",
+        "statement": "¿Qué temas aborda Itziar Pascual en Blue Mountain (2010)?",
+        "options": [
+          "La memoria, la infancia y las relaciones familiares.",
+          "Un viaje espacial.",
+          "El mito de Don Juan.",
+          "La Guerra de la Independencia."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Blue Mountain (2010) prolonga su exploración de la memoria y los vínculos familiares.",
+        "explanation_incorrect": "Mantiene las líneas temáticas constantes de su autora."
+      },
+      {
+        "position": 35,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Comparación con Liddell",
+        "statement": "¿En qué coinciden y en qué divergen Itziar Pascual (Tema 16) y Angélica Liddell (Tema 15)?",
+        "options": [
+          "Ambas denuncian la violencia y el dolor en las relaciones humanas contemporáneas, pero Liddell usa el shock posdramático extremo y Pascual el realismo poético contenido y el fuera de escena.",
+          "Ambas escriben comedias ligeras de enredo.",
+          "Pascual usa más violencia explícita que Liddell.",
+          "Liddell escribe en verso clásico."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Comparten preocupación ética y contemporaneidad desde poéticas formales muy distintas.",
+        "explanation_incorrect": "Sus diferencias estilísticas son un contraste fundamental del temario."
+      },
+      {
+        "position": 36,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Tensión acumulativa",
+        "statement": "¿Qué significa que Pared posee una 'tensión acumulativa'?",
+        "options": [
+          "Que el miedo y la incomodidad crecen poco a poco mediante pequeños indicios, sonidos y silencios hasta volverse asfixiantes.",
+          "Que todo estalla en el primer minuto.",
+          "Que no existe tensión dramática alguna.",
+          "Que la tensión disminuye hasta desaparecer."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La dramaturgia dosifica los indicios para implicar progresivamente al espectador.",
+        "explanation_incorrect": "Es una construcción gradual muy cuidada."
+      },
+      {
+        "position": 37,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Papel del silencio",
+        "statement": "¿Qué representa el 'silencio' en Pared en el plano social?",
+        "options": [
+          "La omisión, el miedo y la complicidad pasiva del entorno que permite que la violencia continúe.",
+          "La paz y armonía perfecta del vecindario.",
+          "La falta de diálogo en la obra.",
+          "El respeto neoclásico."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Callar ante la violencia tras la pared equivale a permitirla.",
+        "explanation_incorrect": "Es un silencio cargado de culpa e impotencia."
+      },
+      {
+        "position": 38,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Empatía",
+        "statement": "¿Por qué no juzga con crueldad Itziar Pascual a las vecinas atemorizadas?",
+        "options": [
+          "Porque las retrata desde la empatía y la complejidad humana, mostrando cómo el miedo y la vulnerabilidad paralizan, sin dejar de cuestionar éticamente su silencio.",
+          "Porque aprueba la violencia doméstica.",
+          "Porque son personajes cómicos sin sentimientos.",
+          "Porque no entienden el idioma."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Combina comprensión psicológica de la fragilidad humana con exigencia ética.",
+        "explanation_incorrect": "Rechaza el simplismo moralizante."
+      },
+      {
+        "position": 39,
+        "topic_number": 16,
+        "syllabus_ref": "Tema 16.4: Objetos cotidianos",
+        "statement": "¿Cómo funcionan los objetos y rutinas domésticas en la dramaturgia de Pascual?",
+        "options": [
+          "Adquieren dimensión simbólica y emocional, proyectando la ansiedad, la espera o la opresión de los personajes.",
+          "Son adornos naturalistas sin significado.",
+          "Se destruyen en rituales sangrientos.",
+          "No aparecen objetos."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La ropa planchada, el mando o la pared adquieren peso simbólico en la vida cotidiana.",
+        "explanation_incorrect": "Tienen función dramática y simbólica."
+      },
+      {
+        "position": 40,
+        "topic_number": 16,
+        "syllabus_ref": "Pared: Síntesis",
+        "statement": "¿Qué resume mejor el valor de Pared dentro del temario de la ESAD Murcia?",
+        "options": [
+          "Un ejemplo clave del teatro contemporáneo con perspectiva de género que aborda la violencia invisible, el fuera de escena y la responsabilidad colectiva desde el realismo poético.",
+          "Una comedia de costumbres del siglo XVIII.",
+          "Un esperpento callejero de principios del XX.",
+          "Un drama histórico medieval."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Cierra el repertorio oficial con una mirada ética y poética sobre la violencia cotidiana en el siglo XXI.",
+        "explanation_incorrect": "Las demás opciones corresponden a épocas anteriores."
+      }
+    ]
+  }
+]

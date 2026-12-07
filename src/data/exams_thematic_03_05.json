@@ -1,0 +1,1904 @@
+[
+  {
+    "id": "thematic-03",
+    "title": "Simulacro Temático 3: Pedro Calderón de la Barca y La vida es sueño",
+    "description": "Culminación del Barroco español, densidad filosófica y simbólica de Calderón, libre albedrío frente a destino y análisis de La vida es sueño.",
+    "exam_type": "thematic",
+    "topic_number": 3,
+    "is_active": true,
+    "fragment_author": "Pedro Calderón de la Barca",
+    "fragment_work": "La vida es sueño",
+    "fragment_act_scene": "Jornada Segunda, escena XIX (monólogo de Segismundo, vv. 2148–2187)",
+    "fragment_edition": "Edición de Ciriaco Morón Arroyo, Cátedra Letras Hispánicas",
+    "fragment_text": "SEGISMUNDO.— Es verdad; pues reprimamos\nesta fiera condición,\nesta furia, esta ambición,\npor si alguna vez soñamos.\nY sí haremos, pues estamos\nen mundo tan singular,\nque el vivir sólo es soñar;\ny la experiencia me enseña\nque el hombre que vive, sueña\nlo que es, hasta despertar.\nSueña el rey que es rey, y vive\ncon este engaño mandando,\ndisponiendo y gobernando;\ny este aplauso, que recibe\nprestado, en el viento escribe,\ny en cenizas le convierte\nla muerte (¡desdicha fuerte!);\n¡que hay quien intente reinar\nviendo que ha de despertar\nen el sueño de la muerte!\nSueña el rico en su riqueza,\nque más cuidados le ofrece;\nsueña el pobre que padece\nsu miseria y su pobreza;\nsueña el que a medrar empieza,\nsueña el que afana y pretende,\nsueña el que agravia y ofende,\ny en el mundo, en conclusión,\ntodos sueñan lo que son,\naunque ninguno lo entiende.\nYo sueño que estoy aquí\ndestas prisiones cargado,\ny soñé que en otro estado\nmás lisonjero me vi.\n¿Qué es la vida? Un frenesí.\n¿Qué es la vida? Una ilusión,\nuna sombra, una ficción,\ny el mayor bien es pequeño,\nque toda la vida es sueño,\ny los sueños sueños son.",
+    "dev_q1_prompt": "Analiza el conflicto interior y filosófico que expresa Segismundo en este monólogo: explica su transformación moral, la tensión entre destino y libre albedrío, y el papel de la experiencia del palacio y la torre.",
+    "dev_q2_prompt": "Comenta el lenguaje, los recursos estilísticos (metáfora del sueño, antítesis, paralelismo, interrogación retórica) y la métrica de este pasaje, relacionándolo con la estética del Barroco español y la cosmovisión del desengaño.",
+    "dev_rubric": {
+      "q1_max_points": 30,
+      "q1_criteria": [
+        "Identificación del conflicto interior, moral y existencial de Segismundo: reprimir 'esta fiera condición' mediante la razón y el dominio de sí mismo (10 pts).",
+        "Explicación de la tensión entre determinismo/destino (profecía de Basilio) y libre albedrío (elección ética consciente) (10 pts).",
+        "Interpretación estructural del contraste simbólico entre la torre (encierro, ignorancia, prisiones) y el palacio ('otro estado más lisonjero'), base de su transformación (10 pts)."
+      ],
+      "q1_model_answer": "En este monólogo de la Jornada II, el conflicto externo (encierro en la torre y prueba en el palacio) se interioriza en la conciencia de Segismundo. Tras creer que su paso violento por la corte fue un sueño, el protagonista comprende la fugacidad del poder y decide reprimir su furia y ambición. El pasaje marca el núcleo de su transformación ética: frente al determinismo astrológico de Basilio, Segismundo descubre que incluso en un mundo ilusorio el ser humano puede elegir actuar con prudencia y dominar sus instintos, anticipando su ejercicio posterior del libre albedrío.",
+      "q2_max_points": 30,
+      "q2_criteria": [
+        "Análisis preciso de recursos estilísticos: metáfora central del sueño como símbolo de la vida y de la muerte, paralelismo y anáfora ('Sueña el rey... Sueña el rico... Sueña el pobre...'), antítesis (rey/pobre, vivir/despertar, sombra/ficción), interrogaciones retóricas ('¿Qué es la vida?') (12 pts).",
+        "Reconocimiento de la forma métrica (décimas espinelas octosílabas) y del valor estructural del monólogo reflexivo en Calderón (8 pts).",
+        "Contextualización en el Barroco español del siglo XVII (reinado de Felipe IV, crisis del Imperio, desengaño barroco y teatro filosófico calderoniano) (10 pts)."
+      ],
+      "q2_model_answer": "Calderón construye el monólogo en décimas octosílabas, estrofa idónea para la meditación filosófica dentro de la polimetría barroca. El eje estilístico es la metáfora del sueño, que equipara la existencia terrenal a una ilusión efímera que termina al 'despertar en el sueño de la muerte'. La anáfora y el paralelismo ('Sueña el rey...', 'Sueña el rico...', 'Sueña el pobre...') universalizan la condición humana y crean un ritmo solemne que culmina en las interrogaciones retóricas finales ('¿Qué es la vida?'). Todo ello traduce el desengaño barroco propio de la España de Felipe IV.",
+      "spelling_penalty": 0.2
+    },
+    "questions": [
+      {
+        "position": 1,
+        "topic_number": 3,
+        "syllabus_ref": "Tema 3.1: Calderón en su contexto",
+        "statement": "¿En qué generación del teatro barroco se sitúa Pedro Calderón de la Barca?",
+        "options": [
+          "En la tercera generación del Barroco, culminando y sistematizando la comedia nueva.",
+          "En la primera generación renacentista junto a Lope de Rueda.",
+          "En el Neoclasicismo ilustrado del siglo XVIII.",
+          "En la Generación del 27."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Calderón (1600–1681) representa la culminación intelectual, simbólica y estructural del teatro barroco del Siglo de Oro.",
+        "explanation_incorrect": "Calderón pertenece al siglo XVII y cierra con máxima densidad filosófica el ciclo barroco."
+      },
+      {
+        "position": 2,
+        "topic_number": 3,
+        "syllabus_ref": "Tema 3.1: Contexto histórico",
+        "statement": "¿Qué clima cultural e ideológico de la España de Felipe IV explica el tono reflexivo del teatro calderoniano?",
+        "options": [
+          "El desengaño barroco, marcado por la conciencia de crisis política del Imperio, inestabilidad y apariencia engañosa del mundo.",
+          "El optimismo científico de la Revolución Industrial.",
+          "El racionalismo reformista borbónico del siglo XVIII.",
+          "La euforia vanguardista de los años veinte."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Las derrotas militares y la decadencia política bajo Felipe IV alimentaron el desengaño barroco y la reflexión sobre la fugacidad de la vida.",
+        "explanation_incorrect": "Las demás opciones corresponden a los siglos XVIII, XIX o XX."
+      },
+      {
+        "position": 3,
+        "topic_number": 3,
+        "syllabus_ref": "Tema 3.1: Biografía de Calderón",
+        "statement": "¿Qué decisión vital tomó Pedro Calderón de la Barca en 1651, intensificando la dimensión religiosa de su obra?",
+        "options": [
+          "Ordenarse sacerdote.",
+          "Exiliarse en París junto a Moratín.",
+          "Abandonar por completo la escritura teatral.",
+          "Ingresar en el Actor's Studio."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Tras ordenarse sacerdote en 1651, Calderón se dedicó especialmente a los autos sacramentales y a dramas de gran densidad metafísica.",
+        "explanation_incorrect": "Calderón continuó escribiendo para la corte y para el Corpus Christi tras ordenarse."
+      },
+      {
+        "position": 4,
+        "topic_number": 3,
+        "syllabus_ref": "Tema 3.2: Poética de Calderón",
+        "statement": "Frente al dinamismo más libre y expansivo de Lope de Vega, ¿qué aporta Calderón a la comedia nueva?",
+        "options": [
+          "Mayor concentración estructural, rigor arquitectónico, densidad simbólica y profundidad filosófica.",
+          "La eliminación del verso y de las tres jornadas.",
+          "La sustitución de los conflictos morales por sainetes costumbristas.",
+          "La improvisación colectiva sin texto previo."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Calderón sistematiza e intelectualiza el modelo barroco, subordinando acción, espacio y personajes a una idea central.",
+        "explanation_incorrect": "Calderón conserva el verso y las tres jornadas, pero con arquitectura más cerrada y simbólica."
+      },
+      {
+        "position": 5,
+        "topic_number": 3,
+        "syllabus_ref": "Tema 3.3: Temas recurrentes",
+        "statement": "¿Cuál es el conflicto filosófico central en el teatro de Calderón de la Barca?",
+        "options": [
+          "La tensión entre destino (predeterminación) y libre albedrío (capacidad de elección moral).",
+          "El matrimonio concertado por conveniencia económica en la burguesía.",
+          "La lucha sindical en las fábricas textiles.",
+          "La incomunicación absurda en un banco público."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Calderón explora sistemáticamente si el ser humano puede elegir obrar bien frente a profecías, pasiones o fuerzas externas.",
+        "explanation_incorrect": "El matrimonio burgués es tema de Moratín; los demás pertenecen al teatro contemporáneo."
+      },
+      {
+        "position": 6,
+        "topic_number": 3,
+        "syllabus_ref": "Tema 3.4: Rasgos formales",
+        "statement": "¿Cómo concibe Calderón el espacio escénico en sus dramas filosóficos?",
+        "options": [
+          "De forma simbólica, como metáfora del estado interior o moral de los personajes (ej. la torre y el palacio).",
+          "Como una reproducción fotográfica naturalista de una cocina.",
+          "Como un espacio único neoclásico sujeto a la regla de 24 horas.",
+          "Sin escenografía ni referencias espaciales."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Los espacios calderonianos tienen un fuerte valor moral y alegórico.",
+        "explanation_incorrect": "No busca el naturalismo fotográfico ni la unidad neoclásica estricta."
+      },
+      {
+        "position": 7,
+        "topic_number": 3,
+        "syllabus_ref": "Tema 3.5: Obras principales de Calderón",
+        "statement": "¿Cuál de las siguientes obras de Calderón es un auto sacramental alegórico-religioso?",
+        "options": [
+          "El gran teatro del mundo.",
+          "El alcalde de Zalamea.",
+          "La dama duende.",
+          "Casa con dos puertas, mala es de guardar."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El gran teatro del mundo (junto a La cena del rey Baltasar) es el auto sacramental más célebre de Calderón.",
+        "explanation_incorrect": "El alcalde de Zalamea es un drama de honor; La dama duende y Casa con dos puertas son comedias de enredo."
+      },
+      {
+        "position": 8,
+        "topic_number": 3,
+        "syllabus_ref": "Tema 3.5: Obras principales de Calderón",
+        "statement": "¿Qué obra de Calderón de la Barca es una comedia de enredo cercana al modelo lopista?",
+        "options": [
+          "La dama duende.",
+          "El príncipe constante.",
+          "Fuenteovejuna.",
+          "Don Juan Tenorio."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La dama duende es una brillante comedia de enredo calderoniana con gran rigor estructural.",
+        "explanation_incorrect": "El príncipe constante es un drama filosófico-religioso; Fuenteovejuna es de Lope y Don Juan Tenorio de Zorrilla."
+      },
+      {
+        "position": 9,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Datos básicos",
+        "statement": "¿En qué año se fecha habitualmente La vida es sueño y a qué género pertenece?",
+        "options": [
+          "1635; drama filosófico barroco.",
+          "1609; comedia de capa y espada.",
+          "1806; comedia neoclásica.",
+          "1920; esperpento."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La vida es sueño data de 1635 y es la cumbre del drama filosófico del Siglo de Oro.",
+        "explanation_incorrect": "Las demás fechas corresponden a obras de Lope, Moratín y Valle-Inclán."
+      },
+      {
+        "position": 10,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Argumento",
+        "statement": "¿Por qué motivo encierra el rey Basilio a su hijo Segismundo en una torre desde su nacimiento?",
+        "options": [
+          "Por una profecía astrológica que anunciaba que Segismundo sería un tirano cruel y humillaría a su padre.",
+          "Porque Segismundo había asesinado a su hermano Astolfo.",
+          "Porque Segismundo se negó a casarse con Estrella.",
+          "Para protegerlo de una epidemia en Polonia."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Basilio confía en la astrología y castiga preventivamente un delito aún no cometido, desencadenando la injusticia inicial.",
+        "explanation_incorrect": "El encierro obedece exclusivamente al temor de Basilio ante los presagios astrológicos."
+      },
+      {
+        "position": 11,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Argumento",
+        "statement": "¿Qué ocurre cuando Basilio traslada a Segismundo al palacio para poner a prueba el destino?",
+        "options": [
+          "Segismundo actúa con furia y violencia (arroja a un criado por el balcón y amenaza a todos), por lo que es devuelto dormido a la torre.",
+          "Segismundo gobierna con absoluta mansedumbre desde el primer instante.",
+          "Segismundo huye inmediatamente a Moscovia con Clarín.",
+          "Basilio abdica sin probarlo."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Sin educación ni dominio de sí tras años de encierro bestial, Segismundo estalla en violencia en la corte y es narcotizado para devolverlo a la torre.",
+        "explanation_incorrect": "Su conducta violenta en la primera prueba palaciega lleva a Basilio a hacerlo creer que todo fue un sueño."
+      },
+      {
+        "position": 12,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Desenlace",
+        "statement": "¿Cómo se resuelve el conflicto al final de la tercera jornada cuando el pueblo libera a Segismundo?",
+        "options": [
+          "Segismundo vence a su padre, pero decide actuar con prudencia, perdonar a Basilio y restablecer el orden.",
+          "Segismundo ejecuta a Basilio y quema el palacio.",
+          "Segismundo vuelve voluntariamente a encadenarse en la torre.",
+          "Astolfo usurpa el trono de Polonia."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Segismundo demuestra que el libre albedrío y la razón vencen al determinismo astrológico al perdonar a su padre y gobernar con justicia.",
+        "explanation_incorrect": "La obra concluye con la transformación ética del protagonista y el perdón."
+      },
+      {
+        "position": 13,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Personajes",
+        "statement": "¿Qué simboliza el rey Basilio en La vida es sueño?",
+        "options": [
+          "El poder que confía excesivamente en la ciencia racional (astrología) y comete una injusticia al intentar forzar el destino.",
+          "La rebeldía instintiva sin educación.",
+          "El criado cómico y cobarde.",
+          "La defensa del honor femenino."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Basilio encarna la soberbia intelectual de quien cree poder controlar el destino mediante los astros, faltando a la justicia.",
+        "explanation_incorrect": "La rebeldía instintiva inicial es de Segismundo; el gracioso es Clarín y el honor femenino es de Rosaura."
+      },
+      {
+        "position": 14,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Personajes",
+        "statement": "¿Qué función cumple la subtrama de Rosaura en La vida es sueño?",
+        "options": [
+          "Introduce el tema del honor femenino (agraviado por Astolfo) y funciona como espejo del conflicto de identidad y justicia.",
+          "Es un interludio musical sin relación con Segismundo.",
+          "Representa la comicidad vulgar del corral.",
+          "Sustituye al rey Basilio en el trono."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Rosaura llega disfrazada de hombre buscando reparar su honor; su historia se entrelaza con Clotaldo (su padre) y con la redención de Segismundo.",
+        "explanation_incorrect": "Su subtrama es esencial en la arquitectura moral de la obra."
+      },
+      {
+        "position": 15,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Personajes",
+        "statement": "¿Qué dilema moral vive Clotaldo, tutor y guardián de Segismundo?",
+        "options": [
+          "El conflicto entre la lealtad y obediencia debida al rey Basilio y el deber paternal/de honor al descubrir que Rosaura es su hija.",
+          "Decidir si quedarse con la herencia de Estrella.",
+          "Elegir entre hacerse actor o sacerdote.",
+          "Huir con el tesoro real a Moscovia."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Clotaldo encarna el deber y la fidelidad al rey, entrando en conflicto íntimo cuando aparece su hija Rosaura.",
+        "explanation_incorrect": "Su conflicto es estrictamente moral entre vasallaje y paternidad."
+      },
+      {
+        "position": 16,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Personajes",
+        "statement": "¿Quién es Clarín y qué papel desempeña en La vida es sueño?",
+        "options": [
+          "Es el gracioso de la obra, que aporta humor e ironía y acaba muriendo trágicamente al intentar huir de la batalla.",
+          "Es el príncipe heredero de Polonia.",
+          "Es el padre biológico de Segismundo.",
+          "Es el embajador de los Reyes Católicos."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Clarín es el gracioso que acompaña a Rosaura; su muerte inesperada ilustra la imposibilidad de escapar de la muerte huyendo cobardemente.",
+        "explanation_incorrect": "Clarín es criado y gracioso, no noble ni embajador."
+      },
+      {
+        "position": 17,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Personajes",
+        "statement": "¿Qué representan Astolfo y Estrella en el plano político de la obra?",
+        "options": [
+          "La dimensión sucesoria y el oportunismo político (Astolfo) frente al equilibrio dinástico (Estrella).",
+          "Los dos criados cómicos del palacio.",
+          "Los padres adoptivos de Segismundo.",
+          "Dos espectros del más allá."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Astolfo (duque de Moscovia) y Estrella (prima de Segismundo) encarnan la disputa por el trono de Polonia.",
+        "explanation_incorrect": "Ambos son aspirantes al trono dentro de la trama política."
+      },
+      {
+        "position": 18,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Estructura",
+        "statement": "¿Cómo es la estructura externa e interna de La vida es sueño?",
+        "options": [
+          "Externa en tres jornadas; interna lineal y orgánica hacia la transformación moral del protagonista.",
+          "Externa en cinco actos; interna circular sin evolución.",
+          "Externa en dos partes; interna fragmentaria posdramática.",
+          "Externa en un único acto breve."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Mantiene las tres jornadas barrocas con una progresión lineal muy concentrada hacia la conversión ética de Segismundo.",
+        "explanation_incorrect": "No es circular ni posdramática ni neoclásica de cinco actos."
+      },
+      {
+        "position": 19,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Espacio y tiempo",
+        "statement": "¿Qué simboliza la torre frente al palacio en La vida es sueño?",
+        "options": [
+          "La torre simboliza el encierro, la ignorancia y la condición humana limitada; el palacio simboliza el poder, la prueba moral y la apariencia engañosa.",
+          "La torre simboliza la riqueza burguesa y el palacio la pobreza rural.",
+          "Ambos espacios son meros decorados realistas sin carga simbólica.",
+          "La torre representa la libertad absoluta."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El tránsito entre torre y palacio escenifica el paso del instinto a la razón y la inestabilidad de los bienes mundanos.",
+        "explanation_incorrect": "En Calderón el espacio es profundamente simbólico y metafórico."
+      },
+      {
+        "position": 20,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Tiempo dramático",
+        "statement": "¿Qué ambigüedad introduce la experiencia del sueño en la percepción del tiempo dramático?",
+        "options": [
+          "Hace que el tiempo en la torre parezca detenido y en el palacio vertiginoso, cuestionando si lo vivido fue vigilia o ilusión.",
+          "Obliga a que la obra dure exactamente 24 horas cronometradas.",
+          "Sitúa el tercer acto en el siglo XXI.",
+          "Elimina toda sucesión lineal de escenas."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La alternancia vigilia/sueño vuelve subjetivo e incierto el tiempo, reforzando el tema del desengaño.",
+        "explanation_incorrect": "Calderón no se somete a la regla estricta de 24 horas ni da saltos al siglo XXI."
+      },
+      {
+        "position": 21,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Lenguaje y estilo",
+        "statement": "¿Qué papel cumplen los monólogos reflexivos en La vida es sueño?",
+        "options": [
+          "Son el núcleo del conflicto interior donde la acción externa se detiene para dar paso a la meditación filosófica y a la transformación del protagonista.",
+          "Son simples rellenos cómicos para entretener mientras cambian el decorado.",
+          "Sirven para leer en voz alta las acotaciones.",
+          "Aparecen solo en boca de los criados."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Los grandes monólogos de Segismundo (Jornada I y Jornada II) constituyen el centro filosófico y estructural de la obra.",
+        "explanation_incorrect": "No son rellenos cómicos, sino el espacio donde se produce el giro moral del protagonista."
+      },
+      {
+        "position": 22,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Recursos estilísticos",
+        "statement": "¿Qué recurso estilístico estructura el pensamiento de Calderón mediante pares opuestos como libertad/destino, realidad/apariencia o razón/pasión?",
+        "options": [
+          "La antítesis.",
+          "La onomatopeya.",
+          "El calambur vulgar.",
+          "La acotación muda."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La antítesis es constante en el estilo conceptista calderoniano para expresar la tensión moral del Barroco.",
+        "explanation_incorrect": "Los pares de conceptos opuestos forman antítesis."
+      },
+      {
+        "position": 23,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Métrica",
+        "statement": "¿Qué estrofa utiliza Calderón en los célebres monólogos filosóficos de Segismundo ('¡Ay mísero de mí...!' y '¿Qué es la vida? Un frenesí...')?",
+        "options": [
+          "La décima (espinela).",
+          "El soneto alejandrino.",
+          "La prosa poética.",
+          "El verso libre vanguardista."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Calderón emplea la décima octosílaba por su idoneidad para la reflexión sentenciosa y filosófica.",
+        "explanation_incorrect": "Forma parte de la polimetría barroca, donde la décima se reserva a las quejas y meditaciones."
+      },
+      {
+        "position": 24,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Imaginería",
+        "statement": "¿Qué tipo de imaginería aparece especialmente en boca del rey Basilio?",
+        "options": [
+          "Imaginería cósmica y astral (estrellas, planetas, cielos), vinculada a la astrología y al determinismo.",
+          "Imaginería industrial de máquinas y trenes.",
+          "Jerga marinera del siglo XIX.",
+          "Vocabulario médico naturalista."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Basilio recurre a referencias astronómicas y celestes para justificar su lectura determinista del hado.",
+        "explanation_incorrect": "Las demás corresponden a épocas posteriores."
+      },
+      {
+        "position": 25,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Registro lingüístico",
+        "statement": "¿Qué registro predomina en La vida es sueño?",
+        "options": [
+          "Culto, retórico, poético y altamente simbólico (conceptismo barroco).",
+          "Coloquial y vulgar de taberna.",
+          "Prosa periodística neutra.",
+          "Jerga juvenil contemporánea."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Calderón despliega un lenguaje culto y conceptista al servicio de la densidad filosófica.",
+        "explanation_incorrect": "No es un texto coloquial ni en prosa."
+      },
+      {
+        "position": 26,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Educación y naturaleza",
+        "statement": "¿Qué relación establece la obra entre la violencia inicial de Segismundo y su encierro?",
+        "options": [
+          "Muestra que su brutalidad no es un destino inevitable, sino consecuencia del aislamiento y la falta de educación.",
+          "Demuestra que la educación es inútil frente a la genética.",
+          "Prueba que los astros determinan absolutamente la conducta.",
+          "Indica que Segismundo nació mudo."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Calderón sugiere que la falta de educación humana explica la fiereza inicial de Segismundo, pero la razón puede educar y dominar el instinto.",
+        "explanation_incorrect": "La obra rechaza precisamente el determinismo absoluto."
+      },
+      {
+        "position": 27,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Poder legítimo",
+        "statement": "Según la reflexión política de La vida es sueño, ¿cuándo es legítimo el poder del gobernante?",
+        "options": [
+          "Cuando se ejerce con prudencia, justicia y dominio racional de sí mismo.",
+          "Cuando se impone mediante el terror preventivo.",
+          "Cuando se basa únicamente en horóscopos.",
+          "Cuando el rey abandona sus deberes."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El verdadero príncipe aprende a vencerse a sí mismo para gobernar justamente a los demás.",
+        "explanation_incorrect": "El abuso preventivo de Basilio es precisamente lo que genera el caos político."
+      },
+      {
+        "position": 28,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Desengaño barroco",
+        "statement": "¿Qué significa el motivo del 'desengaño barroco' expresado en La vida es sueño?",
+        "options": [
+          "La conciencia de que las glorias, riquezas y apariencias del mundo son pasajeras e ilusorias, por lo que solo importa obrar bien.",
+          "El enfado de un amante rechazado en una comedia de capa y espada.",
+          "La crítica ilustrada contra las supersticiones rurales.",
+          "El rechazo del verso por los autores románticos."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El desengaño barroco desenmascara la fugacidad de lo terrenal y exhorta a la virtud ('obrar bien, que Dios es Dios').",
+        "explanation_incorrect": "Es un concepto filosófico-moral central del Barroco del siglo XVII."
+      },
+      {
+        "position": 29,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Evolución del protagonista",
+        "statement": "¿Por qué es Segismundo un personaje dinámico?",
+        "options": [
+          "Porque evoluciona desde la violencia instintiva y el rencor hasta la prudencia, el dominio de sí y el perdón.",
+          "Porque viaja por toda Europa en barco.",
+          "Porque cambia de disfraz en cada escena como Doña Juana.",
+          "Porque permanece inmutable desde el principio hasta el final."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La transformación ética y racional de Segismundo constituye el eje estructural de toda la obra.",
+        "explanation_incorrect": "No cambia de actitud por capricho ni permanece estático."
+      },
+      {
+        "position": 30,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Polimetría",
+        "statement": "En La vida es sueño, ¿qué estrofas suele emplear Calderón además de las décimas?",
+        "options": [
+          "Redondillas para el diálogo ágil y romances para los pasajes narrativos o explicativos.",
+          "Únicamente haikus japoneses.",
+          "Solo prosa académica.",
+          "Exclusivamente verso alejandrino francés."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Calderón adapta la polimetría barroca (redondillas, romances, décimas, silvas) a la función dramática de cada escena.",
+        "explanation_incorrect": "Mantiene la tradición polimétrica del Siglo de Oro."
+      },
+      {
+        "position": 31,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Inicio de la obra",
+        "statement": "¿Cómo comienza la Jornada Primera de La vida es sueño?",
+        "options": [
+          "Con Rosaura vestida de hombre despeñándose por un monte abrupto junto a Clarín y descubriendo la torre donde está encadenado Segismundo.",
+          "Con una fiesta de bodas en el palacio real.",
+          "Con un duelo en un cementerio nocturno.",
+          "Con una conversación en una posada de Alcalá."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La obra arranca in medias res con la caída del caballo de Rosaura y el encuentro con el cautivo Segismundo.",
+        "explanation_incorrect": "El cementerio es de Don Juan Tenorio y la posada de El sí de las niñas."
+      },
+      {
+        "position": 32,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Soldado rebelde",
+        "statement": "¿Qué decisión polémica toma Segismundo al final de la obra respecto al soldado que encabezó la rebelión para liberarlo?",
+        "options": [
+          "Lo envía preso a la torre, aplicando el principio político de que 'el traidor no es menester siendo la traición pasada'.",
+          "Lo nombra rey de Polonia en su lugar.",
+          "Lo casa con Rosaura.",
+          "Lo premia con la mitad del tesoro."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Como gobernante prudente que restaura la legitimidad, Segismundo castiga la traición al rey aunque le haya beneficiado.",
+        "explanation_incorrect": "Es un rasgo célebre de la concepción política barroca del orden y la lealtad."
+      },
+      {
+        "position": 33,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Matrimonios finales",
+        "statement": "¿Cómo se restablece el orden en el plano amoroso y de honor al final de La vida es sueño?",
+        "options": [
+          "Segismundo casa con Estrella y ordena que Astolfo repare el honor de Rosaura casándose con ella.",
+          "Segismundo se casa con Rosaura y Astolfo huye.",
+          "Todos ingresan en un convento.",
+          "Rosaura mata a Astolfo en duelo."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Segismundo sacrifica su deseo personal por Rosaura para restaurar el honor de esta mediante su boda con Astolfo y asegurar la paz dinástica con Estrella.",
+        "explanation_incorrect": "Es la máxima prueba de su dominio racional de las pasiones."
+      },
+      {
+        "position": 34,
+        "topic_number": 3,
+        "syllabus_ref": "Tema 3.1: Formación de Calderón",
+        "statement": "¿Dónde recibió Calderón su sólida formación humanística y teológica?",
+        "options": [
+          "En el Colegio Imperial de los jesuitas y en las universidades de Alcalá y Salamanca.",
+          "En la Academia de Artes Escénicas de Moscú.",
+          "En la Sorbona de París durante la Revolución Francesa.",
+          "De manera autodidacta sin estudios formales."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Su paso por el Colegio Imperial jesuita y las universidades de Alcalá y Salamanca explica su rigor escolástico y filosófico.",
+        "explanation_incorrect": "Calderón tuvo una esmerada formación universitaria y teológica."
+      },
+      {
+        "position": 35,
+        "topic_number": 3,
+        "syllabus_ref": "Tema 3.1: Dramaturgo cortesano",
+        "statement": "¿Qué cargo desempeñó Calderón a partir de 1635 en el reinado de Felipe IV?",
+        "options": [
+          "Dramaturgo oficial de la corte, escribiendo espectáculos palaciegos y autos sacramentales de gran aparato escénico.",
+          "Alcalde de Fuenteovejuna.",
+          "Censor neoclásico del Teatro de la Cruz.",
+          "Director del Teatro Español en el siglo XIX."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Desde 1635 fue el gran dramaturgo cortesano de Felipe IV, impulsando la escenografía espectacular en el Buen Retiro.",
+        "explanation_incorrect": "Las otras opciones corresponden a épocas o cargos distintos."
+      },
+      {
+        "position": 36,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Caracterización",
+        "statement": "¿Por qué los personajes de Calderón tienden a una caracterización más conceptual que puramente costumbrista?",
+        "options": [
+          "Porque encarnan ideas, dilemas morales o principios universales (libertad, poder, razón, honor), reforzando la dimensión alegórica.",
+          "Porque carecen de nombre propio.",
+          "Porque todos hablan exactamente igual que el gracioso.",
+          "Porque están basados en crónicas periodísticas del siglo XX."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Los personajes calderonianos trascienden lo anecdótico para representar fuerzas morales y filosóficas.",
+        "explanation_incorrect": "Tienen nombres propios y decoro elevado, al servicio de conflictos universales."
+      },
+      {
+        "position": 37,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Comparación con Lope",
+        "statement": "En cuanto a la unidad de acción, ¿en qué se diferencia La vida es sueño del teatro típico de Lope?",
+        "options": [
+          "Presenta una arquitectura más cerrada y orgánica, donde la subtrama de Rosaura converge estrechamente con el conflicto central de Segismundo.",
+          "Contiene diez tramas inconexas sin relación entre sí.",
+          "Elimina toda subtrama secundaria.",
+          "Carece de clímax en la tercera jornada."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Calderón concentra la acción y entrelaza orgánicamente la trama de Rosaura con la de Segismundo.",
+        "explanation_incorrect": "No elimina la subtrama de Rosaura, sino que la integra con rigor arquitectónico."
+      },
+      {
+        "position": 38,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Primer monólogo",
+        "statement": "En su primer monólogo en la torre ('¡Ay mísero de mí, y ay infelice!'), ¿con qué elementos compara Segismundo su falta de libertad?",
+        "options": [
+          "Con el ave, el bruto, el pez y el arroyo, que gozan de libertad natural mientras él, teniendo más alma y albedrío, vive preso.",
+          "Con las máquinas de vapor de las fábricas.",
+          "Con los ciudadanos libres de Atenas.",
+          "Con los actores de un corral de comedias."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Mediante una escala natural (ave, bruto, pez, arroyo), Segismundo denuncia la injusticia de estar privado de libertad.",
+        "explanation_incorrect": "Es uno de los pasajes más célebres de la lírica dramática barroca."
+      },
+      {
+        "position": 39,
+        "topic_number": 3,
+        "syllabus_ref": "Tema 3.5: El alcalde de Zalamea",
+        "statement": "¿Qué otro drama célebre de Calderón aborda el conflicto entre el honor de un villano (Pedro Crespo) y el abuso de un capitán militar?",
+        "options": [
+          "El alcalde de Zalamea.",
+          "Don Gil de las calzas verdes.",
+          "El sí de las niñas.",
+          "La taberna fantástica."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El alcalde de Zalamea defiende que el honor es patrimonio del alma ('el honor es patrimonio del alma, y el alma sólo es de Dios').",
+        "explanation_incorrect": "Las demás obras son de Tirso, Moratín y Sastre."
+      },
+      {
+        "position": 40,
+        "topic_number": 3,
+        "syllabus_ref": "La vida es sueño: Valoración global",
+        "statement": "¿Qué síntesis logra Calderón en La vida es sueño dentro de la historia del teatro?",
+        "options": [
+          "Sintetiza espectáculo barroco, poesía conceptista y profunda reflexión metafísica sobre la libertad y el poder.",
+          "Inaugura el teatro del absurdo.",
+          "Aplica el naturalismo científico de Émile Zola.",
+          "Suprime la dimensión ética del drama."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La vida es sueño es una cumbre del teatro europeo por unir eficacia escénica, lirismo y pensamiento filosófico.",
+        "explanation_incorrect": "Pertenece plenamente al Barroco español, no al naturalismo ni al absurdo."
+      }
+    ]
+  },
+  {
+    "id": "thematic-04",
+    "title": "Simulacro Temático 4: Leandro Fernández de Moratín y El sí de las niñas",
+    "description": "El Neoclasicismo y la Ilustración en España, las tres unidades, la reforma teatral de Moratín y análisis de El sí de las niñas.",
+    "exam_type": "thematic",
+    "topic_number": 4,
+    "is_active": true,
+    "fragment_author": "Leandro Fernández de Moratín",
+    "fragment_work": "El sí de las niñas",
+    "fragment_act_scene": "Acto I, Escena I (inicio de la obra en la posada de Alcalá de Henares)",
+    "fragment_edition": "Edición de Jesús Pérez Magallón",
+    "fragment_text": "La escena es en una posada en Alcalá de Henares.\nEl teatro representa una sala de paso con cuatro puertas de habitaciones para huéspedes, numeradas todas. Una más grande en el foro, con escalera que conduce al piso bajo de la casa. Ventana de antepecho a un lado. Una mesa en medio, con banco, sillas, etc.\nLa acción empieza a las siete de la tarde y acaba a las cinco de la mañana siguiente.\n\nACTO PRIMERO\nESCENA I\nD. DIEGO, SIMÓN\nSale D. Diego de su cuarto. Simón, que está sentado en una silla, se levanta.\n\nD. DIEGO.— ¿No han venido todavía?\nSIMÓN.— No, señor.\nD. DIEGO.— Despacio la han tomado, por cierto.\nSIMÓN.— Como su tía la quiere tanto, según parece, y no la ha visto desde que la llevaron a Guadalajara...\nD. DIEGO.— Sí. Yo no digo que no la viese, pero con media hora de visita y cuatro lágrimas estaba concluido.\nSIMÓN.— Ello también ha sido extraña determinación la de estarse usted dos días enteros sin salir de la posada. Cansa el leer, cansa el dormir... Y, sobre todo, cansa la mugre del cuarto, las sillas desvencijadas, las estampas del hijo pródigo, el ruido de campanillas y cascabeles y la conversación ronca de carromateros y patanes, que no permiten un instante de quietud.\nD. DIEGO.— Ha sido conveniente el hacerlo así. Aquí me conocen todos, y no he querido que nadie me vea.",
+    "dev_q1_prompt": "Analiza cómo plantea Moratín desde esta primera escena la situación inicial y las tensiones latentes de El sí de las niñas: qué revela el comportamiento reservado de Don Diego y cómo se caracteriza la relación entre amo y criado.",
+    "dev_q2_prompt": "Examina la acotación inicial y el diálogo de este fragmento para explicar cómo se cumplen los principios del teatro neoclásico (las tres unidades clásicas, la verosimilitud, el decoro y el uso de la prosa natural).",
+    "dev_rubric": {
+      "q1_max_points": 30,
+      "q1_criteria": [
+        "Identificación del planteamiento inicial: la espera de Doña Francisca y Doña Irene en la posada de Alcalá de Henares y la reserva de Don Diego ('no he querido que nadie me vea') (10 pts).",
+        "Explicación de las tensiones psicológicas y morales latentes (la edad madura de Don Diego, sus dudas o pudor ante un matrimonio concertado con una joven) (10 pts).",
+        "Análisis de la relación verosímil y cotidiana entre Don Diego y Simón (confianza moderada, contraste con el gracioso barroco) (10 pts)."
+      ],
+      "q1_model_answer": "El fragmento abre El sí de las niñas situando al espectador en la espera previa al encuentro. Don Diego aguarda impaciente la llegada de Doña Francisca y su madre, pero confiesa haberse ocultado dos días en la posada para evitar ser visto por conocidos de Alcalá, lo que sugiere ya cierta incomodidad o cautela ante su matrimonio concertado. Frente al criado barroco bufonesco, Simón dialoga con naturalidad y sentido común, quejándose de la incomodidad de la posada y permitiendo que la exposición avance de forma verosímil.",
+      "q2_max_points": 30,
+      "q2_criteria": [
+        "Análisis exacto del cumplimiento de las tres unidades en la acotación inicial: lugar único (sala de paso de una posada en Alcalá), tiempo reducido (de siete de la tarde a cinco de la mañana, menos de 24 h) y unidad de acción (12 pts).",
+        "Estudio del realismo funcional de la acotación (cuatro puertas numeradas, escalera, ventana, mesa) y del lenguaje en prosa clara, natural y decorosa (10 pts).",
+        "Contextualización en el Neoclasicismo español de principios del XIX (1806) y el ideal ilustrado de 'enseñar deleitando' frente al Barroco (8 pts)."
+      ],
+      "q2_model_answer": "La acotación inicial es un manifiesto de la poética neoclásica: fija un único espacio realista y cotidiano (la sala de paso con cuatro puertas numeradas de una posada en Alcalá de Henares) y delimita un tiempo continuo de apenas diez horas (de las siete de la tarde a las cinco de la mañana), cumpliendo estrictamente las unidades de lugar y tiempo junto a una única acción. El diálogo emplea una prosa clara, natural y verosímil, alejada del artificio barroco, con descripciones precisas de la vida cotidiana ('sillas desvencijadas', 'estampas del hijo pródigo') propias del teatro ilustrado de 1806.",
+      "spelling_penalty": 0.2
+    },
+    "questions": [
+      {
+        "position": 1,
+        "topic_number": 4,
+        "syllabus_ref": "Tema 4.1: Contexto del Neoclasicismo",
+        "statement": "¿Con qué movimiento filosófico y cultural se relaciona estrechamente el Neoclasicismo español del siglo XVIII?",
+        "options": [
+          "Con la Ilustración y el reformismo borbónico.",
+          "Con el desengaño contrarreformista del siglo XVII.",
+          "Con el surrealismo vanguardista.",
+          "Con el Romanticismo medievalista."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El Neoclasicismo traduce al arte los ideales de la Ilustración: razón, progreso, educación y reforma de costumbres.",
+        "explanation_incorrect": "Es un movimiento ilustrado del siglo XVIII y albores del XIX."
+      },
+      {
+        "position": 2,
+        "topic_number": 4,
+        "syllabus_ref": "Tema 4.2: Poética neoclásica",
+        "statement": "¿Cuál es la finalidad principal del teatro según la poética neoclásica?",
+        "options": [
+          "'Enseñar deleitando': educar al ciudadano, corregir costumbres y conducirlo a un juicio razonado.",
+          "Desbordar las pasiones irracionales mediante fantasmas y cementerios.",
+          "Romper todas las normas clásicas para agradar al vulgo.",
+          "Sustituir la palabra por el trance corporal."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El teatro neoclásico tiene una función pedagógica, moral y cívica basada en la razón.",
+        "explanation_incorrect": "Los fantasmas corresponden al Romanticismo y la ruptura de normas al Barroco."
+      },
+      {
+        "position": 3,
+        "topic_number": 4,
+        "syllabus_ref": "Tema 4.2: Principios formales",
+        "statement": "¿Qué postura adopta el Neoclasicismo respecto a la mezcla de lo trágico y lo cómico propia del Barroco?",
+        "options": [
+          "La rechaza y defiende la separación y pureza de los géneros.",
+          "La exige como regla obligatoria.",
+          "La sustituye por el esperpento.",
+          "No tiene opinión sobre los géneros."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El Neoclasicismo exige pureza genérica, verosimilitud y equilibrio frente a la mezcla barroca.",
+        "explanation_incorrect": "La mezcla de lo trágico y lo cómico es propia de Lope y del Romanticismo, rechazada por los ilustrados."
+      },
+      {
+        "position": 4,
+        "topic_number": 4,
+        "syllabus_ref": "Tema 4.3: Otros autores neoclásicos",
+        "statement": "¿Qué otro autor neoclásico español escribió la célebre tragedia Raquel?",
+        "options": [
+          "Vicente García de la Huerta.",
+          "José Zorrilla.",
+          "Alfonso Sastre.",
+          "Tirso de Molina."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Vicente García de la Huerta destacó con su tragedia neoclásica Raquel (junto a Nicolás Fernández de Moratín con Hormesinda).",
+        "explanation_incorrect": "Los demás autores pertenecen a otros siglos y movimientos."
+      },
+      {
+        "position": 5,
+        "topic_number": 4,
+        "syllabus_ref": "Tema 4.3: Ramón de la Cruz",
+        "statement": "¿Qué género popular cultivó Ramón de la Cruz en el siglo XVIII, paralelo al teatro reformista neoclásico?",
+        "options": [
+          "El sainete costumbrista.",
+          "El auto sacramental.",
+          "El teatro posdramático.",
+          "El drama romántico."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Ramón de la Cruz representó la vertiente popular del siglo XVIII con sus sainetes costumbristas.",
+        "explanation_incorrect": "No cultivó autos sacramentales ni dramas románticos."
+      },
+      {
+        "position": 6,
+        "topic_number": 4,
+        "syllabus_ref": "Tema 4.2.1: Moratín en su contexto",
+        "statement": "¿Por qué sufrió dificultades y acabó exiliado Leandro Fernández de Moratín tras la restauración absolutista?",
+        "options": [
+          "Por su postura moderadamente afrancesada derivada de su afinidad con las ideas ilustradas.",
+          "Por haber liderado la rebelión de Fuenteovejuna.",
+          "Por sus autos sacramentales eucarísticos.",
+          "Por su apoyo al carlismo absolutista."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Su vinculación con los círculos ilustrados y su afrancesamiento moderado durante el periodo napoleónico lo llevaron al exilio, muriendo en París en 1828.",
+        "explanation_incorrect": "Moratín defendía las reformas ilustradas y no el absolutismo."
+      },
+      {
+        "position": 7,
+        "topic_number": 4,
+        "syllabus_ref": "Tema 4.2.4: Obras de Moratín",
+        "statement": "¿En qué obra metateatral de 1792 satirizó Moratín los excesos del teatro barroco tardío y defendió la reforma ilustrada?",
+        "options": [
+          "La comedia nueva o El café.",
+          "Don Juan Tenorio.",
+          "Luces de Bohemia.",
+          "El viejo y la niña."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La comedia nueva o El café (1792) es una sátira metateatral contra las comedias heroicas disparatadas de su tiempo.",
+        "explanation_incorrect": "El viejo y la niña trata ya el matrimonio desigual; las otras dos no son de Moratín."
+      },
+      {
+        "position": 8,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Datos básicos",
+        "statement": "¿En qué año y teatro madrileño se estrenó El sí de las niñas?",
+        "options": [
+          "En 1806, en el Teatro de la Cruz de Madrid.",
+          "En 1635, en el Corral del Príncipe.",
+          "En 1844, en el Teatro de la Cruz.",
+          "En 1934, en el Teatro Español."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El sí de las niñas se estrenó con gran éxito en 1806 en el Teatro de la Cruz de Madrid.",
+        "explanation_incorrect": "1844 es el estreno de Don Juan Tenorio y 1934 el de Yerma."
+      },
+      {
+        "position": 9,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Tema principal",
+        "statement": "¿Cuál es el tema principal de El sí de las niñas?",
+        "options": [
+          "La crítica al matrimonio impuesto por conveniencia y la defensa del consentimiento libre y de una educación racional.",
+          "La venganza sangrienta de un marido engañado.",
+          "La redención de un libertino por un fantasma.",
+          "La lucha armada contra el feudalismo."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Moratín cuestiona los matrimonios concertados y la educación femenina basada en la obediencia ciega.",
+        "explanation_incorrect": "Es una comedia moral de costumbres sobre la autoridad, la educación y la libertad de elección."
+      },
+      {
+        "position": 10,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Significado del título",
+        "statement": "¿Qué problematiza el 'sí' al que alude el título de la obra?",
+        "options": [
+          "Que el 'sí' pronunciado por las jóvenes educadas en la sumisión no es un consentimiento libre, sino una obediencia condicionada por el miedo y la presión.",
+          "Que las niñas siempre dicen la verdad con entusiasmo.",
+          "Que el matrimonio debe aprobarse por votación popular.",
+          "Que Doña Irene obliga a Don Carlos a decir sí."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Moratín distingue entre obediencia formal y consentimiento auténtico nacido de la voluntad libre.",
+        "explanation_incorrect": "El título es irónico y crítico respecto a la falsa libertad de las jóvenes."
+      },
+      {
+        "position": 11,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Argumento",
+        "statement": "¿Qué parentesco une a Don Diego y a Don Carlos en El sí de las niñas?",
+        "options": [
+          "Don Carlos es sobrino de Don Diego.",
+          "Don Carlos es hijo de Doña Irene.",
+          "Don Carlos es criado de la posada.",
+          "Son hermanos gemelos."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Don Carlos (que al principio oculta su identidad bajo el nombre de Don Félix) es sobrino de Don Diego.",
+        "explanation_incorrect": "El parentesco tío-sobrino intensifica el conflicto moral cuando Don Diego descubre que ambos aman a Paquita."
+      },
+      {
+        "position": 12,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Desenlace",
+        "statement": "¿Cómo se resuelve el conflicto dramático en el tercer acto de El sí de las niñas?",
+        "options": [
+          "Don Diego comprende el amor entre Paquita y Don Carlos, renuncia voluntariamente al matrimonio y bendice la unión de los jóvenes.",
+          "Don Diego mata en duelo a Don Carlos.",
+          "Paquita es encerrada de por vida en el convento de Guadalajara.",
+          "Doña Irene huye con el dinero de Don Diego."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El desenlace ilustrado se resuelve mediante la razón, el diálogo y la renuncia ética de Don Diego.",
+        "explanation_incorrect": "No hay violencia ni castigo trágico, sino corrección racional de las costumbres."
+      },
+      {
+        "position": 13,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Espacio dramático",
+        "statement": "¿Dónde transcurre íntegramente toda la acción de El sí de las niñas?",
+        "options": [
+          "En la sala de paso de una posada en Alcalá de Henares.",
+          "En tres escenarios distintos: Madrid, Guadalajara y Zaragoza.",
+          "En el palacio real de Polonia.",
+          "En un panteón sevillano."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Cumpliendo la unidad de lugar, toda la obra sucede en la sala de paso de una posada de Alcalá de Henares.",
+        "explanation_incorrect": "Alcalá de Henares es el único espacio escénico de toda la pieza."
+      },
+      {
+        "position": 14,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Tiempo dramático",
+        "statement": "¿Cuánto dura exactamente la acción dramática de El sí de las niñas?",
+        "options": [
+          "Diez horas: empieza a las siete de la tarde y acaba a las cinco de la mañana siguiente.",
+          "Tres meses completos.",
+          "Varios años divididos en dos partes.",
+          "Una semana."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La obra respeta estrictamente la unidad de tiempo clásica al concentrar toda la acción en una sola noche.",
+        "explanation_incorrect": "No hay saltos de meses ni de años."
+      },
+      {
+        "position": 15,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Personajes",
+        "statement": "¿Qué mentalidad encarna Doña Irene, madre de Paquita?",
+        "options": [
+          "El conservadurismo social tradicional que defiende el matrimonio por conveniencia económica y la obediencia filial ciega.",
+          "El reformismo ilustrado más avanzado.",
+          "La rebeldía romántica contra la iglesia.",
+          "La sabiduría filosófica barroca."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Doña Irene actúa por inercia cultural, egoísmo y preocupación económica, sirviendo de contrapunto ideológico a Don Diego.",
+        "explanation_incorrect": "Doña Irene representa precisamente la costumbre tradicional que Moratín critica."
+      },
+      {
+        "position": 16,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Personajes",
+        "statement": "¿Por qué se afirma que Don Diego experimenta el verdadero arco dramático de la obra?",
+        "options": [
+          "Porque pasa de ejercer una autoridad paternalista convencida de su derecho a reflexionar, escuchar la verdad y rectificar su decisión.",
+          "Porque al final se vuelve tiránico y encierra a todos.",
+          "Porque permanece idéntico de principio a fin.",
+          "Porque descubre que es hijo de un rey."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La evolución racional y ética de Don Diego materializa el ideal ilustrado de someter los deseos propios al juicio justo.",
+        "explanation_incorrect": "Don Diego es el eje moral dinámico de la comedia."
+      },
+      {
+        "position": 17,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Personajes",
+        "statement": "¿Qué papel cumplen los criados Rita y Simón (y Calamocha) en El sí de las niñas?",
+        "options": [
+          "Son figuras funcionales y verosímiles que median, facilitan la comunicación e informan, sin convertirse en graciosos bufonescos barrocos.",
+          "Son los verdaderos protagonistas trágicos que mueren al final.",
+          "Hablan en verso culterano para confundir al público.",
+          "Dirigen una revuelta popular contra la posada."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Rita apoya a Paquita y Simón sirve a Don Diego con naturalidad realista y función práctica en la trama.",
+        "explanation_incorrect": "No hay revuelta ni verso culterano en Moratín."
+      },
+      {
+        "position": 18,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Lenguaje y estilo",
+        "statement": "¿En qué forma expresiva está escrita El sí de las niñas?",
+        "options": [
+          "En prosa clara, natural, sobria y elegante, cercana a la conversación culta de su tiempo.",
+          "En verso polimétrico con predominio de décimas y romances.",
+          "En prosa vanguardista fragmentada sin signos de puntuación.",
+          "En verso alejandrino."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Moratín emplea una prosa contenida y racional que refuerza la verosimilitud y la finalidad didáctica.",
+        "explanation_incorrect": "El sí de las niñas está escrita íntegramente en prosa, no en verso."
+      },
+      {
+        "position": 19,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Lenguaje y silencio",
+        "statement": "¿Qué valor expresivo tiene el silencio en el personaje de Doña Francisca (Paquita)?",
+        "options": [
+          "Revela su conflicto interior entre la obediencia impuesta y su amor por Don Carlos, denunciando la educación represiva que le impide expresarse.",
+          "Indica que Paquita no sabe hablar español.",
+          "Sirve para alargar artificialmente la función.",
+          "Demuestra que está plenamente feliz con Don Diego."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El contraste entre lo que Paquita calla por temor reverencial y lo que siente es una de las mayores sutilezas psicológicas de Moratín.",
+        "explanation_incorrect": "Su silencio es síntoma de opresión educativa, no de felicidad."
+      },
+      {
+        "position": 20,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Naturaleza de la crítica",
+        "statement": "¿Por qué se califica el teatro de Moratín de 'reformista' y no de 'revolucionario'?",
+        "options": [
+          "Porque no pretende destruir el orden social ni la autoridad familiar, sino corregir sus abusos mediante la razón y el diálogo.",
+          "Porque defiende el absolutismo feudal sin cambios.",
+          "Porque propone abolir el matrimonio por ley.",
+          "Porque incita a la violencia armada."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El reformismo ilustrado busca perfeccionar las costumbres sociales desde la moderación y la educación, sin rupturas violentas.",
+        "explanation_incorrect": "No propone abolir el sistema ni recurre a la violencia."
+      },
+      {
+        "position": 21,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Estructura",
+        "statement": "¿Cuántos actos tiene El sí de las niñas?",
+        "options": [
+          "Tres actos (planteamiento, desarrollo y desenlace).",
+          "Cinco actos.",
+          "Siete cuadros épicos.",
+          "Dos partes con prólogo."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Moratín organiza la comedia en tres actos cerrados y perfectamente equilibrados.",
+        "explanation_incorrect": "No tiene cinco actos ni siete cuadros."
+      },
+      {
+        "position": 22,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Función de la posada",
+        "statement": "Además de cumplir la unidad de lugar, ¿qué valor dramático aporta que la acción ocurra en una posada?",
+        "options": [
+          "Es un lugar de tránsito, espera y negociación donde convergen personajes de distintos orígenes en un espacio cerrado que intensifica la presión sobre Paquita.",
+          "Permite introducir barcos piratas en escena.",
+          "Simboliza el más allá y la muerte.",
+          "Impide que Don Carlos pueda llegar."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La sala de paso de la posada hace verosímiles los encuentros, escuchas y conversaciones privadas en un espacio cerrado.",
+        "explanation_incorrect": "Es un espacio realista y cotidiano, no simbólico-sobrenatural."
+      },
+      {
+        "position": 23,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Clímax",
+        "statement": "¿En qué consiste el clímax de El sí de las niñas?",
+        "options": [
+          "En la toma de conciencia ética de Don Diego al interceptar la carta/descubrir la verdad del amor entre Paquita y Don Carlos.",
+          "En un duelo a espada entre Don Diego y Don Carlos.",
+          "En el derrumbe físico de la posada.",
+          "En la muerte repentina de Doña Irene."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El clímax neoclásico es moral y racional: el momento en que la verdad sale a la luz y exige una decisión justa.",
+        "explanation_incorrect": "No hay duelos ni muertes en la comedia moratiniana."
+      },
+      {
+        "position": 24,
+        "topic_number": 4,
+        "syllabus_ref": "Tema 4.2.4: Otras obras de Moratín",
+        "statement": "¿Qué comedia anterior de Moratín (1790) anticipa ya el tema del matrimonio desigual entre un hombre mayor y una joven?",
+        "options": [
+          "El viejo y la niña.",
+          "Fuenteovejuna.",
+          "La malquerida.",
+          "Yerma."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El viejo y la niña (1790) y El barón (1803) abordan ya la crítica a los matrimonios impuestos que culmina en El sí de las niñas.",
+        "explanation_incorrect": "Las demás obras no son de Moratín."
+      },
+      {
+        "position": 25,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Recepción",
+        "statement": "¿Cómo fue recibida El sí de las niñas en su época?",
+        "options": [
+          "Con gran éxito de público, aunque generó controversia en sectores conservadores e inquisitoriales por su crítica a la autoridad paterna y la educación conventual.",
+          "Fue un fracaso absoluto que duró un solo día en cartel.",
+          "Pasó totalmente desapercibida hasta el siglo XXI.",
+          "Fue prohibida antes de escribirse."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Tuvo un enorme éxito teatral en 1806, pero suscitó recelos en los sectores más conservadores (y posterior censura inquisitorial).",
+        "explanation_incorrect": "Fue la obra más exitosa de Moratín en su tiempo."
+      },
+      {
+        "position": 26,
+        "topic_number": 4,
+        "syllabus_ref": "Tema 4.1: Disputa teatral del XVIII",
+        "statement": "¿Qué disputa estética atravesó el teatro español del siglo XVIII?",
+        "options": [
+          "El enfrentamiento entre los ilustrados defensores del 'teatro nuevo' neoclásico y el público/autores apegados al gusto barroco.",
+          "La disputa entre teatro épico de Brecht y teatro de la crueldad.",
+          "La polémica sobre el uso de proyecciones de cine.",
+          "El debate sobre la supermarioneta de Craig."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Los ilustrados criticaban el exceso e inverosimilitud del Barroco tardío, mientras parte del público encontraba frío el rigor neoclásico.",
+        "explanation_incorrect": "Las demás opciones pertenecen al siglo XX."
+      },
+      {
+        "position": 27,
+        "topic_number": 4,
+        "syllabus_ref": "Tema 4.2: Influencias europeas",
+        "statement": "¿Qué dramaturgos del clasicismo francés del siglo XVII influyeron decisivamente en los neoclásicos españoles?",
+        "options": [
+          "Corneille, Racine y Molière.",
+          "Bertolt Brecht y Erwin Piscator.",
+          "Antonin Artaud y Fernando Arrabal.",
+          "Shakespeare y Marlowe."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El modelo clásico francés (Corneille, Racine, Molière) sirvió de puente para reinterpretar la Poética de Aristóteles en la España ilustrada.",
+        "explanation_incorrect": "Los demás autores pertenecen a otras tradiciones o siglos."
+      },
+      {
+        "position": 28,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Decoro lingüístico",
+        "statement": "¿Cómo se manifiesta el principio del decoro en el habla de Doña Irene?",
+        "options": [
+          "En su tono convencional, repetitivo, vanidoso y lleno de lugares comunes que reflejan su mentalidad tradicional.",
+          "En su uso de versos gongorinos cultísimos.",
+          "En su silencio absoluto durante toda la obra.",
+          "En sus discursos filosóficos ilustrados."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Cada personaje habla según su carácter y formación: Doña Irene parlotea con tópicos y autocomplacencia, frente a la sobriedad reflexiva de Don Diego.",
+        "explanation_incorrect": "No habla en verso ni pronuncia discursos ilustrados."
+      },
+      {
+        "position": 29,
+        "topic_number": 4,
+        "syllabus_ref": "Tema 4.3: Nicolás Fernández de Moratín",
+        "statement": "¿Quién fue Nicolás Fernández de Moratín en relación con el autor de El sí de las niñas?",
+        "options": [
+          "Su padre, también escritor ilustrado y autor de la tragedia neoclásica Hormesinda.",
+          "Su sobrino, protagonista de la obra.",
+          "Un dramaturgo romántico enemigo suyo.",
+          "El dueño de la posada de Alcalá."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Nicolás Fernández de Moratín (1737–1780) fue padre de Leandro y uno de los pioneros de la reforma neoclásica.",
+        "explanation_incorrect": "Era su padre y predecesor en el ideario neoclásico."
+      },
+      {
+        "position": 30,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Educación femenina",
+        "statement": "¿Qué crítica concreta dirige Don Diego a la educación que ha recibido Paquita en el convento?",
+        "options": [
+          "Que se le ha enseñado a callar, fingir y obedecer ciegamente en lugar de cultivar la sinceridad, el juicio propio y la virtud auténtica.",
+          "Que ha aprendido demasiadas matemáticas y filosofía.",
+          "Que la han educado para ser actriz de corrales.",
+          "Que le han enseñado a desobedecer siempre a su madre."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Don Diego pronuncia en el acto III una célebre crítica contra una educación que confunde la virtud con el miedo y la hipocresía.",
+        "explanation_incorrect": "La crítica apunta precisamente a la sumisión y falta de sinceridad impuestas a las jóvenes."
+      },
+      {
+        "position": 31,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Proyección posterior",
+        "statement": "¿De qué género del siglo XIX se considera referente directo El sí de las niñas?",
+        "options": [
+          "Del drama burgués (por situar en el centro conflictos domésticos, educativos y morales cotidianos).",
+          "Del esperpento grotesco.",
+          "Del auto sacramental.",
+          "De la tragedia griega coral."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Por su realismo cotidiano, prosa natural y conflictividad familiar, Moratín sienta las bases del drama burgués decimonónico.",
+        "explanation_incorrect": "No anticipa el esperpento ni el auto sacramental."
+      },
+      {
+        "position": 32,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Personaje de Don Carlos",
+        "statement": "¿Qué rasgos definen a Don Carlos en El sí de las niñas?",
+        "options": [
+          "Joven militar honesto, respetuoso y sincero, capaz de amar sin interés económico y de acatar con dolor la autoridad de su tío hasta que se revela la verdad.",
+          "Un seductor libertino que apuesta cuántas mujeres conquista.",
+          "Un viejo avaro que busca la dote de Doña Irene.",
+          "Un criado burlón."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Don Carlos encarna el modelo de juventud honrada e ilustrada, opuesto al libertinaje donjuanesco.",
+        "explanation_incorrect": "El seductor de apuestas es Don Juan Tenorio, no Don Carlos."
+      },
+      {
+        "position": 33,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Tipo de diálogo",
+        "statement": "¿Qué caracteriza el diálogo en El sí de las niñas frente al de la tragedia barroca?",
+        "options": [
+          "Predomina la argumentación lógica, el intercambio razonado y el tono conversacional verosímil sobre la declamación retórica.",
+          "Abundan las metáforas cósmicas y el hipérbaton culterano.",
+          "Se basa en diálogos absurdos sin sentido lógico.",
+          "Los personajes nunca se responden entre sí."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La palabra en Moratín no busca deslumbrar retóricamente sino convencer mediante la razón y la naturalidad.",
+        "explanation_incorrect": "El hipérbaton culterano es barroco y el absurdo es del siglo XX."
+      },
+      {
+        "position": 34,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Edad de los personajes",
+        "statement": "¿Qué dato fundamental genera la asimetría del matrimonio concertado en El sí de las niñas?",
+        "options": [
+          "Don Diego tiene 59 años y Doña Francisca (Paquita) es una joven de 16 años.",
+          "Ambos tienen 18 años y se aman en secreto.",
+          "Paquita es mayor que Don Diego.",
+          "Don Carlos tiene 70 años."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La enorme diferencia de edad (59 años frente a 16) subraya lo antinatural e injusto de los enlaces concertados por conveniencia.",
+        "explanation_incorrect": "El tema del matrimonio desigual por edad es central en Moratín."
+      },
+      {
+        "position": 35,
+        "topic_number": 4,
+        "syllabus_ref": "Tema 4.1: Instituciones ilustradas",
+        "statement": "¿Qué instituciones culturales se fortalecieron en la España ilustrada del siglo XVIII?",
+        "options": [
+          "Academias, bibliotecas y sociedades económicas orientadas a la divulgación y el progreso.",
+          "Únicamente los corrales de comedias barrocos.",
+          "Los teatros vanguardistas de París.",
+          "Las compañías ambulantes medievales."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El reformismo borbónico impulsó academias, bibliotecas y sociedades económicas de amigos del país.",
+        "explanation_incorrect": "Los corrales pertenecen al Siglo de Oro."
+      },
+      {
+        "position": 36,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Conflicto",
+        "statement": "¿Entre qué mentalidades opuestas se produce el conflicto moral de El sí de las niñas?",
+        "options": [
+          "Entre la tradición acrítica y autoritaria (Doña Irene) y la razón reformista ilustrada (Don Diego).",
+          "Entre campesinos y nobles feudales.",
+          "Entre el cielo y el infierno.",
+          "Entre actores y marionetas."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "No es un conflicto de clases sociales ni metafísico, sino un choque de mentalidades educativas y morales.",
+        "explanation_incorrect": "Las demás oposiciones corresponden a Fuenteovejuna, Don Juan o Gordon Craig."
+      },
+      {
+        "position": 37,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Estructura del Acto II",
+        "statement": "¿Qué ocurre en el Acto II de El sí de las niñas que intensifica el conflicto?",
+        "options": [
+          "Llega Don Carlos a la posada, se entrevista en secreto con Paquita y empiezan los malentendidos y revelaciones parciales.",
+          "Se celebra la boda entre Don Diego y Paquita.",
+          "Don Diego viaja a Madrid.",
+          "Aparece el fantasma del padre de Paquita."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El Acto II desarrolla el nudo con la llegada de Don Carlos (Don Félix) y el encuentro nocturno previo a la revelación del Acto III.",
+        "explanation_incorrect": "No hay boda con Don Diego ni fantasmas."
+      },
+      {
+        "position": 38,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Verosimilitud",
+        "statement": "¿Por qué prescinde Moratín de tramas secundarias autónomas o giros inverosímiles en El sí de las niñas?",
+        "options": [
+          "Para respetar la unidad de acción y reforzar la verosimilitud y concentración psicológica del conflicto.",
+          "Porque no sabía escribir escenas de enredo.",
+          "Porque le faltó tiempo para terminar la obra.",
+          "Por imitación del teatro del absurdo."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La economía dramática y la concentración en un solo conflicto son exigencias esenciales de la estética neoclásica.",
+        "explanation_incorrect": "Es una decisión estética deliberada y rigurosa."
+      },
+      {
+        "position": 39,
+        "topic_number": 4,
+        "syllabus_ref": "El sí de las niñas: Valores defendidos",
+        "statement": "¿Qué valores morales ilustra el desenlace de El sí de las niñas?",
+        "options": [
+          "La sinceridad, la racionalidad, la coherencia ética y el respeto a la dignidad y libertad individual.",
+          "La obediencia ciega y el interés económico.",
+          "La venganza de sangre.",
+          "El desprecio por la educación."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Don Diego antepone la verdad y la felicidad justa de los jóvenes a su orgullo o deseo personal.",
+        "explanation_incorrect": "La obra critica precisamente la obediencia ciega y el interés económico."
+      },
+      {
+        "position": 40,
+        "topic_number": 4,
+        "syllabus_ref": "Tema 4.2.2: Importancia de Moratín",
+        "statement": "¿Qué demostró Leandro Fernández de Moratín en la historia del teatro español?",
+        "options": [
+          "Que el teatro español podía aplicar con rigor los principios clásicos (unidades, verosimilitud, finalidad moral) sin perder eficacia escénica ni emoción.",
+          "Que el teatro solo funciona si rompe todas las reglas.",
+          "Que la prosa es incompatible con la comedia.",
+          "Que el público español rechazaba todas las comedias de costumbres."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Moratín logró el equilibrio perfecto entre doctrina neoclásica y eficacia teatral viva.",
+        "explanation_incorrect": "El éxito de El sí de las niñas probó que el modelo ilustrado podía triunfar en escena."
+      }
+    ]
+  },
+  {
+    "id": "thematic-05",
+    "title": "Simulacro Temático 5: José Zorrilla y Don Juan Tenorio",
+    "description": "El Romanticismo español, ruptura con el Neoclasicismo, el héroe romántico, reelaboración del mito de Don Juan y análisis de Don Juan Tenorio.",
+    "exam_type": "thematic",
+    "topic_number": 5,
+    "is_active": true,
+    "fragment_author": "José Zorrilla",
+    "fragment_work": "Don Juan Tenorio",
+    "fragment_act_scene": "Parte Primera, Acto I, Escena XII",
+    "fragment_edition": "Colección Averroes, Consejería de Educación y Ciencia, Junta de Andalucía",
+    "fragment_text": "D. GONZALO.— Antes, don Juan, de salir\nde donde oírme podáis,\nes necesario que oigáis\nlo que os tengo que decir.\nVuestro buen padre don Diego,\nporque pleitos acomoda,\nos apalabró una boda\nque iba a celebrarse luego;\npero por mí mismo yo,\nlo que erais queriendo ver,\nvine aquí al anochecer,\ny el veros me avergonzó.\nD. JUAN.— ¡Por Satanás, viejo insano,\nque no sé cómo he tenido\ncalma para haberte oído\nsin asentarte la mano!\nPero di pronto quién eres,\nporque me siento capaz\nde arrancarte el antifaz\ncon el alma que tuvieres.\n...\nD. GONZALO.— Mira, pues.\nD. JUAN.— ¡Don Gonzalo!\nD. GONZALO.— El mismo soy.\nY adiós, don Juan: mas desde hoy\nno penséis en doña Inés.\nPorque antes que consentir\nen que se case con vos,\nel sepulcro, ¡juro a Dios!,\npor mi mano la he de abrir.\nD. JUAN.— Me hacéis reír, don Gonzalo;\npues venirme a provocar,\nes como ir a amenazar\na un león con un mal palo.\nY pues hay tiempo, advertir\nos quiero a mi vez a vos,\nque o me la dais, o ¡por Dios,\nque a quitárosla he de ir!\n...\nD. DIEGO.— No puedo más escucharte,\nvil don Juan, porque recelo\nque hay algún rayo en el cielo\npreparado a aniquilarte.\n...\nSigue, pues, con ciego afán\nen tu torpe frenesí,\nmas nunca vuelvas a mí;\nno te conozco, don Juan.",
+    "dev_q1_prompt": "Analiza el conflicto moral, social y generacional que se desencadena en esta escena de Don Juan Tenorio: caracteriza a los tres personajes presentes (Don Juan, Don Gonzalo y Don Diego) y explica cómo anticipa el pasaje la evolución posterior de la obra.",
+    "dev_q2_prompt": "Comenta los rasgos formales y estilísticos del fragmento (versificación, tono exaltado, imágenes, uso del antifaz y simbolismo) y sitúa la obra dentro del Romanticismo español frente al Neoclasicismo y al mito barroco de Tirso.",
+    "dev_rubric": {
+      "q1_max_points": 30,
+      "q1_criteria": [
+        "Identificación del choque frontal entre el individualismo rebelde y orgulloso de Don Juan y la autoridad moral/paterna encarnada por Don Gonzalo y Don Diego (10 pts).",
+        "Caracterización precisa de los tres personajes en el fragmento: Don Juan (libertino desafiante), Don Gonzalo (defensor rígido del honor y de su hija Inés), Don Diego (padre desengañado que repudia al hijo) (10 pts).",
+        "Conexión con la estructura de la obra: ruptura del compromiso formal, apuesta redoblada y anticipación de la muerte de Don Gonzalo y el juicio sobrenatural de la Parte Segunda (10 pts)."
+      ],
+      "q1_model_answer": "La escena enfrenta al héroe romántico rebelde con las dos figuras de autoridad moral y paterna: Don Gonzalo de Ulloa (padre de Doña Inés) y Don Diego Tenorio (padre del propio Don Juan). Ambos han acudido embozados a la hostería y quedan horrorizados ante el cinismo de la apuesta de Don Juan. Frente a la ruptura de la boda, Don Juan responde con soberbia y desafío ('o me la dais, o a quitárosla he de ir'), rompiendo los lazos familiares y sociales. Este enfrentamiento externo de honor precipitará el rapto de Inés, los duelos mortales y el futuro juicio sobrenatural en el panteón.",
+      "q2_max_points": 30,
+      "q2_criteria": [
+        "Análisis de la forma métrica (redondillas octosílabas de ritmo ágil y musical) y del lenguaje enfático y retórico propio del Romanticismo (exclamaciones, juramentos, comparación del león) (12 pts).",
+        "Interpretación del recurso escénico del antifaz como símbolo de ocultamiento y revelación dramática (8 pts).",
+        "Contextualización en el Romanticismo español (1844, ruptura con las unidades neoclásicas, mezcla de tonos) y contraste con El burlador de Sevilla de Tirso (condena barroca frente a redención romántica por amor) (10 pts)."
+      ],
+      "q2_model_answer": "Zorrilla utiliza redondillas octosílabas de gran musicalidad y dinamismo escénico. El tono es apasionado y retórico, cargado de exclamaciones ('¡Por Satanás!', '¡juro a Dios!'), amenazas y símiles orgullosos ('amenazar a un león con un mal palo'). El antifaz aporta teatralidad romántica al ocultar primero la identidad de los padres y desatar luego el escándalo. Estrenada en 1844, la obra rompe las unidades neoclásicas y transforma el mito barroco creado por Tirso de Molina: el Don Juan de Zorrilla no será condenado sin remedio, sino redimido al final por el amor puro de Doña Inés.",
+      "spelling_penalty": 0.2
+    },
+    "questions": [
+      {
+        "position": 1,
+        "topic_number": 5,
+        "syllabus_ref": "Tema 5.1: Contexto del Romanticismo",
+        "statement": "¿Contra qué estética y concepción del mundo reacciona el Romanticismo español en la primera mitad del siglo XIX?",
+        "options": [
+          "Contra el racionalismo ilustrado y el rigor normativo del Neoclasicismo.",
+          "Contra el teatro posdramático de finales del siglo XX.",
+          "Contra el teatro político de Bertolt Brecht.",
+          "Contra la comedia nueva de Lope de Vega."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Frente a la razón, el orden y las reglas neoclásicas, el Romanticismo exalta la emoción, el individuo y la libertad creadora.",
+        "explanation_incorrect": "De hecho, el Romanticismo recupera y admira la libertad formal del Siglo de Oro frente al Neoclasicismo."
+      },
+      {
+        "position": 2,
+        "topic_number": 5,
+        "syllabus_ref": "Tema 5.2: Poética del teatro romántico",
+        "statement": "¿Qué postura adopta el drama romántico respecto a las tres unidades clásicas?",
+        "options": [
+          "Las transgrede deliberadamente, ampliando tiempos, multiplicando espacios e integrando tramas paralelas.",
+          "Las aplica con mayor rigidez que Moratín.",
+          "Mantiene la unidad de lugar pero prohíbe los diálogos.",
+          "Obliga a que toda obra dure menos de dos horas."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La libertad creadora romántica rompe las tres unidades clásicas para representar conflictos intensos y complejos.",
+        "explanation_incorrect": "La transgresión de las unidades es uno de los pilares del teatro romántico."
+      },
+      {
+        "position": 3,
+        "topic_number": 5,
+        "syllabus_ref": "Tema 5.3: Autores románticos",
+        "statement": "¿Qué obra de Ángel de Saavedra (Duque de Rivas), estrenada en 1835, marca simbólicamente el triunfo del Romanticismo en la escena española?",
+        "options": [
+          "Don Álvaro o la fuerza del sino.",
+          "El sí de las niñas.",
+          "El trovador.",
+          "Los amantes de Teruel."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Don Álvaro o la fuerza del sino (1835) inauguró triunfalmente el drama romántico en España.",
+        "explanation_incorrect": "El trovador (1836) es de García Gutiérrez y Los amantes de Teruel (1837) de Hartzenbusch."
+      },
+      {
+        "position": 4,
+        "topic_number": 5,
+        "syllabus_ref": "Tema 5.3: Autores románticos",
+        "statement": "¿Quién es el autor del drama histórico romántico El trovador (1836)?",
+        "options": [
+          "Antonio García Gutiérrez.",
+          "Juan Eugenio Hartzenbusch.",
+          "Leandro Fernández de Moratín.",
+          "Jacinto Benavente."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Antonio García Gutiérrez escribió El trovador (1836), mientras Hartzenbusch escribió Los amantes de Teruel (1837).",
+        "explanation_incorrect": "Moratín es neoclásico y Benavente del siglo XX."
+      },
+      {
+        "position": 5,
+        "topic_number": 5,
+        "syllabus_ref": "Tema 5.2.1: José Zorrilla en su contexto",
+        "statement": "¿En qué acontecimiento público de 1837 alcanzó José Zorrilla notoriedad literaria siendo muy joven?",
+        "options": [
+          "Al recitar unos versos en el entierro de Mariano José de Larra.",
+          "Al estrenar Fuenteovejuna en el Corral del Príncipe.",
+          "Al publicar el Arte nuevo de hacer comedias.",
+          "Al ganar el Premio Nobel de Literatura."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Su emotivo poema en el funeral de Larra en 1837 lo consagró ante el público y los círculos románticos.",
+        "explanation_incorrect": "El Nobel lo ganó Jacinto Benavente en 1922."
+      },
+      {
+        "position": 6,
+        "topic_number": 5,
+        "syllabus_ref": "Tema 5.2.3: Otras obras de Zorrilla",
+        "statement": "¿Cuál de las siguientes obras históricas pertenece también a José Zorrilla?",
+        "options": [
+          "Traidor, inconfeso y mártir (1849).",
+          "La comedia nueva o El café.",
+          "El alcalde de Zalamea.",
+          "Luces de Bohemia."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Además de Don Juan Tenorio, Zorrilla escribió dramas históricos y legendarios como Traidor, inconfeso y mártir, El zapatero y el rey y Sancho García.",
+        "explanation_incorrect": "Las demás obras son de Moratín, Calderón y Valle-Inclán."
+      },
+      {
+        "position": 7,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Datos básicos",
+        "statement": "¿En qué año fue escrita y estrenada Don Juan Tenorio de José Zorrilla?",
+        "options": [
+          "En 1844.",
+          "En 1806.",
+          "En 1630.",
+          "En 1913."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Don Juan Tenorio se estrenó en 1844 y se consolidó como tradición escénica anual en Todos los Santos.",
+        "explanation_incorrect": "1806 es El sí de las niñas y 1913 La malquerida."
+      },
+      {
+        "position": 8,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Reelaboración del mito",
+        "statement": "¿Cuál es la gran innovación ideológica de Zorrilla respecto al mito barroco de Don Juan (El burlador de Sevilla de Tirso)?",
+        "options": [
+          "Frente al castigo y condena inexorable del libertino barroco, el Don Juan romántico puede arrepentirse y salvarse gracias al amor puro de Doña Inés.",
+          "Don Juan se convierte en un anciano ilustrado que renuncia a su novia.",
+          "Doña Inés mata a Don Juan en un duelo.",
+          "Desaparece todo elemento sobrenatural."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Zorrilla introduce el amor redentor y la posibilidad de salvación moral, rasgo clave de la sensibilidad romántica.",
+        "explanation_incorrect": "En Tirso Don Juan se condena sin remedio; en Zorrilla se redime por el amor."
+      },
+      {
+        "position": 9,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Estructura externa",
+        "statement": "¿Cómo se divide estructuralmente Don Juan Tenorio?",
+        "options": [
+          "En dos partes claramente diferenciadas (separadas por un salto temporal de varios años).",
+          "En cinco actos neoclásicos en una sola noche.",
+          "En un único monólogo posdramático.",
+          "En tres jornadas en un solo espacio."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La Parte Primera (4 actos) aborda el desafío y la seducción; la Parte Segunda (3 actos), años después, introduce el panteón y el juicio sobrenatural.",
+        "explanation_incorrect": "La división en dos partes con salto temporal de varios años es característica de la obra."
+      },
+      {
+        "position": 10,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Argumento Parte I",
+        "statement": "¿Con quién mantiene Don Juan la famosa apuesta inicial en la hostería de Sevilla?",
+        "options": [
+          "Con Don Luis Mejía, sobre quién ha cometido más conquistas amorosas y delitos en un año.",
+          "Con Don Diego, sobre quién gobierna mejor Polonia.",
+          "Con Simón, sobre el precio de la posada.",
+          "Con el Comendador de Calatrava."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Don Juan y Don Luis Mejía compiten como rivales y espejos en número de duelos y mujeres seducidas.",
+        "explanation_incorrect": "Don Luis Mejía es el rival de apuesta de Don Juan."
+      },
+      {
+        "position": 11,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Argumento Parte I",
+        "statement": "¿Qué dos mujeres promete conquistar Don Juan al redoblar su apuesta con Don Luis?",
+        "options": [
+          "A Doña Ana de Pantoja (prometida de Don Luis) y a Doña Inés (novicia destinada al convento).",
+          "A Laurencia y a Jacinta.",
+          "A Rosaura y a Estrella.",
+          "A Paquita y a Doña Irene."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Don Juan apuesta a que conquistará a una novicia (Doña Inés) y a la prometida de su propio rival (Doña Ana de Pantoja).",
+        "explanation_incorrect": "Las otras parejas pertenecen a Lope, Calderón y Moratín."
+      },
+      {
+        "position": 12,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Personajes",
+        "statement": "¿Qué personaje actúa como mediadora celestinesca ayudando a Don Juan a raptar a Doña Inés del convento?",
+        "options": [
+          "Brígida.",
+          "Rita.",
+          "Laurencia.",
+          "Estrella."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Brígida, dueña del convento, entrega la carta de Don Juan a Doña Inés y facilita el rapto.",
+        "explanation_incorrect": "Rita es la criada de Paquita en El sí de las niñas."
+      },
+      {
+        "position": 13,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Espacio Parte II",
+        "statement": "¿En qué espacio simbólico se desarrolla gran parte de la Parte Segunda de Don Juan Tenorio?",
+        "options": [
+          "En un panteón/cementerio levantado sobre el antiguo palacio de Don Juan, con las estatuas funerarias de sus víctimas.",
+          "En una posada de Alcalá de Henares.",
+          "En una taberna madrileña del siglo XX.",
+          "En un corral de comedias."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La transformación del palacio mundano en panteón simboliza la presencia de la culpa, la muerte y el juicio moral.",
+        "explanation_incorrect": "El cementerio y las estatuas animadas son el escenario icónico de la segunda parte."
+      },
+      {
+        "position": 14,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Personajes",
+        "statement": "¿Qué simboliza Doña Inés en Don Juan Tenorio?",
+        "options": [
+          "La pureza idealizada, la fe y la fuerza espiritual del amor redentor capaz de salvar a Don Juan.",
+          "La astucia estratégica del disfraz masculino.",
+          "La codicia económica burguesa.",
+          "La tiranía feudal."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Doña Inés encarna el ideal romántico del amor puro que intercede ante Dios por la salvación del pecador.",
+        "explanation_incorrect": "No usa disfraz masculino ni representa codicia."
+      },
+      {
+        "position": 15,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Personajes",
+        "statement": "¿Qué papel cumple Don Gonzalo de Ulloa en ambas partes de la obra?",
+        "options": [
+          "En la primera parte defiende el honor familiar frente a Don Juan y muere a manos de este; en la segunda, su estatua animada encarna la justicia sobrenatural.",
+          "Es el criado gracioso de Don Juan.",
+          "Es el mejor amigo y cómplice de Don Luis Mejía.",
+          "Aparece solo al final como rey de Castilla."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Don Gonzalo representa la autoridad moral tradicional y la justicia que trasciende la muerte.",
+        "explanation_incorrect": "El padre de Doña Inés es el antagonista moral y el convidado de piedra."
+      },
+      {
+        "position": 16,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Clímax",
+        "statement": "¿En qué consiste el clímax de la obra en la Parte Segunda?",
+        "options": [
+          "En el momento límite en que Don Juan, enfrentado a la muerte y a la estatua de Don Gonzalo, debe elegir entre persistir en su orgullo o aceptar el arrepentimiento ofrecido por Doña Inés.",
+          "En el momento en que Don Juan firma su apuesta en la hostería.",
+          "En el entierro de Larra.",
+          "En el matrimonio de Don Luis Mejía."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El clímax traslada el conflicto al plano metafísico: un instante de arrepentimiento sincero basta para lograr la salvación.",
+        "explanation_incorrect": "La apuesta es el planteamiento de la Parte Primera, no el clímax."
+      },
+      {
+        "position": 17,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Tiempo dramático",
+        "statement": "¿Qué función dramática cumple el salto temporal de varios años entre la Parte Primera y la Parte Segunda?",
+        "options": [
+          "Mostrar las consecuencias diferidas de los actos del protagonista y contrastar la juventud desenfrenada con la madurez confrontada con la culpa.",
+          "Cumplir con la unidad clásica de 24 horas.",
+          "Ahorrar cambios de vestuario.",
+          "Imitar la estructura de El sí de las niñas."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El salto temporal rompe deliberadamente la unidad de tiempo para enfrentar a Don Juan con las ruinas de su pasado.",
+        "explanation_incorrect": "Rompe por completo la unidad neoclásica de tiempo."
+      },
+      {
+        "position": 18,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Lenguaje y estilo",
+        "statement": "¿Qué rasgos caracterizan el lenguaje y el verso de Don Juan Tenorio?",
+        "options": [
+          "Verso polimétrico de gran musicalidad, tono exaltado y retórico, exclamaciones apasionadas y contraste entre lo burlesco y lo solemne.",
+          "Prosa sobria, fría y racional sin metáforas.",
+          "Silencios prolongados y diálogos telegráficos absurdos.",
+          "Uso exclusivo del latín eclesiástico."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Zorrilla destaca por la musicalidad de sus versos (redondillas, décimas, quintillas, romances) y su fuerza emocional y escénica.",
+        "explanation_incorrect": "La prosa sobria sin metáforas corresponde al Neoclasicismo."
+      },
+      {
+        "position": 19,
+        "topic_number": 5,
+        "syllabus_ref": "Tema 5.1.4: Temas del Romanticismo",
+        "statement": "¿Qué elemento atmosférico y temático es característico del teatro romántico y aparece con fuerza en Don Juan Tenorio?",
+        "options": [
+          "La presencia de la noche, los cementerios, lo sobrenatural, las visiones y lo macabro.",
+          "Las estadísticas económicas proyectadas en pantalla.",
+          "La observación científica del determinismo genético en una fábrica.",
+          "La cocina cotidiana de una posada."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Lo sobrenatural, la noche y el misterio conectan con el deseo romántico de trascendencia más allá de la razón.",
+        "explanation_incorrect": "Las demás opciones pertenecen a Piscator, Zola y Moratín."
+      },
+      {
+        "position": 20,
+        "topic_number": 5,
+        "syllabus_ref": "Tema 5.1.3: Contexto europeo",
+        "statement": "¿Qué gran autor del drama romántico europeo influyó en el modelo español de mezcla de tonos y ruptura de unidades?",
+        "options": [
+          "Victor Hugo.",
+          "Émile Zola.",
+          "Hans-Thies Lehmann.",
+          "Konstantin Stanislavski."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Victor Hugo (con su Prefacio de Cromwell y Hernani) fue el gran referente teórico y dramático del Romanticismo europeo.",
+        "explanation_incorrect": "Zola es naturalista, Stanislavski realista y Lehmann posdramático."
+      },
+      {
+        "position": 21,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Tradición popular",
+        "statement": "¿A qué festividad del calendario español quedó tradicionalmente vinculada la representación anual de Don Juan Tenorio?",
+        "options": [
+          "A la festividad de Todos los Santos (principios de noviembre).",
+          "Al carnaval de verano.",
+          "Al Corpus Christi barroco.",
+          "A la noche de San Juan."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Por su segunda parte ambientada en un panteón con difuntos y ánimas, se convirtió en tradición anual en Todos los Santos.",
+        "explanation_incorrect": "El Corpus Christi estaba ligado a los autos sacramentales de Calderón."
+      },
+      {
+        "position": 22,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Héroe romántico",
+        "statement": "¿Qué rasgos configuran a Don Juan como héroe romántico en la Primera Parte?",
+        "options": [
+          "Individualismo extremo, rebeldía frente a las normas sociales y religiosas, orgullo y pasión desbordada.",
+          "Sumisión absoluta a la autoridad paterna.",
+          "Prudencia ilustrada y miedo al escándalo.",
+          "Pasividad ante el destino."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Don Juan desafía tanto a la sociedad como al cielo, situando su voluntad por encima de cualquier ley.",
+        "explanation_incorrect": "Es todo lo contrario a la prudencia ilustrada o la sumisión."
+      },
+      {
+        "position": 23,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Escenografía",
+        "statement": "¿Qué papel desempeña la escenografía en Don Juan Tenorio?",
+        "options": [
+          "Un papel muy relevante y espectacular: hostería, convento, quinta junto al Guadalquivir y panteón refuerzan la atmósfera emocional.",
+          "Es inexistente: toda la obra transcurre en una sala vacía.",
+          "Se limita a una sola habitación cerrada.",
+          "Consiste únicamente en carteles brechtianos."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La variedad de escenarios y efectos escénicos (estatuas que cobran vida, sombras, fuego) es clave en el espectáculo romántico.",
+        "explanation_incorrect": "La sala única cerrada es propia del Neoclasicismo."
+      },
+      {
+        "position": 24,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Honor romántico",
+        "statement": "¿En qué se diferencia el tratamiento del honor en el Romanticismo respecto al Siglo de Oro?",
+        "options": [
+          "Deja de ser solo una cuestión de prestigio social estamental para vivirse como cuestión íntima, subjetiva y pasional.",
+          "Desaparece por completo como tema literario.",
+          "Se resuelve únicamente mediante juicios civiles económicos.",
+          "Solo afecta a los criados cómicos."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El Romanticismo hereda los códigos de honor del Siglo de Oro, pero los tiñe de subjetividad apasionada y culpa interior.",
+        "explanation_incorrect": "El honor sigue muy presente en el drama romántico."
+      },
+      {
+        "position": 25,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Personaje de Don Luis Mejía",
+        "statement": "¿Por qué se dice que Don Luis Mejía carece de evolución psicológica frente a Don Juan?",
+        "options": [
+          "Porque comparte inicialmente el libertinaje y el afán de prestigio de Don Juan, pero muere en la Primera Parte sin alcanzar el proceso de arrepentimiento.",
+          "Porque se convierte en monje en el acto I.",
+          "Porque no pronuncia ni una palabra.",
+          "Porque es un personaje puramente cómico."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Don Luis sirve de espejo y rival del Don Juan joven; su muerte cierra el conflicto externo de honor.",
+        "explanation_incorrect": "Don Luis es un duelista apasionado que muere defendiendo su apuesta y su prometida."
+      },
+      {
+        "position": 26,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Escena del sofá",
+        "statement": "En la famosa escena de la quinta (Acto IV, Parte I), ¿qué cambio profundo experimenta Don Juan ante Doña Inés?",
+        "options": [
+          "Por primera vez el burlador se enamora sinceramente de su víctima ('¡Alma mía!'), iniciando la grieta en su cinismo.",
+          "Decide entregarla inmediatamente a Don Luis.",
+          "La abandona porque no tiene dote.",
+          "La encierra en una torre por orden astrológica."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El amor auténtico que despierta Doña Inés en la quinta prepara psicológicamente la futura redención de Don Juan.",
+        "explanation_incorrect": "Lejos de abandonarla por dinero, se enamora de verdad."
+      },
+      {
+        "position": 27,
+        "topic_number": 5,
+        "syllabus_ref": "Tema 5.1.1: Contexto político",
+        "statement": "¿Qué contexto político vivió España durante la producción dramática de José Zorrilla?",
+        "options": [
+          "La consolidación del Estado liberal tras la muerte de Fernando VII, las guerras carlistas y el choque entre tradición y modernidad.",
+          "El apogeo imperial de Felipe II en el siglo XVI.",
+          "La Transición democrática de 1978.",
+          "El reinado de los Reyes Católicos."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La etapa romántica española (décadas de 1830-1840) coincide con la conflictiva transición del absolutismo al Estado liberal.",
+        "explanation_incorrect": "Las demás épocas corresponden a otros siglos."
+      },
+      {
+        "position": 28,
+        "topic_number": 5,
+        "syllabus_ref": "Tema 5.2.2: Zorrilla frente a Rivas",
+        "statement": "¿En qué se diferencia el romanticismo de Zorrilla del de Ángel de Saavedra (Don Álvaro) o García Gutiérrez?",
+        "options": [
+          "Tiene mayor fluidez narrativa, un sentido espectacular más accesible al gran público y culmina en redención en lugar de fatalismo trágico.",
+          "Es mucho más frío y racionalista que el Neoclasicismo.",
+          "Rechaza cualquier presencia de la religión.",
+          "Está escrito íntegramente en prosa científica."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Frente a la fatalidad sombría de Don Álvaro, Zorrilla combina lirismo, leyenda y salvación moral.",
+        "explanation_incorrect": "Zorrilla integra la dimensión religiosa y la esperanza de redención."
+      },
+      {
+        "position": 29,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Ciutti",
+        "statement": "¿Qué personaje cumple funciones de criado fiel y contrapunto humorístico junto a Don Juan?",
+        "options": [
+          "Ciutti.",
+          "Clarín.",
+          "Simón.",
+          "Esteban."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Ciutti es el criado italiano de Don Juan que aporta notas de humor y eficacia práctica.",
+        "explanation_incorrect": "Clarín es de Calderón, Simón de Moratín y Esteban de Lope."
+      },
+      {
+        "position": 30,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Lo sobrenatural",
+        "statement": "¿Qué función cumplen las estatuas animadas y la sombra de Doña Inés en la Parte Segunda?",
+        "options": [
+          "No son un mero efecto de terror, sino que materializan la conciencia moral del protagonista y plantean el juicio entre condena y salvación.",
+          "Sirven para hacer reír al público como un entremés.",
+          "Demuestran que Don Juan está soñando una comedia neoclásica.",
+          "Representan la ciencia positivista."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Zorrilla integra lo sobrenatural dentro del conflicto ético y metafísico del arrepentimiento.",
+        "explanation_incorrect": "Tienen un sentido trascendente y moral, no meramente cómico."
+      },
+      {
+        "position": 31,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Comparación con Moratín",
+        "statement": "¿Qué contraste radical separa a Don Juan Tenorio (1844) de El sí de las niñas (1806)?",
+        "options": [
+          "Moratín defiende la razón, la prosa sobria, el espacio único y el conflicto cotidiano; Zorrilla exalta la pasión, el verso musical, múltiples espacios y lo sobrenatural.",
+          "Moratín usa fantasmas y Zorrilla una posada única.",
+          "Ambos respetan estrictamente las 24 horas.",
+          "Zorrilla escribe en prosa y Moratín en décimas."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Representan los polos opuestos del Neoclasicismo ilustrado y el drama romántico.",
+        "explanation_incorrect": "Son estéticas opuestas en forma, tono, espacio, tiempo y concepción del individuo."
+      },
+      {
+        "position": 32,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Multiplicidad de planos",
+        "statement": "¿Qué cuatro dimensiones conflictivas se entrelazan en Don Juan Tenorio según el temario?",
+        "options": [
+          "Individual (orgullo/arrepentimiento), social (honor/reputación), moral (culpa/responsabilidad) y existencial (condena/salvación).",
+          "Únicamente económica y gastronómica.",
+          "Política, industrial, documental y posdramática.",
+          "Exclusivamente cómica y costumbrista."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La obra integra conflicto individual, código social de honor, culpa moral y trascendencia existencial.",
+        "explanation_incorrect": "Las demás opciones no reflejan la riqueza del drama romántico."
+      },
+      {
+        "position": 33,
+        "topic_number": 5,
+        "syllabus_ref": "Tema 5.1.4: Pasado histórico",
+        "statement": "¿Por qué el Romanticismo idealiza con frecuencia el pasado histórico (especialmente la Edad Media o el Siglo de Oro)?",
+        "options": [
+          "Porque lo percibe como un espacio de autenticidad, heroísmo, leyenda y libertad frente al presente burgués.",
+          "Porque estaba prohibido ambientar obras en la época medieval.",
+          "Porque deseaba copiar exactamente la Ilustración francesa.",
+          "Porque desconocía la existencia del siglo XIX."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La evasión temporal hacia épocas legendarias responde al rechazo romántico del prosaísmo burgués.",
+        "explanation_incorrect": "La Edad Media y la España áurea (como la Sevilla de Carlos V en el Tenorio) atraen por su carga legendaria."
+      },
+      {
+        "position": 34,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Época de ambientación",
+        "statement": "¿En qué época histórica sitúa José Zorrilla la acción de Don Juan Tenorio?",
+        "options": [
+          "En la Sevilla del siglo XVI (alrededor de 1545, reinado de Carlos I/V).",
+          "En el Madrid de 1920.",
+          "En la Guerra Civil española.",
+          "En la Grecia clásica."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La obra se ambienta en la Sevilla del siglo XVI, reforzando el gusto romántico por el pasado legendario español.",
+        "explanation_incorrect": "No transcurre en el siglo XX ni en la Antigüedad clásica."
+      },
+      {
+        "position": 35,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Actitud ante Dios en la Parte II",
+        "statement": "¿Qué frase resume la conversión final de Don Juan ante la eternidad?",
+        "options": [
+          "Reconoce que 'un punto de contrición da a un alma la salvación' y que el amor de Doña Inés lo ha salvado al pie de la sepultura.",
+          "Reafirma hasta el final que no existe Dios ni justicia.",
+          "Pide volver a la hostería a hacer otra apuesta.",
+          "Acusa a Doña Inés de haberlo engañado."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El arrepentimiento en el último instante ('un punto de contrición') sella la salvación romántica de Don Juan.",
+        "explanation_incorrect": "El desenlace es reconciliador y redentor, no condenatorio."
+      },
+      {
+        "position": 36,
+        "topic_number": 5,
+        "syllabus_ref": "Tema 5.3: Los amantes de Teruel",
+        "statement": "¿Qué dramaturgo romántico español escribió Los amantes de Teruel (1837)?",
+        "options": [
+          "Juan Eugenio Hartzenbusch.",
+          "José Zorrilla.",
+          "Antonio Buero Vallejo.",
+          "Miguel Mihura."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Juan Eugenio Hartzenbusch consolidó el drama romántico con Los amantes de Teruel (1837).",
+        "explanation_incorrect": "Zorrilla escribió Don Juan Tenorio; Buero y Mihura son del siglo XX."
+      },
+      {
+        "position": 37,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: El tiempo en el panteón",
+        "statement": "¿Qué cualidad adquiere el tiempo en las escenas espectrales de la Parte Segunda?",
+        "options": [
+          "Una dimensión simbólica, casi mítica o eterna, suspendida entre la vida y la muerte bajo la atmósfera nocturna.",
+          "Un ritmo cronometrado de reloj de oficina.",
+          "Una estructura de flashback cinematográfico.",
+          "Una duración exacta de diez minutos."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La aparición de espectros y la noche generan un tiempo 'otro' de juicio trascendente.",
+        "explanation_incorrect": "No es un tiempo realista cotidiano sino simbólico."
+      },
+      {
+        "position": 38,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Doña Ana de Pantoja",
+        "statement": "¿Qué representa Doña Ana de Pantoja dentro de la trama de Don Juan Tenorio?",
+        "options": [
+          "La prometida de Don Luis Mejía, objeto del desafío amoroso de Don Juan, que encarna la dimensión social del honor femenino.",
+          "La madre de Doña Inés.",
+          "La abadesa del convento.",
+          "Un espíritu del cementerio desde el inicio."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Doña Ana es la dama prometida a Don Luis cuyo engaño precipita la venganza y el duelo entre ambos galanes.",
+        "explanation_incorrect": "Su papel refuerza la tensión entre deseo y reputación en la Parte Primera."
+      },
+      {
+        "position": 39,
+        "topic_number": 5,
+        "syllabus_ref": "Tema 5.2.3: Rasgos comunes en Zorrilla",
+        "statement": "¿Qué rasgo NO es característico de la producción dramática de José Zorrilla?",
+        "options": [
+          "El respeto estricto de la prosa neoclásica y la unidad de lugar.",
+          "Ambientaciones históricas o legendarias.",
+          "Uso predominante del verso con gran musicalidad.",
+          "Integración de elementos sobrenaturales en conflictos morales."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Zorrilla rompe precisamente con la prosa y las unidades neoclásicas en favor del verso musical y la libertad romántica.",
+        "explanation_incorrect": "Las demás opciones sí son rasgos constantes en Zorrilla."
+      },
+      {
+        "position": 40,
+        "topic_number": 5,
+        "syllabus_ref": "Don Juan Tenorio: Síntesis romántica",
+        "statement": "¿Por qué Don Juan Tenorio se considera la síntesis más popular del teatro romántico español?",
+        "options": [
+          "Porque une acción dinámica, espectáculo escénico, lirismo amoroso, rebeldía individual y dimensión moral redentora en un mito universal.",
+          "Porque fue escrita en francés y traducida en el siglo XX.",
+          "Porque elimina todo conflicto emocional.",
+          "Porque sigue al pie de la letra la Poética de Aristóteles."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Su equilibrio entre emoción, espectáculo, musicalidad del verso y mito popular explica su vigencia ininterrumpida.",
+        "explanation_incorrect": "Fue escrita en español en 1844 y rompe las unidades aristotélicas."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1904 @@
+[
+  {
+    "id": "thematic-00",
+    "title": "Simulacro Temático 0: El teatro como género dramático",
+    "description": "Elementos fundamentales del género dramático, manifestaciones, bases teóricas (Aristóteles, Comedia Nueva, Neoclasicismo) y poéticas del siglo XX (Stanislavski, Meyerhold, Piscator, Brecht, Artaud, teatro posdramático).",
+    "exam_type": "thematic",
+    "topic_number": 0,
+    "is_active": true,
+    "fragment_author": "Lope de Vega",
+    "fragment_work": "Fuenteovejuna",
+    "fragment_act_scene": "Acto I, escena en la plaza de Fuenteovejuna (vv. 1005–1035)",
+    "fragment_edition": "Edición de Gaston Gilabert, Clásicos Hispánicos (55)",
+    "fragment_text": "COMENDADOR.— ¡Qué cansado villanaje!\n¡Ah! Bien hayan las ciudades\nque a hombres de calidades\nno hay quien sus gustos ataje.\nAllá se precian casados\nque visiten sus mujeres.\nESTEBAN.— No harán, que con esto quieres\nque vivamos descuidados.\nEn las ciudades hay Dios,\ny más presto quien castiga.\nCOMENDADOR.— ¡Levantaos de aquí!\nALONSO.— ¿Que diga\nlo que escucháis por los dos?\nCOMENDADOR.— ¡Salí de la plaza luego!\nNo quede ninguno aquí.\nESTEBAN.— Ya nos vamos.\nCOMENDADOR.— Pues no ansí.\nFLORES.— Que te reportes te ruego.\nCOMENDADOR.— Querrían hacer corrillo\nlos villanos en mi ausencia.\nORTUÑO.— Ten un poco de paciencia.\nCOMENDADOR.— De tanta me maravillo.\nCada uno de por sí\nse vayan hasta sus casas.\nLEONELO.— ¡Cielo! ¿Que por esto pasas?\nESTEBAN.— Ya yo me voy por aquí. (Vanse.)",
+    "dev_q1_prompt": "Analiza el conflicto dramático presente en el fragmento: identifica las fuerzas enfrentadas, los personajes que las encarnan, la naturaleza del conflicto (interno/externo, individual/social) y cómo avanza la acción a través del diálogo.",
+    "dev_q2_prompt": "Examina los elementos formales y espectaculares del fragmento atendiendo a las características propias del género dramático (ausencia de narrador, diálogo, acotaciones, espacio escénico implícito, ritmo) y sitúa brevemente el pasaje en la poética de la comedia nueva del Siglo de Oro.",
+    "dev_rubric": {
+      "q1_max_points": 30,
+      "q1_criteria": [
+        "Identificación precisa del conflicto externo, social y moral entre el poder tiránico del Comendador y la dignidad del pueblo representado por Esteban, Alonso y Leonelo (10 pts).",
+        "Análisis funcional de los personajes: antagonista autoritario (Comendador), autoridad local honesta pero sometida (Esteban), consejeros/subordinados (Flores, Ortuño) (10 pts).",
+        "Explicación de cómo la acción progresa mediante el diálogo lógico y la tensión creciente hasta la expulsión de la plaza (10 pts)."
+      ],
+      "q1_model_answer": "El fragmento presenta un conflicto externo de carácter social, moral y político entre el abuso de autoridad feudal del Comendador Fernán Gómez y los villanos de Fuenteovejuna. El Comendador desprecia a los habitantes de la villa y pretende imponer su voluntad sobre las mujeres y la vida pública, mientras Esteban le recuerda la existencia de una justicia superior ('En las ciudades hay Dios'). La acción avanza mediante réplicas breves y tensas que culminan en la orden autoritaria de desalojar la plaza, reflejando la asimetría de poder que desencadenará la rebelión colectiva.",
+      "q2_max_points": 30,
+      "q2_criteria": [
+        "Reconocimiento de rasgos propios del texto dramático: ausencia de narrador, primacía del diálogo, acotación escénica ('Vanse.') e implícitos de movimiento y espacio (plaza pública) (10 pts).",
+        "Análisis del registro, tono y ritmo dramático (imperativos del Comendador, réplicas contenidas del pueblo, aparte/exclamación de Leonelo) (10 pts).",
+        "Contextualización rigurosa en la poética de la comedia nueva (verso octosílabo en redondillas, principio de decoro, ruptura de unidades clásicas) (10 pts)."
+      ],
+      "q2_model_answer": "Como texto dramático, la escena carece de narrador y construye la situación exclusivamente a través del diálogo y una acotación mínima ('Vanse.'), que marca la salida de los villanos y el espacio público de la plaza. El ritmo es ágil gracias al uso de redondillas octosílabas y al reparto de versos entre varios interlocutores (esticomitias parciales). Se cumple el principio del decoro formulado por Lope de Vega en el Arte nuevo de hacer comedias (1609): el Comendador habla con tono imperativo y despectivo, mientras Esteban y los villanos emplean un lenguaje sencillo pero digno.",
+      "spelling_penalty": 0.2
+    },
+    "questions": [
+      {
+        "position": 1,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.1: El teatro como género literario y escénico",
+        "statement": "¿Por qué se afirma en la teoría dramática que el texto teatral es una 'partitura para la escena'?",
+        "options": [
+          "Porque está pensado para completarse mediante la puesta en escena, la interpretación actoral y los elementos técnicos.",
+          "Porque debe ir siempre acompañado de música instrumental en directo durante toda la representación.",
+          "Porque el texto dramático carece de valor literario propio y solo sirve como guion improvisado.",
+          "Porque las acotaciones sustituyen por completo al diálogo en la representación contemporánea."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El texto dramático combina una dimensión literaria y una dimensión espectacular: no es una obra cerrada, sino una partitura que se completa en la escena.",
+        "explanation_incorrect": "No se refiere a la música ni niega el valor literario del texto, sino a su naturaleza inacabada hasta la representación escénica."
+      },
+      {
+        "position": 2,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.2: Elementos fundamentales del género dramático",
+        "statement": "Según la tradición aristotélica, ¿qué elemento ocupa el lugar prioritario en el drama frente al personaje?",
+        "options": [
+          "La escenografía.",
+          "La acción dramática.",
+          "La acotación.",
+          "El vestuario."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "En la tradición aristotélica, la acción dramática es el eje central del drama y es prioritaria frente al personaje.",
+        "explanation_incorrect": "Aristóteles sitúa la acción (mímesis de una acción humana) por encima de los caracteres y del espectáculo."
+      },
+      {
+        "position": 3,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.2: Elementos fundamentales del género dramático",
+        "statement": "¿Qué función cumple el conflicto dentro de la estructura dramática?",
+        "options": [
+          "Es la fuerza motriz de la acción dramática que surge del enfrentamiento entre deseos, intereses o valores opuestos.",
+          "Es un recurso exclusivamente cómico para aliviar la tensión entre actos.",
+          "Sirve únicamente para describir el espacio escénico en las acotaciones iniciales.",
+          "Es sinónimo de desenlace cerrado en la tragedia clásica."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El conflicto es el motor que impulsa la acción dramática, pudiendo ser interno (psicológico), externo (social, político, familiar) o mixto.",
+        "explanation_incorrect": "El conflicto no es un mero adorno ni equivale al desenlace; es la tensión que origina y hace avanzar toda la obra."
+      },
+      {
+        "position": 4,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.2: Clasificación de personajes",
+        "statement": "En la clasificación de personajes según su construcción, ¿cómo se denomina al personaje que encarna ideas, valores o conceptos abstractos?",
+        "options": [
+          "Personaje tipo.",
+          "Personaje arquetípico.",
+          "Personaje simbólico.",
+          "Personaje estático."
+        ],
+        "correct_index": 2,
+        "explanation_correct": "Los personajes simbólicos encarnan ideas, valores o conceptos (como ocurre en el teatro alegórico o filosófico).",
+        "explanation_incorrect": "Los arquetípicos responden a modelos fijos (tirano, galán) y los tipo representan una clase o función social concreta."
+      },
+      {
+        "position": 5,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.2: Clasificación de personajes",
+        "statement": "¿Qué diferencia a un personaje dinámico de un personaje estático?",
+        "options": [
+          "El dinámico se mueve continuamente por el escenario y el estático permanece sentado.",
+          "El dinámico experimenta una transformación a lo largo de la obra como resultado del conflicto, mientras el estático no cambia.",
+          "El dinámico pertenece siempre a la comedia y el estático a la tragedia.",
+          "El dinámico solo aparece en monólogos y el estático en diálogos corales."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "Atendiendo a su evolución, el personaje dinámico se transforma por efecto del conflicto; el estático mantiene su carácter inicial.",
+        "explanation_incorrect": "La distinción atiende a la evolución psicológica o moral del personaje, no a su desplazamiento físico ni al género."
+      },
+      {
+        "position": 6,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.2: Elementos fundamentales del género dramático",
+        "statement": "¿Cuál es la función principal de las acotaciones en un texto dramático?",
+        "options": [
+          "Resumir la biografía histórica del autor antes del primer acto.",
+          "Ofrecer indicaciones del autor sobre espacio, movimientos, tono o ritmo para la puesta en escena.",
+          "Sustituir la voz del protagonista cuando este sale de escena.",
+          "Introducir comentarios morales del narrador omnisciente."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "Las acotaciones son las indicaciones no dialogadas del dramaturgo orientadas a la puesta en escena (espacio, luz, tono, gestos, entradas y salidas).",
+        "explanation_incorrect": "El género dramático carece de narrador omnisciente; las acotaciones son instrucciones escénicas."
+      },
+      {
+        "position": 7,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.3: Manifestaciones y géneros dramáticos",
+        "statement": "¿Qué subgénero dramático se caracteriza por la exageración caricaturesca con finalidad crítica o burlesca?",
+        "options": [
+          "La tragedia.",
+          "La farsa.",
+          "El auto sacramental.",
+          "El drama burgués."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "La farsa recurre a la exageración caricaturesca y grotesca con intención crítica, satírica o burlesca.",
+        "explanation_incorrect": "La tragedia aborda conflictos graves ligados al destino o la culpa; el auto sacramental es alegórico-religioso."
+      },
+      {
+        "position": 8,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.3: Manifestaciones y géneros dramáticos",
+        "statement": "¿Qué caracteriza específicamente al Teatro del Absurdo?",
+        "options": [
+          "El respeto estricto de las tres unidades clásicas y del decoro lingüístico.",
+          "El cuestionamiento del sentido de la existencia y de la comunicación humana, rompiendo la lógica convencional.",
+          "La reconstrucción documental de hechos históricos con proyecciones cinematográficas.",
+          "La exaltación del honor feudal en verso polimétrico."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "El Teatro del Absurdo cuestiona el sentido de la existencia y la posibilidad de comunicación, mostrando situaciones ilógicas o circulares.",
+        "explanation_incorrect": "Las otras opciones describen el Neoclasicismo, el teatro político de Piscator o el teatro del Siglo de Oro."
+      },
+      {
+        "position": 9,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.4: El texto dramático y la representación",
+        "statement": "¿Cuál es un rasgo formal específico del texto dramático frente a la narrativa?",
+        "options": [
+          "La presencia constante de un narrador en primera persona.",
+          "La ausencia de narrador y el predominio del diálogo y las acotaciones.",
+          "La imposibilidad de dividirse en actos o escenas.",
+          "El uso obligatorio de la prosa descriptiva."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "El texto dramático se caracteriza por la ausencia de narrador (salvo figuras épicas específicas) y el predominio del diálogo y las acotaciones.",
+        "explanation_incorrect": "La narrativa emplea narrador; el drama presenta la acción directamente mediante diálogos y acotaciones."
+      },
+      {
+        "position": 10,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.4: El texto dramático y la representación",
+        "statement": "En el teatro postdramático contemporáneo, ¿cómo suele resolverse la tensión entre texto y escena?",
+        "options": [
+          "El texto literario impone una obediencia absoluta al director y al actor.",
+          "La escena, el cuerpo, la imagen o el sonido pueden prevalecer sobre la palabra.",
+          "Se prohíbe cualquier elemento visual o sonoro que distraiga del verso.",
+          "Se recupera el modelo cerrado de cinco actos del clasicismo francés."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "En el teatro postdramático (Lehmann), el texto deja de ser el centro absoluto y la escena, el cuerpo o la imagen cobran primacía.",
+        "explanation_incorrect": "El dominio absoluto del texto corresponde al modelo logocéntrico tradicional, no al posdramático."
+      },
+      {
+        "position": 11,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.6.a: Aristóteles y la Poética",
+        "statement": "En la Poética de Aristóteles (siglo IV a. C.), ¿qué significa el concepto de 'mímesis'?",
+        "options": [
+          "La purificación emocional del espectador al final de la tragedia.",
+          "La imitación o representación de una acción humana.",
+          "La división obligatoria de la obra en tres jornadas.",
+          "La ruptura de la cuarta pared mediante canciones."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "Para Aristóteles, el teatro es mímesis: imitación de una acción humana esforzada y completa.",
+        "explanation_incorrect": "La purificación emocional es la catarsis; las tres jornadas son de Lope y la ruptura con canciones es de Brecht."
+      },
+      {
+        "position": 12,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.6.a: Aristóteles y la Poética",
+        "statement": "¿Qué efecto emocional debe provocar la tragedia en el espectador según Aristóteles?",
+        "options": [
+          "Distanciamiento crítico (V-Effekt).",
+          "Catarsis (purificación emocional mediante el temor y la compasión).",
+          "Desengaño barroco.",
+          "Risa burlesca."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "Aristóteles define la catarsis como la purificación emocional que experimenta el espectador ante la tragedia.",
+        "explanation_incorrect": "El distanciamiento es brechtiano y el desengaño pertenece al Barroco."
+      },
+      {
+        "position": 13,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.6.a: Las tres unidades clásicas",
+        "statement": "¿Cuáles son las llamadas 'tres unidades clásicas' derivadas de la lectura posterior de Aristóteles?",
+        "options": [
+          "Unidad de verso, unidad de rima y unidad de personaje.",
+          "Unidad de acción, unidad de tiempo y unidad de lugar.",
+          "Unidad de prólogo, unidad de clímax y unidad de epílogo.",
+          "Unidad de actor, unidad de luz y unidad de sonido."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "Las tres unidades clásicas son acción (un conflicto principal), tiempo (aprox. 24 horas) y lugar (un único espacio).",
+        "explanation_incorrect": "Las demás opciones no corresponden a la preceptiva clásica y neoclásica."
+      },
+      {
+        "position": 14,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.6.b: El clasicismo y el Neoclasicismo",
+        "statement": "¿Qué valores estéticos busca el teatro neoclásico del siglo XVIII al aplicar estrictamente las tres unidades?",
+        "options": [
+          "Improvisación, exceso pasional y mezcla de tonos.",
+          "Verosimilitud, claridad y decoro.",
+          "Fragmentación posdramática y performatividad.",
+          "Espectacularidad macabra y saltos temporales."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "El Neoclasicismo exige verosimilitud, claridad, decoro y finalidad moral o didáctica.",
+        "explanation_incorrect": "La mezcla de tonos y los saltos temporales son propios del Barroco o del Romanticismo."
+      },
+      {
+        "position": 15,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.6.c: Lope de Vega y la comedia nueva",
+        "statement": "¿En qué tratado y año formula Lope de Vega los principios de la 'comedia nueva'?",
+        "options": [
+          "Poética, 1737.",
+          "Arte nuevo de hacer comedias en este tiempo, 1609.",
+          "El teatro y su doble, 1635.",
+          "La comedia nueva o El café, 1792."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "Lope de Vega publicó el Arte nuevo de hacer comedias en este tiempo en 1609.",
+        "explanation_incorrect": "La comedia nueva o El café es de Moratín (1792) y El teatro y su doble es de Antonin Artaud (siglo XX)."
+      },
+      {
+        "position": 16,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.6.c: Lope de Vega y la comedia nueva",
+        "statement": "¿Cuál de los siguientes principios NO pertenece a la comedia nueva de Lope de Vega?",
+        "options": [
+          "División de la obra en tres jornadas.",
+          "Mezcla de lo trágico y lo cómico.",
+          "Mantenimiento estricto de las unidades de tiempo y lugar.",
+          "Adaptación al gusto del público."
+        ],
+        "correct_index": 2,
+        "explanation_correct": "Lope de Vega rompe precisamente las unidades clásicas de tiempo y lugar para ganar dinamismo y agradar al público.",
+        "explanation_incorrect": "Las tres jornadas, la mezcla de tonos y el gusto del público sí son pilares de la comedia nueva."
+      },
+      {
+        "position": 17,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.1: Naturalismo científico",
+        "statement": "A finales del siglo XIX, ¿qué defendía Émile Zola en su programa del naturalismo científico teatral?",
+        "options": [
+          "Que el comportamiento humano está determinado por el medio, la herencia y las circunstancias, y el escenario debe reproducir fielmente ambientes reales.",
+          "Que el actor debe convertirse en una supermarioneta abstracta controlada por el director.",
+          "Que el escenario debe vaciarse de objetos reales y sustituirse por proyecciones documentales.",
+          "Que el teatro debe recuperar el verso polimétrico del Siglo de Oro."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Zola concebía la escena como un laboratorio donde observar la conducta humana determinada por herencia, medio y circunstancias.",
+        "explanation_incorrect": "La supermarioneta es de Gordon Craig y las proyecciones documentales pertenecen a Piscator."
+      },
+      {
+        "position": 18,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.2: La revolución escénica: Appia y Craig",
+        "statement": "¿Qué aportación fundamental introdujo Adolphe Appia en la renovación del espacio escénico a comienzos del siglo XX?",
+        "options": [
+          "El escenario tridimensional estructurado en niveles y la iluminación como lenguaje poético.",
+          "La biomecánica como entrenamiento acrobático del actor.",
+          "La cuarta pared psicológica basada en la memoria emotiva.",
+          "El teatro documento basado en estadísticas y prensa."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Appia defendió un escenario tridimensional en niveles, la iluminación poética y la unidad rítmica entre actor, luz y espacio.",
+        "explanation_incorrect": "La biomecánica es de Meyerhold, la memoria emotiva de Stanislavski y el teatro documento de Piscator."
+      },
+      {
+        "position": 19,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.2: La revolución escénica: Appia y Craig",
+        "statement": "¿Qué proponía Edward Gordon Craig con su concepto de 'supermarioneta'?",
+        "options": [
+          "Sustituir los diálogos por marionetas de madera exclusivamente infantiles.",
+          "Rechazar la emoción accidental del actor y someter la escena a un diseño total controlado por el director (metteur en scène).",
+          "Obligar al actor a improvisar desde sus recuerdos personales.",
+          "Convertir al espectador en protagonista político mediante carteles."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "Craig soñaba con un teatro abstracto y poético donde el director ejerciera una función creadora superior frente a la emoción accidental del actor.",
+        "explanation_incorrect": "No se trata de teatro infantil ni de improvisación emotiva, sino de control estético integral del director."
+      },
+      {
+        "position": 20,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.3: Stanislavski y el realismo interior",
+        "statement": "En el primer periodo del sistema de Konstantin Stanislavski, ¿qué función cumple el 'si mágico'?",
+        "options": [
+          "Invitar al actor a responder con honestidad qué haría él si estuviera en las circunstancias del personaje.",
+          "Romper la cuarta pared para dialogar con el público.",
+          "Ejecutar saltos biomecánicos al inicio de cada ensayo.",
+          "Sustituir el texto dramático por gritos y sonidos rituales."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El 'si mágico' tiende un puente entre la vida real del intérprete y la imaginaria del personaje a partir de sus circunstancias dadas.",
+        "explanation_incorrect": "Stanislavski no rompe la cuarta pared en su realismo psicológico ni usa biomecánica ni gritos artaudianos."
+      },
+      {
+        "position": 21,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.3: Stanislavski y el realismo interior",
+        "statement": "En el segundo periodo de Stanislavski, ¿qué sustituyó a la dependencia exclusiva de la memoria emotiva?",
+        "options": [
+          "El método de las acciones físicas, donde las tareas y conductas externas orientadas a objetivos generan la emoción.",
+          "El efecto de distanciamiento épico.",
+          "La supermarioneta.",
+          "El teatro posdramático."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Stanislavski formuló el método de las acciones físicas, comprendiendo que la emoción genuina brota de acciones concretas orientadas a un objetivo.",
+        "explanation_incorrect": "El distanciamiento es de Brecht, la supermarioneta de Craig y el posdramático de finales del siglo XX."
+      },
+      {
+        "position": 22,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.3: Stanislavski y el realismo interior",
+        "statement": "¿Qué papel desempeña la 'cuarta pared' en el realismo psicológico stanislavskiano?",
+        "options": [
+          "Es un telón pintado con paisajes románticos.",
+          "Es una convención psicológica que protege la intimidad emocional del actor y crea un microcosmos cerrado ajeno a la mirada del público.",
+          "Es una pantalla para proyectar estadísticas históricas.",
+          "Es la grada donde se sienta el coro."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "La cuarta pared permite al actor creer en la ficción (fe escénica) dentro de un microcosmos cerrado sin dirigirse al público.",
+        "explanation_incorrect": "No es un telón pintado ni una pantalla documental, sino una convención psicológica de cierre escénico."
+      },
+      {
+        "position": 23,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.4: Meyerhold y la teatralidad moderna",
+        "statement": "¿Cómo se denomina el sistema de entrenamiento físico creado por Vsévolod Meyerhold?",
+        "options": [
+          "Memoria emotiva.",
+          "Biomecánica.",
+          "Gestus social.",
+          "Catarsis."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "Meyerhold creó la biomecánica, un entrenamiento físico que convierte al actor en un instrumento expresivo, rítmico y consciente.",
+        "explanation_incorrect": "La memoria emotiva es de Stanislavski, el gestus social de Brecht y la catarsis de Aristóteles."
+      },
+      {
+        "position": 24,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.4: Meyerhold y la teatralidad moderna",
+        "statement": "Frente a Stanislavski, ¿qué postura adopta Meyerhold respecto a la cuarta pared y la ilusión escénica?",
+        "options": [
+          "La refuerza para aumentar la intimidad psicológica.",
+          "Rompe la cuarta pared, celebra el artificio teatral y utiliza escenografías constructivistas.",
+          "Elimina al director para dejar solo al dramaturgo.",
+          "Prohíbe el movimiento corporal en escena."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "Meyerhold proclama la teatralidad como esencia del arte escénico, rompe la cuarta pared y adopta el constructivismo.",
+        "explanation_incorrect": "Meyerhold se opone precisamente al ilusionismo naturalista y a la cuarta pared."
+      },
+      {
+        "position": 25,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.5: Piscator y Brecht: el teatro político",
+        "statement": "¿Qué recursos integró Erwin Piscator en la escena para convertirla en un 'tribunal social'?",
+        "options": [
+          "Proyecciones documentales, estadísticas, fotografías, filmaciones y escenarios móviles.",
+          "Versos octosílabos en redondillas y décimas.",
+          "Rituales de trance corporal sin escenografía.",
+          "Únicamente monólogos interiores intimistas."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Piscator introdujo proyecciones documentales, filmaciones, estadísticas y escenarios móviles para conectar la escena con la historia colectiva.",
+        "explanation_incorrect": "Esos recursos corresponden al teatro político-documental de Piscator, no al Siglo de Oro ni al ritual artaudiano."
+      },
+      {
+        "position": 26,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.5: Piscator y Brecht: el teatro político",
+        "statement": "¿Cuál es la finalidad del 'efecto de distanciamiento' (V-Effekt) en el Teatro Épico de Bertolt Brecht?",
+        "options": [
+          "Sumergir al espectador en una ilusión emocional hipnótica para que olvide su realidad.",
+          "Hacer que lo familiar aparezca extraño y despertar la actitud crítica y reflexiva del espectador.",
+          "Aislar al actor en su círculo de atención para que ignore al público.",
+          "Cumplir con la unidad de lugar aristotélica."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "El V-Effekt rompe la ilusión teatral (con carteles, canciones, narración directa) para que el público piense críticamente y reconozca su capacidad de transformación social.",
+        "explanation_incorrect": "Brecht busca precisamente evitar la identificación emocional pasiva o catártica."
+      },
+      {
+        "position": 27,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.5: Piscator y Brecht: el teatro político",
+        "statement": "¿Qué entiende Bertolt Brecht por 'gestus social'?",
+        "options": [
+          "El gesto físico que muestra las relaciones de poder y las circunstancias históricas que determinan la conducta humana.",
+          "La expresión facial espontánea derivada de un recuerdo infantil.",
+          "El saludo protocolario del elenco al final de la función.",
+          "La declamación solemne del verso alejandrino."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El gestus social revela en la actitud corporal y vocal del actor las relaciones sociales y de poder entre los personajes.",
+        "explanation_incorrect": "No es un recuerdo infantil (Stanislavski) ni un saludo final, sino una herramienta de lectura social en escena."
+      },
+      {
+        "position": 28,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.6: Artaud y el Teatro de la Crueldad",
+        "statement": "¿En qué obra expone Antonin Artaud los principios del Teatro de la Crueldad?",
+        "options": [
+          "Arte nuevo de hacer comedias.",
+          "El teatro y su doble.",
+          "Mi vida en el arte.",
+          "Escritos sobre teatro épico."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "En El teatro y su doble, Artaud propone un teatro visceral, ritual y físico donde el cuerpo es el lenguaje primario.",
+        "explanation_incorrect": "Arte nuevo es de Lope, Mi vida en el arte de Stanislavski."
+      },
+      {
+        "position": 29,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.6: Artaud y el Teatro de la Crueldad",
+        "statement": "¿Qué rasgo define el Teatro de la Crueldad de Artaud frente al teatro racionalista de Brecht?",
+        "options": [
+          "Concibe el teatro como ceremonia transformadora y visceral, basada en el cuerpo, sonidos, gritos, ritmos y atmósfera envolvente.",
+          "Prioriza el debate parlamentario y las estadísticas proyectadas.",
+          "Defiende el respeto absoluto a la prosa neoclásica.",
+          "Reduce la interpretación a la lectura inmóvil de un texto."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Artaud busca un teatro ritual y físico que sacuda al espectador más allá de la palabra racional, influyendo en Grotowski y Barba.",
+        "explanation_incorrect": "Artaud se opone precisamente al teatro puramente discursivo o racionalista."
+      },
+      {
+        "position": 30,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.7: El Teatro Posdramático",
+        "statement": "¿Qué teórico acuñó y desarrolló el concepto de 'teatro posdramático' a finales del siglo XX?",
+        "options": [
+          "Hans-Thies Lehmann.",
+          "Émile Zola.",
+          "Aristóteles.",
+          "Leandro Fernández de Moratín."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Hans-Thies Lehmann teorizó el teatro posdramático para describir las prácticas escénicas que desde los años 70-80 superan la primacía del drama tradicional.",
+        "explanation_incorrect": "Zola formuló el naturalismo, Aristóteles la Poética y Moratín el Neoclasicismo español."
+      },
+      {
+        "position": 31,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.7: El Teatro Posdramático",
+        "statement": "¿Cuál de las siguientes características define al teatro posdramático?",
+        "options": [
+          "Presencia frente a representación, fragmentación estética, mezcla de lenguajes (vídeo, danza, instalación) y actor como creador.",
+          "Construcción lineal en tres actos con planteamiento, nudo y desenlace cerrados.",
+          "Sujeción estricta del cuerpo del actor a un personaje psicológico cerrado.",
+          "Mantenimiento intacto de la cuarta pared."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El teatro posdramático trabaja con presencia, cuerpo, acción directa, fragmentación, ruptura total de la cuarta pared y mezcla de lenguajes.",
+        "explanation_incorrect": "La estructura lineal cerrada y la cuarta pared son propias del drama tradicional, no del posdramático."
+      },
+      {
+        "position": 32,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.7: El Teatro Posdramático en España",
+        "statement": "Según el temario, ¿qué creadora española del programa ejemplifica la transición hacia el teatro posdramático?",
+        "options": [
+          "Angélica Liddell.",
+          "Rosaura.",
+          "Doña Irene.",
+          "Jacinta."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Angélica Liddell ejemplifica en España esta transición con un teatro físico, poético, autobiográfico y extremo.",
+        "explanation_incorrect": "Rosaura y Doña Irene son personajes literarios (Calderón y Moratín), no autoras contemporáneas."
+      },
+      {
+        "position": 33,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.2: El diálogo dramático",
+        "statement": "¿Qué se entiende por 'diálogo paralelo' o 'diálogo de sordos' en el análisis teatral?",
+        "options": [
+          "Un diálogo en verso donde dos personajes riman siempre en pareados.",
+          "Un intercambio en el que los personajes hablan sin escucharse realmente, desde intereses u obsesiones distintas, generando incomunicación o equívoco.",
+          "Una conversación entre el protagonista y el apuntador.",
+          "Un monólogo pronunciado por dos actores al unísono."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "En el diálogo paralelo o de sordos falta una verdadera comunicación lógica: cada personaje sigue su propia línea de pensamiento o interés.",
+        "explanation_incorrect": "No se refiere a la rima ni a la lectura coral, sino a la incomunicación o equívoco entre interlocutores."
+      },
+      {
+        "position": 34,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.2: Estructura dramática",
+        "statement": "¿Cuáles son las cuatro fases habituales de la estructura interna clásica de una acción dramática?",
+        "options": [
+          "Prólogo, loa, entremés y mojiganga.",
+          "Planteamiento, desarrollo (nudo), clímax y desenlace.",
+          "Acto, cuadro, acotación y aparte.",
+          "Exposición, digresión, epílogo y catarsis."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "La organización interna clásica de la acción dramática comprende planteamiento, desarrollo, clímax (punto de máxima tensión) y desenlace.",
+        "explanation_incorrect": "Loa, entremés y mojiganga son piezas breves del teatro áureo; acto y cuadro son divisiones externas."
+      },
+      {
+        "position": 35,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.3: Manifestaciones y géneros dramáticos",
+        "statement": "¿Qué diferencia esencial existe entre 'tragedia' y 'tragicomedia'?",
+        "options": [
+          "La tragedia plantea conflictos graves ligados al destino o la culpa con tono elevado, mientras la tragicomedia combina registros y tonos trágicos y cómicos.",
+          "La tragicomedia no puede representarse ante público.",
+          "La tragedia siempre termina en boda y la tragicomedia en duelo.",
+          "La tragicomedia prohíbe la presencia de personajes nobles."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La tragicomedia mezcla elementos, registros y tonos opuestos (trágicos y cómicos), a diferencia de la pureza tonal de la tragedia clásica.",
+        "explanation_incorrect": "La tragedia no termina en boda ni la tragicomedia excluye personajes nobles."
+      },
+      {
+        "position": 36,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.2: Espacio y tiempo escénicos",
+        "statement": "¿En qué se distingue el espacio escénico 'simbólico' del 'realista'?",
+        "options": [
+          "El espacio simbólico no busca solo reproducir un lugar físico verosímil, sino encarnar ideas, estados interiores o valores morales.",
+          "El espacio simbólico siempre exige decoración barroca de cartón piedra.",
+          "El espacio realista se utiliza únicamente en obras en verso.",
+          "No existe diferencia alguna entre ambos conceptos."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Mientras el espacio realista reproduce un entorno reconocible y verosímil, el simbólico proyecta sentidos morales, psicológicos o metafísicos (ej. la torre en Calderón).",
+        "explanation_incorrect": "El realismo no es exclusivo del verso ni el simbolismo exige cartón piedra."
+      },
+      {
+        "position": 37,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.5: Teatro y contexto",
+        "statement": "Para realizar el comentario de texto en la prueba de acceso ESAD, ¿por qué es imprescindible situar la obra en su contexto histórico, social y artístico?",
+        "options": [
+          "Porque las formas dramáticas, los temas, los personajes y el lenguaje responden a las tensiones y valores de su época.",
+          "Porque el tribunal solo evalúa fechas de nacimiento de los autores.",
+          "Porque permite evitar analizar el texto concreto del fragmento.",
+          "Porque todos los textos dramáticos deben resumirse cronológicamente."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El teatro está profundamente vinculado a su tiempo; situar la obra permite comprender el sentido de sus conflictos y decisiones estéticas.",
+        "explanation_incorrect": "El tribunal pide evitar el resumen y analizar el fragmento articulando forma, contenido y contexto."
+      },
+      {
+        "position": 38,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.2: Tipos de personajes",
+        "statement": "¿Cómo se denomina al personaje grupal o voz colectiva frecuente en el teatro clásico y en el teatro político?",
+        "options": [
+          "Coro o personaje colectivo.",
+          "Gracioso.",
+          "Aparte.",
+          "Antagonista solitario."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El coro o personaje colectivo actúa como voz grupal o social (como el pueblo en Fuenteovejuna).",
+        "explanation_incorrect": "El gracioso es una figura cómica individual y el aparte es una convención discursiva."
+      },
+      {
+        "position": 39,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.6.d: Crisis de la poética clásica",
+        "statement": "¿Qué corriente del siglo XIX reformuló la mímesis aristotélica exigiendo observación fiel de la sociedad contemporánea y verosimilitud cotidiana?",
+        "options": [
+          "El realismo y el naturalismo.",
+          "El auto sacramental.",
+          "La comedia de capa y espada.",
+          "El teatro del absurdo."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "En el siglo XIX, el realismo y el naturalismo reformularon la mímesis buscando reproducir con fidelidad la vida cotidiana y social.",
+        "explanation_incorrect": "El auto sacramental y la capa y espada son del XVII; el absurdo es de mediados del XX."
+      },
+      {
+        "position": 40,
+        "topic_number": 0,
+        "syllabus_ref": "Tema 0.7.3: Stanislavski y su legado",
+        "statement": "¿Qué corrientes o escuelas del siglo XX derivaron directamente de la evolución del método de Stanislavski?",
+        "options": [
+          "El Actor's Studio en Estados Unidos y la investigación física de Grotowski.",
+          "El Neoclasicismo francés de Racine y Corneille.",
+          "Los corrales de comedias del Siglo de Oro.",
+          "La comedia dell'arte renacentista."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La evolución de Stanislavski transformó la interpretación contemporánea e influyó directamente en el Actor's Studio y en la investigación física de Grotowski.",
+        "explanation_incorrect": "Las demás opciones son anteriores en varios siglos a Stanislavski."
+      }
+    ]
+  },
+  {
+    "id": "thematic-01",
+    "title": "Simulacro Temático 1: Lope de Vega y Fuenteovejuna",
+    "description": "El teatro del Siglo de Oro, la comedia nueva (Arte nuevo de hacer comedias), Lope de Vega y análisis integral de Fuenteovejuna.",
+    "exam_type": "thematic",
+    "topic_number": 1,
+    "is_active": true,
+    "fragment_author": "Lope de Vega",
+    "fragment_work": "Fuenteovejuna",
+    "fragment_act_scene": "Acto III, llegada de Laurencia al concejo del pueblo (vv. 1712–1763)",
+    "fragment_edition": "Edición de Gaston Gilabert, Clásicos Hispánicos (55)",
+    "fragment_text": "(Sale Laurencia, desmelenada.)\nLAURENCIA.— ¡Dejadme entrar!, que bien puedo,\nen consejo de los hombres;\nque bien puede una mujer,\nsi no a dar voto, a dar voces.\n¿Conoceisme?\nESTEBAN.— ¡Santo Cielo!\n¿No es mi hija?\nJUAN ROJO.— ¿No conoces\na Laurencia?\nLAURENCIA.— Vengo tal,\nque mi diferencia os pone\nen contingencia quién soy.\nESTEBAN.— ¡Hija mía!\nLAURENCIA.— No me nombres\ntu hija.\nESTEBAN.— ¿Por qué, mis ojos? ¿Por qué?\nLAURENCIA.— Por muchas razones,\ny sean las principales\nporque dejas que me roben\ntiranos sin que me vengues,\ntraidores sin que me cobres.\n...\nLlevome de vuestros ojos\na su casa Fernán Gómez:\nla oveja al lobo dejáis\ncomo cobardes pastores.\n¡Qué dagas no vi en mi pecho!\n¡Qué desatinos enormes,\nqué palabras, qué amenazas,\ny qué delitos atroces,\npor rendir mi castidad\na sus apetitos torpes!\nMis cabellos, ¿no lo dicen?\n¿No se ven aquí los golpes\nde la sangre y las señales?\n¿Vosotros sois hombres nobles?\n¿Vosotros padres y deudos?\n¿Vosotros, que no se os rompen\nlas entrañas de dolor\nde verme en tantos dolores?\n¡Ovejas sois, bien lo dice\nde Fuenteovejuna el nombre!",
+    "dev_q1_prompt": "Identifica el tema principal de Fuenteovejuna y analiza cómo se manifiesta en este fragmento el conflicto central, señalando la evolución del personaje de Laurencia y su relación con el protagonista colectivo.",
+    "dev_q2_prompt": "Comenta los recursos estilísticos y el registro lingüístico empleados en el parlamento de Laurencia, explicando su función dramática y situando la obra dentro de la comedia nueva y el contexto del Siglo de Oro.",
+    "dev_rubric": {
+      "q1_max_points": 30,
+      "q1_criteria": [
+        "Identificación del tema central (lucha colectiva contra la tiranía y defensa de la honra y la justicia) y del conflicto social/moral/político frente al Comendador (10 pts).",
+        "Análisis de la función estructural del pasaje como clímax ideológico que transforma la pasividad del pueblo en acción colectiva (10 pts).",
+        "Estudio de la evolución de Laurencia (de víctima ultrajada a líder moral y catalizadora de la rebelión) y de su apelación al deber paterno y comunitario (10 pts)."
+      ],
+      "q1_model_answer": "El fragmento corresponde al punto de inflexión de Fuenteovejuna. El tema principal —la resistencia colectiva frente a la tiranía y la defensa de la honra— se encarna en Laurencia, quien irrumpe desmelenada tras sufrir el abuso del Comendador Fernán Gómez. El conflicto externo (poder feudal corrupto frente a dignidad villana) alcanza aquí su clímax ideológico: Laurencia rechaza el nombre de hija porque su padre Esteban y los hombres del concejo han permitido la deshonra. Su acusación convierte un agravio privado en causa común, activando la conversión del pueblo en protagonista colectivo.",
+      "q2_max_points": 30,
+      "q2_criteria": [
+        "Análisis de recursos estilísticos concretos del fragmento: metáfora animalizadora ('ovejas' / 'lobo'), juego etimológico con 'Fuenteovejuna', interrogaciones retóricas acusatorias, anáfora ('¿Vosotros...?'), hipérbole y antítesis (12 pts).",
+        "Valoración del registro y del decoro barroco (combinación de firmeza moral y elevada carga retórica en romance octosílabo) (8 pts).",
+        "Contextualización en el Barroco español, la comedia nueva de Lope (tres jornadas, polimetría, ruptura de unidades de tiempo y lugar) y la tensión entre abuso feudal y justicia real (10 pts)."
+      ],
+      "q2_model_answer": "Lope emplea un romance octosílabo de enorme fuerza retórica. La metáfora de la oveja entregada al lobo y el juego con el topónimo 'Fuenteovejuna' ('¡Ovejas sois...!') actúan como detonante dramático que despierta la vergüenza de los hombres. Las interrogaciones retóricas anafóricas ('¿Vosotros...?') y las exclamaciones ('¡Qué dagas...!') intensifican la indignación moral. En el plano formal, la escena respeta el decoro y se integra en una comedia nueva en tres jornadas, propia del Barroco español del XVII, donde la denuncia de la tiranía feudal desemboca en la legitimación del poder justo de los Reyes Católicos.",
+      "spelling_penalty": 0.2
+    },
+    "questions": [
+      {
+        "position": 1,
+        "topic_number": 1,
+        "syllabus_ref": "Tema 1.1: El teatro del Siglo de Oro: contexto",
+        "statement": "¿En qué espacio urbano característico se representaba el teatro popular del Siglo de Oro español?",
+        "options": [
+          "En los corrales de comedias.",
+          "En anfiteatros romanos al aire libre únicamente.",
+          "Exclusivamente en salones privados neoclásicos.",
+          "En fábricas industriales."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El teatro del Siglo de Oro fue un fenómeno popular, urbano y masivo representado en los corrales de comedias ante un público heterogéneo.",
+        "explanation_incorrect": "Los corrales de comedias fueron el espacio escénico por excelencia del teatro áureo español."
+      },
+      {
+        "position": 2,
+        "topic_number": 1,
+        "syllabus_ref": "Tema 1.3: La comedia nueva y el decoro",
+        "statement": "¿Qué significa el principio del 'decoro' formulado por Lope de Vega en el Arte nuevo de hacer comedias?",
+        "options": [
+          "Que el escenario debe estar siempre ricamente decorado con tapices.",
+          "La adecuación entre el personaje (su condición social, edad, género y situación) y su forma de hablar y actuar.",
+          "Que ninguna obra puede contener escenas cómicas.",
+          "La obligación de que toda la acción transcurra en un solo palacio."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "El decoro garantiza la coherencia dramática: el rey habla con gravedad, el villano con sencillez y el gracioso con humor coloquial.",
+        "explanation_incorrect": "No se refiere a la decoración escénica, sino a la adecuación lingüística y conductual de cada personaje."
+      },
+      {
+        "position": 3,
+        "topic_number": 1,
+        "syllabus_ref": "Tema 1.5: Honor y honra",
+        "statement": "En el código del Siglo de Oro, ¿qué distinción clave existe entre 'honor' y 'honra'?",
+        "options": [
+          "Son sinónimos absolutos sin matiz alguno.",
+          "El honor es el prestigio social externo (reputación pública) y la honra se vincula a la dignidad personal, moral y, en la mujer, a la castidad.",
+          "El honor pertenece solo a los criados y la honra a los reyes.",
+          "La honra se compra con dinero y el honor se hereda por testamento."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "El honor depende de la opinión pública (prestigio externo), mientras que la honra es el valor íntimo y moral que lo sostiene.",
+        "explanation_incorrect": "Existe una distinción precisa entre reputación externa (honor) y dignidad moral/íntima (honra)."
+      },
+      {
+        "position": 4,
+        "topic_number": 1,
+        "syllabus_ref": "Tema 1.6: Tipos de personajes",
+        "statement": "¿Qué función cumple el personaje del 'gracioso' en la comedia nueva?",
+        "options": [
+          "Encarnar al tirano feudal.",
+          "Aportar humor, ironía y sentido práctico, aliviando la tensión dramática.",
+          "Impartir justicia al final de la tercera jornada en nombre del rey.",
+          "Sustituir al galán en el duelo final."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "El gracioso aporta comicidad, ironía y visión pragmática, materializando la mezcla de lo trágico y lo cómico.",
+        "explanation_incorrect": "El tirano es el poderoso antagonista y quien imparte justicia al final suele ser el rey justiciero."
+      },
+      {
+        "position": 5,
+        "topic_number": 1,
+        "syllabus_ref": "Tema 1.8: Etapas del Siglo de Oro",
+        "statement": "¿Qué autor de finales del siglo XVI es considerado precursor del teatro popular español por sus 'pasos'?",
+        "options": [
+          "Lope de Rueda.",
+          "Leandro Fernández de Moratín.",
+          "José Zorrilla.",
+          "Jacinto Benavente."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Lope de Rueda fue el precursor del teatro popular español en la etapa de formación y profesionalización, célebre por sus pasos.",
+        "explanation_incorrect": "Moratín es neoclásico (s. XVIII), Zorrilla romántico (s. XIX) y Benavente del siglo XX."
+      },
+      {
+        "position": 6,
+        "topic_number": 1,
+        "syllabus_ref": "Tema 1.8: Etapas del Siglo de Oro",
+        "statement": "¿Qué caracteriza la tercera etapa del teatro del Siglo de Oro (segunda mitad del XVII), representada por Calderón?",
+        "options": [
+          "La desaparición del verso y la vuelta a las unidades neoclásicas.",
+          "Mayor densidad conceptual, lenguaje simbólico, temas filosóficos y desarrollo del auto sacramental.",
+          "El nacimiento de los pasos cómicos de Lope de Rueda.",
+          "La prohibición de los personajes femeninos."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "La etapa de culminación barroca aporta mayor complejidad filosófica, simbólica y formal, además del auge del auto sacramental.",
+        "explanation_incorrect": "El verso y la polimetría se mantienen en todo el Barroco."
+      },
+      {
+        "position": 7,
+        "topic_number": 1,
+        "syllabus_ref": "Tema 2.1: Lope de Vega en su contexto",
+        "statement": "¿Con qué sobrenombres fue conocido Félix Lope de Vega por su asombrosa capacidad creativa?",
+        "options": [
+          "'Fénix de los Ingenios' y 'Monstruo de la Naturaleza'.",
+          "'El Manco de Lepanto'.",
+          "'El Solitario de Valladolid'.",
+          "'El Reformador Neoclásico'."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Por su inmensa producción (alrededor de 1.500 comedias atribuidas, unas 300 conservadas), Lope recibió ambos sobrenombres.",
+        "explanation_incorrect": "'El Manco de Lepanto' es Cervantes."
+      },
+      {
+        "position": 8,
+        "topic_number": 1,
+        "syllabus_ref": "Tema 2.1: Biografía de Lope de Vega",
+        "statement": "¿Qué decisión vital tomó Lope de Vega en 1614 tras experimentar una crisis espiritual?",
+        "options": [
+          "Abandonar España definitivamente rumbo a América.",
+          "Ordenarse sacerdote.",
+          "Dejar de escribir teatro para dedicarse solo a la pintura.",
+          "Ingresar en el ejército francés."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "En 1614 Lope se ordenó sacerdote, lo que intensificó su reflexión moral y religiosa sin frenar su producción literaria.",
+        "explanation_incorrect": "No dejó de escribir ni emigró a América; se ordenó sacerdote en 1614."
+      },
+      {
+        "position": 9,
+        "topic_number": 1,
+        "syllabus_ref": "Tema 2.3: Arte nuevo de hacer comedias",
+        "statement": "¿Qué significa 'polimetría' en la poética teatral de Lope de Vega?",
+        "options": [
+          "Alternar distintos tipos de estrofas y versos según la situación dramática y el personaje.",
+          "Escribir toda la obra en prosa alternada con latín.",
+          "Utilizar siempre el mismo endecasílabo suelto de principio a fin.",
+          "Dividir la obra en cinco actos de igual duración."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La polimetría consiste en adaptar la métrica (romances, redondillas, décimas, sonetos, etc.) a cada situación dramática.",
+        "explanation_incorrect": "La polimetría implica variedad métrica en verso, no prosa ni uniformidad estrófica."
+      },
+      {
+        "position": 10,
+        "topic_number": 1,
+        "syllabus_ref": "Tema 2.5: Subgéneros en Lope",
+        "statement": "¿En qué subgénero teatral se inscribe Fuenteovejuna?",
+        "options": [
+          "Comedia de capa y espada.",
+          "Drama histórico / drama de honor colectivo.",
+          "Auto sacramental.",
+          "Farsa vanguardista."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "Fuenteovejuna es un drama histórico y de honor colectivo con fuerte dimensión social y política.",
+        "explanation_incorrect": "No es una comedia urbana de capa y espada ni un auto alegórico."
+      },
+      {
+        "position": 11,
+        "topic_number": 1,
+        "syllabus_ref": "Tema 2.7: Obras relevantes de Lope",
+        "statement": "¿Cuál de las siguientes obras de Lope de Vega es un drama de honor rural que anticipa temas de Fuenteovejuna?",
+        "options": [
+          "Peribáñez y el comendador de Ocaña.",
+          "Don Gil de las calzas verdes.",
+          "El sí de las niñas.",
+          "El triciclo."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Peribáñez y el comendador de Ocaña aborda también el conflicto de honor entre un villano honrado y un comendador abusivo.",
+        "explanation_incorrect": "Las demás pertenecen a Tirso de Molina, Moratín y Arrabal."
+      },
+      {
+        "position": 12,
+        "topic_number": 1,
+        "syllabus_ref": "Tema 2.7: Obras relevantes de Lope",
+        "statement": "¿Qué obra de Lope de Vega es una comedia de enredo centrada en conflictos amorosos y de clase?",
+        "options": [
+          "El perro del hortelano.",
+          "El castigo sin venganza.",
+          "La vida es sueño.",
+          "La malquerida."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El perro del hortelano es una de las comedias de enredo más célebres de Lope sobre amor y diferencia estamental.",
+        "explanation_incorrect": "El castigo sin venganza es una tragedia de Lope; La vida es sueño es de Calderón y La malquerida de Benavente."
+      },
+      {
+        "position": 13,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Datos básicos",
+        "statement": "¿Entre qué años fue escrita aproximadamente Fuenteovejuna y cuándo se publicó?",
+        "options": [
+          "Escrita hacia 1612–1614 y publicada en 1619.",
+          "Escrita en 1476 y publicada en 1500.",
+          "Escrita en 1635 y publicada en 1681.",
+          "Escrita en 1792 y publicada en 1806."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Fuenteovejuna fue escrita hacia 1612–1614 y publicada en 1619.",
+        "explanation_incorrect": "1476 es la fecha del hecho histórico, no de la escritura de la obra de Lope."
+      },
+      {
+        "position": 14,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Contexto histórico",
+        "statement": "¿En qué época histórica sitúa Lope la acción de Fuenteovejuna?",
+        "options": [
+          "En el reinado de los Reyes Católicos (finales del siglo XV).",
+          "Durante la Guerra de la Independencia (1808).",
+          "En el reinado de Carlos III.",
+          "En la Edad Media visigoda."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Aunque escrita en el siglo XVII, la obra recrea un hecho histórico de 1476 bajo el reinado de los Reyes Católicos.",
+        "explanation_incorrect": "La obra se ambienta a finales del siglo XV bajo los Reyes Católicos."
+      },
+      {
+        "position": 15,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Relación con su tiempo",
+        "statement": "Desde el punto de vista ideológico, ¿qué legitima el desenlace de Fuenteovejuna?",
+        "options": [
+          "La abolición total de la monarquía.",
+          "El poder real justo (Reyes Católicos) frente al abuso feudal del Comendador.",
+          "El triunfo absoluto de las órdenes militares sobre la corona.",
+          "La emigración de todo el pueblo a la ciudad."
+        ],
+        "correct_index": 1,
+        "explanation_correct": "Lope no propone una revolución antimonárquica, sino la legitimación de la justicia real frente a la tiranía feudal.",
+        "explanation_incorrect": "Los Reyes Católicos restauran el orden absolviendo al pueblo tras comprobar la tiranía del Comendador."
+      },
+      {
+        "position": 16,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Personajes",
+        "statement": "¿Quién es el antagonista de Fuenteovejuna y qué encarna?",
+        "options": [
+          "Fernán Gómez de Guzmán (el Comendador), que encarna el abuso de poder feudal.",
+          "Frondoso, que representa la traición al pueblo.",
+          "Esteban, que simboliza la tiranía monárquica.",
+          "Mengo, que dirige a los soldados del castillo."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Fernán Gómez de Guzmán, Comendador de la Orden de Calatrava, encarna la tiranía y la corrupción moral señorial.",
+        "explanation_incorrect": "Frondoso es el galán valiente, Esteban el alcalde honesto y Mengo el gracioso/villano."
+      },
+      {
+        "position": 17,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Personajes",
+        "statement": "¿Cuál es la rasgo más innovador en la construcción del protagonista de Fuenteovejuna?",
+        "options": [
+          "Que el protagonista real es un personaje colectivo: el pueblo unido.",
+          "Que el protagonista muere en la primera escena.",
+          "Que ningún personaje pronuncia diálogos en verso.",
+          "Que la obra solo tiene dos personajes en escena."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El pueblo de Fuenteovejuna actúa como auténtico protagonista colectivo, asumiendo de forma unánime la responsabilidad del acto.",
+        "explanation_incorrect": "La gran innovación de Lope es convertir a toda la comunidad en sujeto dramático colectivo."
+      },
+      {
+        "position": 18,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Clímax y argumento",
+        "statement": "¿Qué episodio marca el punto de inflexión ideológico que precipita la rebelión del pueblo?",
+        "options": [
+          "La llegada de Laurencia al concejo con su famoso discurso reprochando la pasividad de los hombres.",
+          "La partida de Frondoso a la corte de Lisboa.",
+          "Una boda celebrada en secreto en el castillo.",
+          "Un incendio accidental en la iglesia."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El discurso de Laurencia tras escapar del Comendador despierta la conciencia moral de los hombres y desencadena el asalto.",
+        "explanation_incorrect": "Es la intervención de Laurencia ante el concejo la que transforma la pasividad en rebelión."
+      },
+      {
+        "position": 19,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Argumento",
+        "statement": "¿Qué responde unánimemente todo el pueblo bajo tortura cuando el juez pesquisa quién mató al Comendador?",
+        "options": [
+          "'Fuenteovejuna lo hizo.'",
+          "'Fue Frondoso en defensa propia.'",
+          "'Lo ordenó el alcalde Esteban.'",
+          "'Nadie lo vio.'"
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La respuesta coral 'Fuenteovejuna lo hizo' simboliza la solidaridad colectiva y la imposibilidad de individualizar la culpa.",
+        "explanation_incorrect": "El pueblo asume colectivamente el tiranicidio con esa célebre consigna."
+      },
+      {
+        "position": 20,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Estructura dramática",
+        "statement": "¿Cómo se divide externamente Fuenteovejuna?",
+        "options": [
+          "En tres jornadas.",
+          "En cinco actos neoclásicos.",
+          "En dos partes con salto de varios años.",
+          "En un único acto continuo sin escenas."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Como todas las piezas de la comedia nueva de Lope, Fuenteovejuna se divide en tres jornadas.",
+        "explanation_incorrect": "Las cinco jornadas/actos son del clasicismo y las dos partes con salto temporal corresponden a Don Juan Tenorio."
+      },
+      {
+        "position": 21,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Estructura interna",
+        "statement": "¿Cómo es el ritmo de la acción en Fuenteovejuna?",
+        "options": [
+          "Progresivo y acumulativo: la tensión crece conforme aumentan los agravios hasta el estallido final.",
+          "Estático y puramente contemplativo.",
+          "Circular e idéntico al del teatro del absurdo.",
+          "Inverso, comenzando por el juicio final."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Lope construye la tensión por acumulación de humillaciones y abusos hasta la explosión colectiva del acto III.",
+        "explanation_incorrect": "La acción avanza de forma lineal, progresiva y acumulativa."
+      },
+      {
+        "position": 22,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Espacio y tiempo",
+        "statement": "¿Qué oposición espacial simbólica refuerza el conflicto social en Fuenteovejuna?",
+        "options": [
+          "El pueblo como espacio colectivo frente al castillo del Comendador como símbolo del poder opresor.",
+          "Una posada de Alcalá frente a un convento sevillano.",
+          "Un sótano urbano frente a una estación espacial.",
+          "Un cementerio nocturno frente a un salón burgués."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La alternancia entre la plaza/aldea y el castillo (y la corte real) subraya la tensión entre comunidad villana y tiranía señorial.",
+        "explanation_incorrect": "La posada es de El sí de las niñas y el cementerio de Don Juan Tenorio."
+      },
+      {
+        "position": 23,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Tiempo dramático",
+        "statement": "¿Respeta Fuenteovejuna la unidad clásica de tiempo (24 horas)?",
+        "options": [
+          "No, la acción transcurre a lo largo de varios días o semanas con tiempo flexible.",
+          "Sí, todo sucede exactamente entre las siete de la tarde y las cinco de la mañana.",
+          "Sí, dura exactamente una hora de reloj.",
+          "No tiene referencia temporal alguna."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Siguiendo la comedia nueva, Lope rompe la unidad de tiempo y extiende la acción durante varios días o semanas.",
+        "explanation_incorrect": "El horario de siete de la tarde a cinco de la mañana corresponde a El sí de las niñas de Moratín."
+      },
+      {
+        "position": 24,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Personajes",
+        "statement": "¿Qué representa el personaje de Frondoso en Fuenteovejuna?",
+        "options": [
+          "El galán valiente, el amor legítimo hacia Laurencia y la defensa del honor por vías morales.",
+          "El consejero adulador del Comendador.",
+          "El juez enviado por los Reyes Católicos.",
+          "El rey Fernando de Aragón."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Frondoso encarna la valentía individual frente al Comendador (a quien encañona con la ballesta para defender a Laurencia) y el amor verdadero.",
+        "explanation_incorrect": "Flores y Ortuño son los consejeros del Comendador."
+      },
+      {
+        "position": 25,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Personajes",
+        "statement": "¿Qué función cumple Esteban, el alcalde de Fuenteovejuna?",
+        "options": [
+          "Representa la autoridad local honesta pero limitada, figura de transición entre la obediencia y la defensa del pueblo.",
+          "Es el aliado secreto del Comendador para cobrar impuestos.",
+          "Es el bufón cortesano de la reina Isabel.",
+          "Es el capitán militar de Ciudad Real."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Esteban muestra la dificultad de actuar dentro del sistema feudal hasta que el discurso de su hija Laurencia rompe la pasividad.",
+        "explanation_incorrect": "Esteban es un villano honrado y padre de Laurencia, nunca aliado del Comendador."
+      },
+      {
+        "position": 26,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Lenguaje y estilo",
+        "statement": "En el discurso de Laurencia ('¿Ovejas sois, bien lo dice / de Fuente Ovejuna el nombre?'), ¿qué recurso estilístico utiliza Lope como detonante dramático?",
+        "options": [
+          "La metáfora animalizadora y el juego etimológico con el nombre del pueblo.",
+          "El diálogo de sordos cómico.",
+          "La prosa científica naturalista.",
+          "La acotación muda."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La metáfora de las ovejas frente al lobo transforma el topónimo en crítica moral directa contra la pasividad de los hombres.",
+        "explanation_incorrect": "No es prosa científica ni diálogo de sordos, sino una metáfora poética en verso con función dramática."
+      },
+      {
+        "position": 27,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Lenguaje y estilo",
+        "statement": "¿Qué efecto dramático produce la repetición unánime de 'Fuenteovejuna lo hizo' durante el interrogatorio?",
+        "options": [
+          "Convierte el diálogo mediante paralelismo y reiteración en consigna política y manifestación de solidaridad colectiva.",
+          "Demuestra que los habitantes olvidaron el nombre del Comendador.",
+          "Introduce un chiste burlesco propio del sainete.",
+          "Rompe el decoro poético exigido por el Neoclasicismo."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La reiteración coral crea ritmo, cohesión simbólica y transforma la respuesta en afirmación de identidad colectiva.",
+        "explanation_incorrect": "Lejos de ser un olvido o un chiste, es el clímax ético de la solidaridad popular."
+      },
+      {
+        "position": 28,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Lenguaje y estilo",
+        "statement": "¿Qué contraste tonal aparece entre las escenas amorosas de Laurencia y Frondoso y la irrupción del Comendador?",
+        "options": [
+          "El tono armonioso y lírico se quiebra violentamente con el abuso, reforzando la gravedad del conflicto.",
+          "Ambas escenas mantienen un tono exclusivamente burlesco.",
+          "Las escenas amorosas están escritas en francés y las del Comendador en latín.",
+          "No existe contraste tonal porque Lope prohíbe mezclar tonos."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Lope combina lo lírico y lo dramático para generar un contraste emocional que intensifica la violencia del abuso señorial.",
+        "explanation_incorrect": "Lope defiende precisamente la mezcla de tonos y registros."
+      },
+      {
+        "position": 29,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Subtrama histórica",
+        "statement": "Además del conflicto en Fuenteovejuna, ¿qué episodio político paralelo aparece en la obra vinculado al Maestre de Calatrava?",
+        "options": [
+          "La rebelión contra los Reyes Católicos y la toma de Ciudad Real, que contextualiza la traición y ambición del Comendador.",
+          "La conquista de Granada en 1492 como único tema de la obra.",
+          "La invasión napoleónica de Madrid.",
+          "La guerra de sucesión polaca."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El Comendador no solo abusa del pueblo, sino que induce al joven Maestre de Calatrava a rebelarse contra los Reyes Católicos en Ciudad Real.",
+        "explanation_incorrect": "La trama política de Ciudad Real refuerza el carácter traidor y tiránico del Comendador frente a la legitimidad real."
+      },
+      {
+        "position": 30,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Temas secundarios",
+        "statement": "¿Cuál de los siguientes NO es un tema presente en Fuenteovejuna?",
+        "options": [
+          "La tensión entre nobleza feudal abusiva y pueblo llano.",
+          "La lealtad a los Reyes Católicos como garantes de justicia.",
+          "El matrimonio concertado entre una joven de dieciséis años y un caballero ilustrado de sesenta.",
+          "El amor verdadero entre Frondoso y Laurencia."
+        ],
+        "correct_index": 2,
+        "explanation_correct": "El matrimonio desigual concertado es el tema central de El sí de las niñas de Moratín, no de Fuenteovejuna.",
+        "explanation_incorrect": "Los otros tres ejes temáticos sí estructuran Fuenteovejuna."
+      },
+      {
+        "position": 31,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Personajes",
+        "statement": "¿Qué personaje villano sufre azotes por defender a una mujer del pueblo (Jacinta) ante el Comendador y aporta además rasgos cómicos?",
+        "options": [
+          "Mengo.",
+          "Flores.",
+          "Don Manrique.",
+          "Ortuño."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Mengo, quien combina la función del gracioso con la solidaridad villana, es azotado por intentar proteger a Jacinta.",
+        "explanation_incorrect": "Flores y Ortuño son criados/subordinados del Comendador; Don Manrique es maestre/cortesano."
+      },
+      {
+        "position": 32,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Evolución de Laurencia",
+        "statement": "¿Cómo evoluciona Laurencia a lo largo de Fuenteovejuna?",
+        "options": [
+          "Pasa de mostrarse reticente al amor y víctima del abuso a convertirse en figura activa y líder moral del levantamiento.",
+          "Se retira a un convento desde el primer acto y no vuelve a aparecer.",
+          "Traiciona a Frondoso para casarse con el Comendador.",
+          "Permanece completamente muda durante las tres jornadas."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Laurencia evoluciona hacia la asunción activa de su dignidad y liderazgo moral ante el concejo del pueblo.",
+        "explanation_incorrect": "Lejos de ser pasiva o traidora, Laurencia es el motor moral de la rebelión."
+      },
+      {
+        "position": 33,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Función ideológica",
+        "statement": "En el contexto del Siglo de Oro, ¿por qué Fuenteovejuna no destruye la jerarquía social estamental a pesar de la rebelión?",
+        "options": [
+          "Porque el pueblo se rebela contra un tirano concreto para restituir el orden justo bajo la autoridad legítima de los Reyes Católicos.",
+          "Porque el Comendador sobrevive y sigue gobernando la villa.",
+          "Porque los villanos se proclaman emperadores de Europa.",
+          "Porque la obra termina antes de que los Reyes se enteren."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Lope critica el abuso feudal, no el sistema monárquico: el pueblo apela a los Reyes Católicos, quienes restablecen la justicia.",
+        "explanation_incorrect": "El Comendador muere y los Reyes Católicos intervienen directamente en el desenlace."
+      },
+      {
+        "position": 34,
+        "topic_number": 1,
+        "syllabus_ref": "Tema 1.7: Función del teatro áureo",
+        "statement": "¿En qué sentido funciona el teatro del Siglo de Oro como 'espacio de negociación simbólica'?",
+        "options": [
+          "Porque, aunque suele reafirmar el orden monárquico, permite plantear tensiones, denunciar abusos de poder y exaltar la dignidad colectiva.",
+          "Porque las entradas se subastaban en bolsa antes de cada función.",
+          "Porque los espectadores subían al escenario a redactar leyes reales.",
+          "Porque estaba prohibido representar a reyes o nobles."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El teatro áureo canalizaba tensiones sociales reales (abuso señorial, honra del villano) dentro de un marco que legitimaba la justicia superior.",
+        "explanation_incorrect": "No se trata de subastas ni de leyes reales, sino de función ideológica y social de la escena."
+      },
+      {
+        "position": 35,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Lenguaje y estilo",
+        "statement": "¿Qué tipo de diálogo predomina en Fuenteovejuna según el análisis del temario?",
+        "options": [
+          "Diálogo lógico, en el que el lenguaje impulsa el conflicto, define jerarquías y cohesiona al grupo.",
+          "Diálogo absurdo e inconexo.",
+          "Monólogo posdramático sin réplicas.",
+          "Prosa epistolar leída."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Predomina el diálogo lógico y funcional al servicio de la acción dramática y el conflicto.",
+        "explanation_incorrect": "El diálogo absurdo y el posdramático pertenecen al siglo XX."
+      },
+      {
+        "position": 36,
+        "topic_number": 1,
+        "syllabus_ref": "Tema 2.6: Lenguaje y estilo de Lope",
+        "statement": "¿Qué caracteriza el estilo dramático general de Lope de Vega?",
+        "options": [
+          "Lenguaje claro y eficaz adaptado al público, diálogos ágiles, alternancia de registros y funcionalidad dramática.",
+          "Oscuridad hermética pensada solo para minorías eruditas.",
+          "Rechazo total del verso en favor de la prosa periodística.",
+          "Eliminación del humor en todas sus obras."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "En Lope el lenguaje no es mero ornamento, sino herramienta viva y ágil al servicio de la acción y la emoción.",
+        "explanation_incorrect": "Lope escribía para un público amplio y diverso en los corrales, integrando humor y verso."
+      },
+      {
+        "position": 37,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Análisis del conflicto",
+        "statement": "¿Cuáles son las cuatro dimensiones del conflicto en Fuenteovejuna señaladas en el temario?",
+        "options": [
+          "Moral, social, política y colectiva.",
+          "Cómica, culinaria, musical y deportiva.",
+          "Únicamente psicológica e inconsciente.",
+          "Neoclásica, romántica, naturalista y absurda."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El conflicto articula defensa moral de la honra, oposición social nobleza/pueblo, dimensión política de justicia real y protagonismo colectivo.",
+        "explanation_incorrect": "Es un conflicto externo complejo con vertientes moral, social, política y colectiva."
+      },
+      {
+        "position": 38,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Relación con las normas clásicas",
+        "statement": "¿Por qué Fuenteovejuna refleja la ruptura con las unidades clásicas propia de la comedia nueva?",
+        "options": [
+          "Porque cambia de espacio (aldea, castillo, campo de batalla, corte) y abarca varios días o semanas.",
+          "Porque dura exactamente tres horas reales sin cambios de decorado.",
+          "Porque está escrita en prosa neoclásica.",
+          "Porque carece de clímax dramático."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La multiplicidad espacial y la extensión temporal flexible rompen las unidades clásicas de lugar y tiempo.",
+        "explanation_incorrect": "La unidad de lugar y tiempo estricta es neoclásica, no lopista."
+      },
+      {
+        "position": 39,
+        "topic_number": 1,
+        "syllabus_ref": "Fuenteovejuna: Fuentes históricas",
+        "statement": "¿De dónde tomó Lope de Vega el argumento de Fuenteovejuna?",
+        "options": [
+          "De crónicas históricas del siglo XV que recogían la rebelión real ocurrida en 1476.",
+          "De una tragedia griega de Eurípides.",
+          "De una novela realista francesa del siglo XIX.",
+          "De un sueño personal contado en sus memorias."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Lope se inspiró en hechos históricos reales de 1476 recogidos en crónicas del siglo XV (como la Crónica de las tres órdenes).",
+        "explanation_incorrect": "Es un drama histórico basado en crónicas castellanas del siglo XV."
+      },
+      {
+        "position": 40,
+        "topic_number": 1,
+        "syllabus_ref": "Tema 2.7: Legado de Lope",
+        "statement": "¿Qué otro drama de Lope de Vega es considerado una de sus tragedias más complejas por la profundidad de su conflicto moral?",
+        "options": [
+          "El castigo sin venganza.",
+          "Don Juan Tenorio.",
+          "Ninette y un señor de Murcia.",
+          "La taberna fantástica."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El castigo sin venganza es una de las grandes tragedias tardías de Lope, de gran intensidad moral.",
+        "explanation_incorrect": "Las otras obras pertenecen a Zorrilla, Mihura y Alfonso Sastre."
+      }
+    ]
+  },
+  {
+    "id": "thematic-02",
+    "title": "Simulacro Temático 2: Tirso de Molina y Don Gil de las calzas verdes",
+    "description": "Tirso de Molina en el Barroco español, la mujer como protagonista estratégica, el enredo, la identidad y análisis de Don Gil de las calzas verdes.",
+    "exam_type": "thematic",
+    "topic_number": 2,
+    "is_active": true,
+    "fragment_author": "Tirso de Molina",
+    "fragment_work": "Don Gil de las calzas verdes",
+    "fragment_act_scene": "Acto I, escena 1 (relato de Doña Juana a Quintana, vv. 135–180)",
+    "fragment_edition": "Edición de Enrique García Santo-Tomás, Cátedra",
+    "fragment_text": "En dos meses don Martín\nde Guzmán, que así se llama\nquien me obliga a andar así,\nallanó dificultades\ntan arduas de resistir\nen quien ama, cuanto amor\ninvencible todo ardid.\nDiome palabra de esposo,\npero fue palabra en fin\ntan pródiga en las promesas\ncomo avara en el cumplir.\nLlegó a oídos de su padre\n(debióselo de decir\nmi desdicha) nuestro amor,\ny aunque sabe que nací\nsi no tan rica, tan noble,\nel oro, que es sangre vil\nque califica interés,\nun portillo supo abrir\nen su codicia. ¡Qué mucho,\nsiendo él viejo y yo infeliz!\nOfrecióse un casamiento\nde una doña Inés, que aquí\ncon setenta mil ducados\nse hace adorar y aplaudir.\nEscribió su viejo padre\nal padre de don Martín\npidiéndole para yerno.\n...\nDíjole que se mudase\nel nombre de don Martín,\natajando inconvenientes,\nen el nombre de don Gil,\nporque, si de parte mía\nviniese en su busca aquí\nla justicia, deslumbrase\nsu diligencia este ardid.",
+    "dev_q1_prompt": "Analiza el conflicto inicial planteado en este fragmento de Don Gil de las calzas verdes: explica las causas sociales y morales del agravio sufrido por Doña Juana y la estrategia dramática que pone en marcha.",
+    "dev_q2_prompt": "Examina los recursos lingüísticos y estilísticos del fragmento (antítesis, metáfora, ironía, versificación) y relaciona la figura de Doña Juana con el protagonismo femenino innovador de Tirso de Molina en el Siglo de Oro.",
+    "dev_rubric": {
+      "q1_max_points": 30,
+      "q1_criteria": [
+        "Identificación del conflicto individual con repercusión social y moral: el abandono tras la palabra de matrimonio y la pérdida de honra de Doña Juana (10 pts).",
+        "Análisis de los motores sociales del conflicto: el interés económico ('el oro, que es sangre vil', los setenta mil ducados de Doña Inés) frente a la nobleza y el amor legítimo (10 pts).",
+        "Explicación de la génesis del enredo y del disfraz: el cambio de nombre de Don Martín a 'Don Gil' y la respuesta activa de Doña Juana (10 pts)."
+      ],
+      "q1_model_answer": "El pasaje expone el detonante dramático de Don Gil de las calzas verdes: Don Martín de Guzmán ha dado palabra de esposo a Doña Juana, pero su padre lo envía a Madrid bajo el nombre falso de 'Don Gil' para casarlo por interés económico con la rica Doña Inés (setenta mil ducados). En el código del Siglo de Oro, este abandono supone una grave deshonra para Doña Juana. Lejos de resignarse, la protagonista —vestida ya de hombre ante su criado Quintana— convierte su vulnerabilidad en estrategia: usurpará también la identidad de 'Don Gil' para desbaratar el matrimonio y restituir su honra.",
+      "q2_max_points": 30,
+      "q2_criteria": [
+        "Análisis de recursos concretos: antítesis ('pródiga en las promesas / avara en el cumplir'), metáfora crítica ('el oro, que es sangre vil'), exclamación y verso octosílabo en romance en -i aguda (12 pts).",
+        "Valoración de la función expositiva del diálogo con Quintana (el criado/gracioso) para informar al espectador al inicio de la obra (8 pts).",
+        "Contextualización en la poética de Tirso de Molina (comedia de enredo, personajes femeninos activos y estratégicos, cuestionamiento de roles de género) (10 pts)."
+      ],
+      "q2_model_answer": "Tirso emplea un romance en rima aguda (-i) de gran agilidad narrativa que permite a Doña Juana exponer los antecedentes ante Quintana (figura del gracioso). Destacan las antítesis morales ('pródiga en las promesas / como avara en el cumplir') y la metáfora satírica sobre el dinero ('el oro, que es sangre vil'), que contrapone codicia y nobleza. La escena ilustra la gran innovación tirsista dentro de la comedia nueva: frente a la mujer pasiva, Doña Juana es inteligente, autónoma y directora oculta del enredo mediante el disfraz y el ingenio verbal.",
+      "spelling_penalty": 0.2
+    },
+    "questions": [
+      {
+        "position": 1,
+        "topic_number": 2,
+        "syllabus_ref": "Tema 2.1: Tirso de Molina en su contexto",
+        "statement": "¿Cuál era el nombre real del dramaturgo conocido como Tirso de Molina?",
+        "options": [
+          "Fray Gabriel Téllez.",
+          "Félix Lope de Vega y Carpio.",
+          "Juan Ruiz de Alarcón.",
+          "Luis de Góngora."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Tirso de Molina es el seudónimo de Fray Gabriel Téllez (1584–1648), fraile de la Orden de la Merced.",
+        "explanation_incorrect": "Los otros nombres corresponden a distintos autores del Siglo de Oro."
+      },
+      {
+        "position": 2,
+        "topic_number": 2,
+        "syllabus_ref": "Tema 2.1: Biografía y censura",
+        "statement": "¿Por qué motivo una Junta de Reformación reprochó en 1625 el tono de algunas comedias de Tirso de Molina?",
+        "options": [
+          "Porque sus protagonistas femeninas activas, astutas y transgresoras desbordaban los límites morales e ideológicos de la época.",
+          "Porque escribía todas sus obras en prosa neoclásica.",
+          "Porque se negó a incluir versos en sus piezas.",
+          "Porque defendía la abolición del teatro en los corrales."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La audacia moral y el protagonismo femenino autónomo de obras como Don Gil o Marta la piadosa suscitaron sospechas y censura en 1625.",
+        "explanation_incorrect": "Tirso cultivó plenamente la comedia nueva en verso; el reproche fue de índole moral e ideológica."
+      },
+      {
+        "position": 3,
+        "topic_number": 2,
+        "syllabus_ref": "Tema 2.1: Generación barroca",
+        "statement": "¿En qué generación del teatro barroco se sitúa Tirso de Molina respecto a Lope de Vega y Calderón?",
+        "options": [
+          "En la segunda generación, como puente entre la vitalidad de Lope y la densidad filosófica de Calderón.",
+          "En el siglo XVIII, junto a Moratín.",
+          "En la generación romántica de 1835.",
+          "En el teatro posdramático de finales del siglo XX."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Tirso pertenece a la segunda generación barroca, conservando la comedia nueva lopista pero con mayor cohesión estructural y profundidad psicológica.",
+        "explanation_incorrect": "Tirso es contemporáneo posterior a Lope y anterior a la madurez de Calderón."
+      },
+      {
+        "position": 4,
+        "topic_number": 2,
+        "syllabus_ref": "Tema 2.2: Poética y aportación",
+        "statement": "¿Cuál es una de las aportaciones más características de Tirso de Molina frente a Lope de Vega?",
+        "options": [
+          "La profundización psicológica de los personajes y la creación de mujeres activas, inteligentes y estratégicas.",
+          "La eliminación completa del humor y del personaje del gracioso.",
+          "El retorno estricto a la unidad de lugar y tiempo.",
+          "La sustitución del diálogo por proyecciones documentales."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Tirso destaca por la construcción lógica del enredo, la psicología de sus personajes y el protagonismo femenino estratégico.",
+        "explanation_incorrect": "Tirso mantiene el humor del gracioso y la libertad estructural de la comedia nueva."
+      },
+      {
+        "position": 5,
+        "topic_number": 2,
+        "syllabus_ref": "Tema 2.3: Temas recurrentes",
+        "statement": "¿Cómo trata Tirso de Molina el tema de la identidad en sus comedias de enredo?",
+        "options": [
+          "Como algo mutable y manipulable a través del disfraz, la suplantación y el engaño.",
+          "Como un rasgo biológico inalterable que nunca se oculta.",
+          "Como un problema exclusivamente político entre reyes.",
+          "Como una cuestión ajena al teatro barroco."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Mediante el disfraz y la suplantación, Tirso cuestiona la estabilidad del yo y opone apariencia y realidad.",
+        "explanation_incorrect": "En Tirso la identidad se construye y manipula escénicamente mediante máscaras y disfraces."
+      },
+      {
+        "position": 6,
+        "topic_number": 2,
+        "syllabus_ref": "Tema 2.4: Rasgos formales y estilísticos",
+        "statement": "¿De dónde surge principalmente el humor en el teatro de Tirso de Molina?",
+        "options": [
+          "Del juego intelectual, del equívoco verbal, del doble sentido y de la ironía.",
+          "Exclusivamente de caídas físicas y golpes sin palabras.",
+          "De la lectura de estadísticas económicas.",
+          "De la solemnidad trágica sin comicidad."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Tirso brilla por la agudeza verbal, el ingenio, la ironía dramática y el equívoco lingüístico.",
+        "explanation_incorrect": "Su comicidad es muy verbal e intelectual, no meramente física ni ausente."
+      },
+      {
+        "position": 7,
+        "topic_number": 2,
+        "syllabus_ref": "Tema 2.5: Principales obras de Tirso",
+        "statement": "¿Qué obra de Tirso de Molina es fundamental en la creación y configuración del mito literario de Don Juan?",
+        "options": [
+          "El burlador de Sevilla y convidado de piedra.",
+          "La prudencia en la mujer.",
+          "Marta la piadosa.",
+          "El sí de las niñas."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El burlador de Sevilla y convidado de piedra fijó el mito de Don Juan en el teatro europeo (que luego reelaboraría Zorrilla).",
+        "explanation_incorrect": "Marta la piadosa y La prudencia en la mujer son de Tirso, pero el mito donjuanesco nace en El burlador de Sevilla."
+      },
+      {
+        "position": 8,
+        "topic_number": 2,
+        "syllabus_ref": "Tema 2.5: Principales obras de Tirso",
+        "statement": "¿Qué obra de Tirso de Molina es un drama religioso de gran profundidad moral y teológica sobre la salvación?",
+        "options": [
+          "El condenado por desconfiado.",
+          "Don Gil de las calzas verdes.",
+          "Fuenteovejuna.",
+          "Luces de Bohemia."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El condenado por desconfiado aborda el dilema teológico de la predestinación, la fe y la misericordia.",
+        "explanation_incorrect": "Don Gil es una comedia de enredo."
+      },
+      {
+        "position": 9,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Datos básicos",
+        "statement": "¿A qué subgénero dramático pertenece Don Gil de las calzas verdes?",
+        "options": [
+          "Comedia de enredo (con elementos de comedia de capa y espada).",
+          "Tragedia neoclásica en cinco actos.",
+          "Auto sacramental eucarístico.",
+          "Drama rural."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Es una comedia de enredo urbano ambientada en Madrid, con rasgos de capa y espada.",
+        "explanation_incorrect": "No es tragedia ni auto sacramental ni drama rural."
+      },
+      {
+        "position": 10,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Datos básicos",
+        "statement": "¿Hacia qué año fue escrita Don Gil de las calzas verdes?",
+        "options": [
+          "Hacia 1615 (publicada en 1635).",
+          "En 1844.",
+          "En 1790.",
+          "En 1934."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Don Gil de las calzas verdes fue escrita hacia 1615 y publicada en 1635.",
+        "explanation_incorrect": "1844 corresponde a Don Juan Tenorio y 1934 a Yerma."
+      },
+      {
+        "position": 11,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Argumento",
+        "statement": "¿Por qué adopta Doña Juana el disfraz masculino de 'Don Gil'?",
+        "options": [
+          "Para perseguir a Don Martín en Madrid, desbaratar su boda por interés con Doña Inés y recuperar su honor.",
+          "Porque desea alistarse como soldado en Flandes.",
+          "Para heredar un título nobiliario de su tío.",
+          "Porque el rey le prohíbe vestir ropa femenina."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Abandonada por Don Martín tras recibir palabra de esposo, Doña Juana asume la identidad de Don Gil para boicotear la nueva boda y restituir su honra.",
+        "explanation_incorrect": "Su motivación es estratégica y amorosa/moral: recuperar a Don Martín y su honra."
+      },
+      {
+        "position": 12,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Conflicto central",
+        "statement": "¿Cómo resuelve Doña Juana el conflicto de la obra?",
+        "options": [
+          "Mediante la inteligencia, la astucia, el disfraz y el dominio del lenguaje, sin violencia física.",
+          "Mediante un levantamiento armado del pueblo de Madrid.",
+          "Suicidándose al final del tercer acto.",
+          "Huyendo a un convento para siempre."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "A diferencia de conflictos violentos o trágicos, el de Don Gil es estratégico y psicológico: se resuelve con ingenio y manipulación verbal.",
+        "explanation_incorrect": "Doña Juana dirige el enredo con inteligencia y logra la restitución del matrimonio legítimo."
+      },
+      {
+        "position": 13,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Personajes",
+        "statement": "¿Qué rasgo define a Don Martín, el galán de Don Gil de las calzas verdes?",
+        "options": [
+          "Es inconstante, voluble y oportunista, movido por el interés económico y objeto de manipulación por Doña Juana.",
+          "Es un héroe trágico fiel hasta la muerte.",
+          "Es un padre ilustrado y comprensivo.",
+          "Es el rey justiciero."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Don Martín rompe su promesa a Doña Juana por la dote de Doña Inés y queda burlado por la astucia de aquella.",
+        "explanation_incorrect": "Lejos de ser un héroe fiel, su debilidad moral desencadena el enredo."
+      },
+      {
+        "position": 14,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Personajes",
+        "statement": "¿Qué papel desempeña Quintana en Don Gil de las calzas verdes?",
+        "options": [
+          "Es el criado de Doña Juana y cumple la función del gracioso, aportando humor, ironía y sentido práctico.",
+          "Es el padre codicioso de Doña Inés.",
+          "Es el gobernador de Valladolid.",
+          "Es el prometido secreto de Doña Juana."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Quintana es el criado confidente y gracioso de la obra.",
+        "explanation_incorrect": "No es padre ni gobernador, sino el criado que acompaña a Doña Juana."
+      },
+      {
+        "position": 15,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Personajes",
+        "statement": "¿Qué contraste representa Doña Inés frente a Doña Juana?",
+        "options": [
+          "Doña Inés encarna inicialmente el ideal femenino pasivo dentro del orden matrimonial, frente a la audacia transgresora de Doña Juana.",
+          "Doña Inés es una guerrera y Doña Juana una monja.",
+          "Doña Inés es la madre de Don Martín.",
+          "Ambas son ancianas retiradas de la corte."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Doña Inés funciona como dama pretendida y centro de las intrigas de Don Gil, contrastando con la iniciativa estratégica de Doña Juana.",
+        "explanation_incorrect": "Doña Inés es la dama joven y rica pretendida por Don Martín."
+      },
+      {
+        "position": 16,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Estructura dramática",
+        "statement": "¿En qué momento se sitúa el clímax de Don Gil de las calzas verdes?",
+        "options": [
+          "En el momento de máxima confusión identitaria, con varios personajes usando el nombre de 'Don Gil', seguido de la revelación.",
+          "En la primera escena del primer acto.",
+          "Tras la muerte de todos los protagonistas en duelo.",
+          "En un epílogo narrado veinte años después."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El enredo crece de forma acumulativa hasta el clímax nocturno de confusión múltiple de identidades antes del desenlace restaurador.",
+        "explanation_incorrect": "No hay muertes trágicas ni salto de veinte años; la obra culmina en máxima confusión y revelación."
+      },
+      {
+        "position": 17,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Espacio y tiempo",
+        "statement": "¿Por qué el espacio urbano de Madrid favorece la trama de Don Gil de las calzas verdes?",
+        "options": [
+          "Porque la multiplicidad de calles, casas y encuentros inesperados facilita el enredo y la circulación de identidades falsas.",
+          "Porque es un espacio único y cerrado que respeta la unidad neoclásica de lugar.",
+          "Porque simboliza el infierno mitológico.",
+          "Porque está completamente despoblado."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La ciudad de Madrid ofrece escenarios múltiples y dinámicos propios de la comedia de capa y espada.",
+        "explanation_incorrect": "Rompe la unidad de lugar al emplear diversos espacios urbanos madrileños."
+      },
+      {
+        "position": 18,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Recursos estilísticos",
+        "statement": "¿Cómo se genera la 'ironía dramática' constante en Don Gil de las calzas verdes?",
+        "options": [
+          "El público conoce la verdadera identidad femenina de Doña Juana mientras los demás personajes la ignoran y le dirigen declaraciones o celos creyéndola hombre.",
+          "Ningún personaje habla durante el segundo acto.",
+          "El autor aparece en escena explicando sus chistes.",
+          "Todos los personajes saben desde el principio quién es Doña Juana."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La superioridad informativa del espectador respecto a los personajes engañados crea ironía dramática y doble sentido continuo.",
+        "explanation_incorrect": "La ironía dramática nace precisamente de esa asimetría de conocimiento entre público y personajes."
+      },
+      {
+        "position": 19,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Lenguaje y estilo",
+        "statement": "¿Qué papel cumple el lenguaje de Doña Juana en relación con su disfraz?",
+        "options": [
+          "Funciona como máscara verbal mediante ambigüedad y doble sentido que puede leerse en clave masculina o femenina.",
+          "Es siempre un lenguaje técnico de leyes eclesiásticas.",
+          "Se limita a monosílabos para no ser descubierta.",
+          "Está escrito en prosa coloquial sin verso."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Tirso convierte la palabra en prolongación del disfraz: Doña Juana manipula con dobles sentidos y equívocos.",
+        "explanation_incorrect": "La riqueza verbal y el doble sentido son el motor de su dominio escénico."
+      },
+      {
+        "position": 20,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Lenguaje y estilo",
+        "statement": "Además del diálogo lógico, ¿qué otro tipo de diálogo explota Tirso como fuente cómica en Don Gil?",
+        "options": [
+          "El diálogo paralelo o diálogo de sordos, basado en la incomunicación y el equívoco.",
+          "El diálogo documental con proyecciones.",
+          "El diálogo coral trágico en griego.",
+          "El silencio absoluto durante todo el tercer acto."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Los personajes hablan aparentemente de lo mismo pero desde perspectivas e intereses distintos, multiplicando el equívoco.",
+        "explanation_incorrect": "El equívoco y el diálogo paralelo son esenciales en la comedia de enredo."
+      },
+      {
+        "position": 21,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Ideología y desenlace",
+        "statement": "¿Qué ocurre con el orden social al final de Don Gil de las calzas verdes?",
+        "options": [
+          "El orden social se restablece con el matrimonio legítimo, pero tras haber cuestionado y subvertido temporalmente los roles de género.",
+          "Doña Juana se queda gobernando Madrid disfrazada de hombre para siempre.",
+          "Todos los matrimonios son prohibidos por decreto.",
+          "Don Martín es ejecutado por el tribunal."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El disfraz permite transgredir temporalmente las normas para reafirmarlas al final mediante el matrimonio legítimo, dejando una crítica implícita al sistema.",
+        "explanation_incorrect": "El desenlace de la comedia barroca es restaurador, no trágico."
+      },
+      {
+        "position": 22,
+        "topic_number": 2,
+        "syllabus_ref": "Comparación Laurencia y Doña Juana",
+        "statement": "¿En qué se diferencia la acción de Doña Juana (Don Gil) de la de Laurencia (Fuenteovejuna)?",
+        "options": [
+          "Laurencia actúa mediante la denuncia pública y activa una rebelión colectiva; Doña Juana actúa desde la estrategia individual, el disfraz y el doble sentido.",
+          "Laurencia utiliza el disfraz masculino y Doña Juana lidera un ejército campesino.",
+          "Laurencia es un personaje cómico y Doña Juana una víctima pasiva que nunca habla.",
+          "No existe ninguna diferencia entre ambas."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Laurencia encarna la fuerza moral comunitaria en un conflicto político; Doña Juana encarna la astucia estratégica individual en un conflicto amoroso y de honra.",
+        "explanation_incorrect": "Ambas rompen la pasividad femenina tradicional, pero con estrategias y conflictos muy distintos."
+      },
+      {
+        "position": 23,
+        "topic_number": 2,
+        "syllabus_ref": "Tema 2.2: Cuestionamiento de roles",
+        "statement": "¿Por qué se afirma en el temario que Don Gil de las calzas verdes anticipa una reflexión moderna sobre el yo?",
+        "options": [
+          "Porque muestra que la identidad de género y social puede construirse y representarse mediante apariencia y lenguaje, no como esencia fija.",
+          "Porque incluye teléfonos móviles y redes sociales en escena.",
+          "Porque sigue las teorías de Émile Zola sobre la herencia genética.",
+          "Porque elimina a todos los personajes."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Al hacer creíble la personalidad masculina construida por Doña Juana, la identidad se revela como representación y máscara.",
+        "explanation_incorrect": "La modernidad radica en su tratamiento de la identidad y la performatividad del disfraz."
+      },
+      {
+        "position": 24,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Personajes",
+        "statement": "¿Qué otro personaje participa en el juego de equívocos amorosos en Madrid multiplicando los malentendidos en torno a Doña Inés?",
+        "options": [
+          "Don Juan (pretendiente en la red de relaciones amorosas).",
+          "Segismundo.",
+          "Don Diego.",
+          "Max Estrella."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Don Juan es el caballero vinculado al círculo social de los protagonistas que contribuye a multiplicar los malentendidos.",
+        "explanation_incorrect": "Segismundo es de Calderón, Don Diego de Moratín y Max Estrella de Valle-Inclán."
+      },
+      {
+        "position": 25,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Estructura externa",
+        "statement": "¿Cuántas jornadas tiene Don Gil de las calzas verdes?",
+        "options": [
+          "Tres jornadas, según el modelo de la comedia nueva.",
+          "Cinco actos, según el modelo clásico.",
+          "Dos partes con un intermedio de diez años.",
+          "Un solo acto breve."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Tirso sigue la división tripartita en tres jornadas consolidada por Lope de Vega.",
+        "explanation_incorrect": "No adopta la estructura de cinco actos ni la división romántica en dos partes."
+      },
+      {
+        "position": 26,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Temas",
+        "statement": "¿Cuál es la oposición conceptual barroca que vertebra todo el conflicto de Don Gil de las calzas verdes?",
+        "options": [
+          "Apariencia frente a realidad.",
+          "Determinismo científico frente a progreso industrial.",
+          "Positivismo frente a surrealismo.",
+          "Fe escénica frente a biomecánica."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "El contraste entre lo que parece (género, identidad, promesas) y lo que es constituye un eje esencial del Barroco y de Don Gil.",
+        "explanation_incorrect": "Las demás oposiciones corresponden a movimientos de los siglos XIX y XX."
+      },
+      {
+        "position": 27,
+        "topic_number": 2,
+        "syllabus_ref": "Tema 2.5: Obras de Tirso",
+        "statement": "¿Qué otra comedia de Tirso de Molina combina engaño amoroso y crítica moral a la hipocresía, con una protagonista femenina estratégica?",
+        "options": [
+          "Marta la piadosa.",
+          "La tortuga de Darwin.",
+          "El matrimonio Palavrakis.",
+          "Yerma."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Marta la piadosa muestra a una protagonista que finge devoción religiosa para eludir un matrimonio impuesto.",
+        "explanation_incorrect": "Las otras tres obras son de Mayorga, Liddell y García Lorca."
+      },
+      {
+        "position": 28,
+        "topic_number": 2,
+        "syllabus_ref": "Tema 2.5: Obras de Tirso",
+        "statement": "¿Qué drama histórico de Tirso de Molina está protagonizado también por una figura femenina fuerte y estratégica (María de Molina)?",
+        "options": [
+          "La prudencia en la mujer.",
+          "El sí de las niñas.",
+          "La malquerida.",
+          "Pared."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La prudencia en la mujer es un drama histórico tirsista centrado en la inteligencia política de la reina María de Molina.",
+        "explanation_incorrect": "Las demás obras pertenecen a Moratín, Benavente e Itziar Pascual."
+      },
+      {
+        "position": 29,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Tiempo dramático",
+        "statement": "¿Cómo es el tiempo dramático en Don Gil de las calzas verdes?",
+        "options": [
+          "Lineal y breve (unos pocos días), siguiendo la lógica flexible del teatro barroco.",
+          "Fragmentado con saltos atrás de cincuenta años.",
+          "Mítico y atemporal.",
+          "Sujeto estrictamente a dos horas exactas."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La acción progresa de forma lineal durante unos pocos días en Madrid, sin someterse a la regla neoclásica de 24 horas.",
+        "explanation_incorrect": "No hay saltos de décadas ni atemporalidad mítica."
+      },
+      {
+        "position": 30,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Función del enredo",
+        "statement": "¿Por qué se dice que Doña Juana pasa a ser 'directora oculta de la acción'?",
+        "options": [
+          "Porque planifica los encuentros, manipula cartas e identidades y controla los hilos del enredo desde su disfraz.",
+          "Porque dirige el teatro del corral desde el patio de butacas.",
+          "Porque escribe las acotaciones del libro.",
+          "Porque impide que hablen los demás personajes."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Doña Juana diseña y ejecuta la estrategia dramática, convirtiendo su vulnerabilidad inicial en poder escénico.",
+        "explanation_incorrect": "Es una metáfora de su control interno de la trama, no de dirección escénica real."
+      },
+      {
+        "position": 31,
+        "topic_number": 2,
+        "syllabus_ref": "Tema 2.1: Tirso vs Lope",
+        "statement": "En comparación con Lope de Vega, ¿qué rasgo diferencia la dramaturgia de Tirso de Molina?",
+        "options": [
+          "Reduce la improvisación expansiva de Lope para ofrecer una construcción más analítica y coherente del conflicto.",
+          "Abandona completamente la división en tres jornadas.",
+          "Rechaza cualquier intriga amorosa.",
+          "Sustituye el español por el latín."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Tirso mantiene la estructura de Lope pero aporta mayor rigor causal, análisis psicológico y cohesión en el enredo.",
+        "explanation_incorrect": "Tirso conserva las tres jornadas y el enredo amoroso, perfeccionando su lógica interna."
+      },
+      {
+        "position": 32,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: El disfraz",
+        "statement": "¿Qué elemento concreto del vestuario da título a la obra de Tirso?",
+        "options": [
+          "Las calzas verdes que viste Doña Juana en su disfraz de Don Gil.",
+          "Una capa roja bordada de oro.",
+          "Un antifaz negro de terciopelo.",
+          "Un sombrero de ala ancha blanco."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Las calzas verdes identifican visualmente al enigmático 'Don Gil' y se convierten en signo escénico de la suplantación múltiple.",
+        "explanation_incorrect": "El título alude directamente a las calzas verdes del disfraz masculino."
+      },
+      {
+        "position": 33,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Conflicto y amor",
+        "statement": "¿Cómo suele presentarse el amor en el teatro de Tirso de Molina frente al impulso vitalista de Lope?",
+        "options": [
+          "Acompañado de cálculo, estrategia, reflexión y juego intelectual.",
+          "Como un sentimiento místico sin conflictos ni celos.",
+          "Como una fuerza puramente biológica sin palabras.",
+          "Como un tema secundario sin relación con la trama."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "En Tirso el amor genera rivalidades, estrategias y cálculo intelectual, siendo el motor principal del enredo.",
+        "explanation_incorrect": "Lejos de ser secundario o meramente contemplativo, el amor en Tirso es conflictivo y estratégico."
+      },
+      {
+        "position": 34,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Registros lingüísticos",
+        "statement": "¿Qué registros lingüísticos combina Don Gil de las calzas verdes?",
+        "options": [
+          "Culto, poético y popular, alternando versos elaborados con diálogos ágiles y humorísticos.",
+          "Únicamente jerga tabernaria del siglo XX.",
+          "Exclusivamente prosa jurídica.",
+          "Lenguaje telegráfico sin metáforas."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Tirso combina registros cultos y poéticos (en los parlamentos de damas y galanes) con el tono popular y desenfadado del gracioso.",
+        "explanation_incorrect": "La jerga tabernaria del XX pertenece a Sastre, no al Barroco."
+      },
+      {
+        "position": 35,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Clímax y múltiples Don Giles",
+        "statement": "¿Qué recurso multiplica la incertidumbre y acelera el ritmo dramático hacia el final de la obra?",
+        "options": [
+          "La presencia simultánea de varios personajes haciéndose pasar por 'Don Gil'.",
+          "La llegada inesperada de un ejército extranjero.",
+          "La aparición del fantasma de Aristóteles.",
+          "Un incendio en el corral de comedias."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La coincidencia de varios falsos 'Don Gil' en escena lleva el equívoco a su punto culminante.",
+        "explanation_incorrect": "El clímax es cómico-identitario, no bélico ni espectral."
+      },
+      {
+        "position": 36,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Relación con su tiempo",
+        "statement": "¿Qué crítica social implícita contiene Don Gil de las calzas verdes?",
+        "options": [
+          "La crítica a los matrimonios por mero interés económico, a la fragilidad del honor masculino y a la rigidez de los roles de género.",
+          "La crítica a la industrialización ferroviaria.",
+          "La defensa de la astrología como ciencia exacta.",
+          "El rechazo absoluto del uso del verso en escena."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La obra denuncia el mercantilismo matrimonial y la inconstancia masculina mientras reivindica la inteligencia femenina.",
+        "explanation_incorrect": "El ferrocarril es posterior y la astrología aparece en La vida es sueño."
+      },
+      {
+        "position": 37,
+        "topic_number": 2,
+        "syllabus_ref": "Tema 2.1: Viajes y formación de Tirso",
+        "statement": "¿Qué le permitió a Tirso de Molina conocer diversos ambientes sociales y enriquecer su mirada crítica?",
+        "options": [
+          "Su actividad religiosa dentro de la Orden de la Merced, que lo llevó a viajar por regiones como Sevilla, Toledo, Madrid e incluso el Caribe.",
+          "Su trabajo como embajador en París durante el siglo XVIII.",
+          "Su exilio en Londres junto a Moratín.",
+          "Su carrera como actor de cine mudo."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Sus viajes ligados a la Orden de la Merced (incluyendo Santo Domingo en el Caribe) ampliaron su conocimiento de la sociedad hispánica.",
+        "explanation_incorrect": "Tirso vivió en los siglos XVI-XVII y fue fraile mercedario."
+      },
+      {
+        "position": 38,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Comparación con Fuenteovejuna",
+        "statement": "A diferencia de Fuenteovejuna, ¿de qué naturaleza es principalmente el conflicto en Don Gil de las calzas verdes?",
+        "options": [
+          "Individual (abandono amoroso y honra personal), aunque con repercusiones sociales y morales.",
+          "Colectivo y militar contra un comendador feudal.",
+          "Metafísico sobre la astrología y el libre albedrío.",
+          "Posdramático sin trama."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "Frente al conflicto colectivo y político de Fuenteovejuna, Don Gil parte de un conflicto individual de amor y honra.",
+        "explanation_incorrect": "No hay rebelión militar colectiva ni dilema astrológico."
+      },
+      {
+        "position": 39,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Función del diálogo",
+        "statement": "¿Por qué se afirma que en Don Gil de las calzas verdes el lenguaje 'no describe la acción, sino que la produce'?",
+        "options": [
+          "Porque los engaños, promesas, cartas y malentendidos verbales son el mecanismo directo que hace avanzar la trama.",
+          "Porque los actores no realizan ningún movimiento en escena.",
+          "Porque la obra carece de argumento.",
+          "Porque el texto es un ensayo filosófico."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La palabra actúa como motor performativo del enredo: cada afirmación ambigua altera las relaciones y decisiones de los personajes.",
+        "explanation_incorrect": "Se trata de una comedia muy dinámica donde la palabra genera acción dramática."
+      },
+      {
+        "position": 40,
+        "topic_number": 2,
+        "syllabus_ref": "Don Gil: Valores de la obra",
+        "statement": "¿Qué conjunto de valores atraviesa Don Gil de las calzas verdes?",
+        "options": [
+          "Honor, ingenio, identidad, deseo, justicia amorosa y libertad femenina dentro del orden social.",
+          "Venganza sangrienta, fatalismo trágico y muerte colectiva.",
+          "Racionalismo ilustrado y pedagogía científica.",
+          "Crueldad ritual y silencio posdramático."
+        ],
+        "correct_index": 0,
+        "explanation_correct": "La comedia combina la defensa del honor y la justicia amorosa con la exaltación del ingenio y la autonomía femenina.",
+        "explanation_incorrect": "No es una obra sangrienta ni ilustrada ni posdramática."
+      }
+    ]
+  }
+]
