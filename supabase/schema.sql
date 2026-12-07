@@ -132,7 +132,7 @@ security definer
 set search_path = public
 as $$
 begin
-  if not public.is_admin() then
+  if auth.uid() is not null and not public.is_admin() then
     new.role := old.role;
   end if;
   return new;
@@ -152,7 +152,7 @@ set search_path = public
 as $$
 begin
   new.updated_at := timezone('utc'::text, now());
-  if not public.is_admin() then
+  if auth.uid() is not null and not public.is_admin() then
     if old.status = 'graded' then
       raise exception 'No se puede modificar un simulacro ya calificado.';
     end if;
