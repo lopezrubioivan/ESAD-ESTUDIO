@@ -1,7 +1,7 @@
-import { LogOut, BookOpen, ClipboardCheck, ShieldCheck } from 'lucide-react';
+import { LogOut, BookOpen, ClipboardCheck, ShieldCheck, KeyRound } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
-export default function Navbar({ activeTab, onNavigate }) {
+export default function Navbar({ activeTab, onNavigate, onOpenChangePassword }) {
   const { profile, isAdmin, signOut } = useAuth();
 
   return (
@@ -68,6 +68,15 @@ export default function Navbar({ activeTab, onNavigate }) {
               {isAdmin ? 'Profesora / Admin' : 'Alumnado'}
             </p>
           </div>
+          <button
+            type="button"
+            onClick={onOpenChangePassword}
+            title="Cambiar contraseña"
+            className="inline-flex items-center gap-1.5 rounded border border-[#D0D5D2] px-2.5 py-1.5 text-xs font-medium text-[#4E4B66] transition hover:border-[#0056A7] hover:text-[#0056A7]"
+          >
+            <KeyRound className="h-3.5 w-3.5" />
+            <span className="hidden lg:inline">Contraseña</span>
+          </button>
           <button
             type="button"
             onClick={signOut}

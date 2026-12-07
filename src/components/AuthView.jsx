@@ -1,59 +1,37 @@
 import { useState } from 'react';
-import { Lock, Mail, User, AlertCircle, CheckCircle2 } from 'lucide-react';
+import { Lock, User, AlertCircle } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
+const STUDENT_DOMAIN = 'alumnos.unestudio.art';
+
+function resolveLoginIdentifier(raw) {
+  const clean = raw.trim().toLowerCase();
+  if (!clean) return '';
+  return clean.includes('@') ? clean : `${clean}@${STUDENT_DOMAIN}`;
+}
+
 export default function AuthView() {
-  const { signIn, signUp, resetPassword } = useAuth();
-  const [mode, setMode] = useState('login'); // 'login' | 'register' | 'forgot'
-  const [email, setEmail] = useState('');
+  const { signIn } = useAuth();
+  const [identifier, setIdentifier] = useState('');
   const [password, setPassword] = useState('');
-  const [displayName, setDisplayName] = useState('');
-  const [privacyAccepted, setPrivacyAccepted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
-  const [info, setInfo] = useState('');
 
   async function handleSubmit(e) {
     e.preventDefault();
     setError('');
-    setInfo('');
 
-    if (mode === 'register') {
-      if (!displayName.trim()) {
-        setError('Introduce tu nombre y apellidos.');
-        return;
-      }
-      if (!privacyAccepted) {
-        setError('Debes aceptar el aviso de privacidad y protección de datos (RGPD).');
-        return;
-      }
-      if (password.length < 6) {
-        setError('La contraseña debe tener al menos 6 caracteres.');
-        return;
-      }
+    const resolvedEmail = resolveLoginIdentifier(identifier);
+    if (!resolvedEmail) {
+      setError('Introduce tu usuario o correo.');
+      return;
     }
 
     setSubmitting(true);
     try {
-      if (mode === 'login') {
-        await signIn(email.trim(), password);
-      } else if (mode === 'forgot') {
-        await resetPassword(email.trim());
-        setInfo(
-          'Te hemos enviado un correo con el enlace para restablecer tu contraseña. Revisa tu bandeja de entrada (o spam).'
-        );
-        setMode('login');
-      } else {
-        const res = await signUp({ email: email.trim(), password, displayName });
-        if (!res.session) {
-          setInfo(
-            'Cuenta creada. Revisa tu correo electrónico para confirmar tu dirección y después inicia sesión.'
-          );
-          setMode('login');
-        }
-      }
+      await signIn(resolvedEmail, password);
     } catch (err) {
-      setError(err.message || 'No se pudo completar la operación.');
+      setError('Usuario o contraseña incorrectos.');
     } finally {
       setSubmitting(false);
     }
@@ -70,35 +48,11 @@ export default function AuthView() {
         </div>
 
         <div className="border border-[#D0D5D2] bg-white p-6 sm:p-8">
-          <div className="mb-6 flex border-b border-[#EBEBEB]">
-            <button
-              type="button"
-              onClick={() => {
-                setMode('login');
-                setError('');
-              }}
-              className={`flex-1 pb-3 text-sm font-semibold transition ${
-                mode === 'login'
-                  ? 'border-b-2 border-[#0056A7] text-[#0056A7]'
-                  : 'text-[#858585] hover:text-[#212121]'
-              }`}
-            >
-              Iniciar sesión
-            </button>
-            <button
-              type="button"
-              onClick={() => {
-                setMode('register');
-                setError('');
-              }}
-              className={`flex-1 pb-3 text-sm font-semibold transition ${
-                mode === 'register'
-                  ? 'border-b-2 border-[#0056A7] text-[#0056A7]'
-                  : 'text-[#858585] hover:text-[#212121]'
-              }`}
-            >
-              Crear cuenta
-            </button>
+          <div className="mb-6 border-b border-[#EBEBEB] pb-3">
+            <h2 className="font-display text-2xl text-black">Acceso al aula</h2>
+            <p className="mt-0.5 text-xs text-[#4E4B66]">
+              Introduce el usuario y la contraseña facilitados por tu profesora.
+            </p>
           </div>
 
           {error && (
@@ -108,126 +62,55 @@ export default function AuthView() {
             </div>
           )}
 
-          {info && (
-            <div className="mb-4 flex items-start gap-2 border border-[#008000]/30 bg-[#008000]/5 p-3 text-xs text-[#008000]">
-              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0" />
-              <span>{info}</span>
-            </div>
-          )}
-
           <form onSubmit={handleSubmit} className="space-y-4">
-            {mode === 'register' && (
-              <div>
-                <label className="mb-1.5 block text-xs font-medium uppercase tracking-wide text-[#4E4B66]">
-                  Nombre y apellidos
-                </label>
-                <div className="relative">
-                  <User className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-[#858585]" />
-                  <input
-                    type="text"
-                    required
-                    value={displayName}
-                    onChange={(e) => setDisplayName(e.target.value)}
-                    placeholder="Ej. Laura Martínez"
-                    className="w-full border border-[#D0D5D2] bg-white py-2 pl-9 pr-3 text-sm outline-none focus:border-[#0056A7]"
-                  />
-                </div>
-              </div>
-            )}
-
             <div>
               <label className="mb-1.5 block text-xs font-medium uppercase tracking-wide text-[#4E4B66]">
-                Correo electrónico
+                Usuario o correo
               </label>
               <div className="relative">
-                <Mail className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-[#858585]" />
+                <User className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-[#858585]" />
                 <input
-                  type="email"
+                  type="text"
                   required
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder="tu@correo.com"
+                  autoComplete="username"
+                  value={identifier}
+                  onChange={(e) => setIdentifier(e.target.value)}
+                  placeholder="Ej. 01 o hola@unestudio.art"
                   className="w-full border border-[#D0D5D2] bg-white py-2 pl-9 pr-3 text-sm outline-none focus:border-[#0056A7]"
                 />
               </div>
             </div>
 
-            {mode !== 'forgot' && (
-              <div>
-                <div className="mb-1.5 flex items-center justify-between">
-                  <label className="block text-xs font-medium uppercase tracking-wide text-[#4E4B66]">
-                    Contraseña
-                  </label>
-                  {mode === 'login' && (
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setMode('forgot');
-                        setError('');
-                        setInfo('');
-                      }}
-                      className="text-xs font-medium text-[#0056A7] hover:underline"
-                    >
-                      ¿Olvidaste tu contraseña?
-                    </button>
-                  )}
-                </div>
-                <div className="relative">
-                  <Lock className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-[#858585]" />
-                  <input
-                    type="password"
-                    required
-                    value={password}
-                    onChange={(e) => setPassword(e.target.value)}
-                    placeholder="Mínimo 6 caracteres"
-                    className="w-full border border-[#D0D5D2] bg-white py-2 pl-9 pr-3 text-sm outline-none focus:border-[#0056A7]"
-                  />
-                </div>
-              </div>
-            )}
-
-            {mode === 'register' && (
-              <label className="flex items-start gap-2.5 pt-1 text-xs text-[#4E4B66]">
-                <input
-                  type="checkbox"
-                  checked={privacyAccepted}
-                  onChange={(e) => setPrivacyAccepted(e.target.checked)}
-                  className="mt-0.5 h-4 w-4 accent-[#0056A7]"
-                />
-                <span>
-                  Acepto el tratamiento privado de mis datos académicos exclusivamente para la
-                  preparación y corrección de simulacros del taller (RGPD).
-                </span>
+            <div>
+              <label className="mb-1.5 block text-xs font-medium uppercase tracking-wide text-[#4E4B66]">
+                Contraseña
               </label>
-            )}
+              <div className="relative">
+                <Lock className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-[#858585]" />
+                <input
+                  type="password"
+                  required
+                  autoComplete="current-password"
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+                  placeholder="Tu contraseña"
+                  className="w-full border border-[#D0D5D2] bg-white py-2 pl-9 pr-3 text-sm outline-none focus:border-[#0056A7]"
+                />
+              </div>
+            </div>
 
             <button
               type="submit"
               disabled={submitting}
               className="w-full bg-[#0056A7] py-2.5 text-sm font-semibold text-white transition hover:bg-[#004486] disabled:opacity-50"
             >
-              {submitting
-                ? 'Procesando...'
-                : mode === 'login'
-                ? 'Entrar al aula'
-                : mode === 'forgot'
-                ? 'Enviar enlace de recuperación'
-                : 'Registrarme'}
+              {submitting ? 'Entrando...' : 'Entrar al aula'}
             </button>
-
-            {mode === 'forgot' && (
-              <button
-                type="button"
-                onClick={() => {
-                  setMode('login');
-                  setError('');
-                }}
-                className="w-full text-center text-xs font-medium text-[#4E4B66] hover:text-black"
-              >
-                ← Volver a iniciar sesión
-              </button>
-            )}
           </form>
+
+          <p className="mt-5 text-center text-xs text-[#858585]">
+            ¿No recuerdas tu contraseña? Pídesela a tu profesora.
+          </p>
         </div>
       </div>
 

@@ -76,6 +76,11 @@ function AppShell() {
   // Active view overrides: running an exam or viewing an attempt result
   const [runningState, setRunningState] = useState(null); // { exam, attempt }
   const [viewingAttempt, setViewingAttempt] = useState(null);
+  const [changePassOpen, setChangePassOpen] = useState(false);
+  const [newPassInput, setNewPassInput] = useState('');
+  const [passMsg, setPassMsg] = useState('');
+  const [passErr, setPassErr] = useState('');
+  const [savingPass, setSavingPass] = useState(false);
 
   const examsById = useMemo(() => {
     const map = {};
@@ -252,7 +257,81 @@ function AppShell() {
           setViewingAttempt(null);
           setActiveTab(tab);
         }}
+        onOpenChangePassword={() => {
+          setNewPassInput('');
+          setPassMsg('');
+          setPassErr('');
+          setChangePassOpen(true);
+        }}
       />
+
+      {changePassOpen && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4">
+          <div className="w-full max-w-sm border border-[#D0D5D2] bg-white p-6">
+            <h2 className="font-display text-2xl text-black">Cambiar contraseña</h2>
+            <p className="mt-1 text-xs text-[#4E4B66]">
+              Elige una nueva contraseña personal (mínimo 6 caracteres).
+            </p>
+            {passErr && (
+              <p className="mt-3 border border-[#CF2E2E]/40 bg-[#CF2E2E]/5 p-2 text-xs text-[#CF2E2E]">
+                {passErr}
+              </p>
+            )}
+            {passMsg && (
+              <p className="mt-3 border border-[#008000]/40 bg-[#008000]/5 p-2 text-xs text-[#008000]">
+                {passMsg}
+              </p>
+            )}
+            <form
+              onSubmit={async (e) => {
+                e.preventDefault();
+                setPassErr('');
+                setPassMsg('');
+                if (newPassInput.length < 6) {
+                  setPassErr('Debe tener al menos 6 caracteres.');
+                  return;
+                }
+                setSavingPass(true);
+                try {
+                  await updatePassword(newPassInput);
+                  setPassMsg('Contraseña actualizada correctamente.');
+                  setNewPassInput('');
+                } catch (err) {
+                  setPassErr(err.message || 'No se pudo cambiar la contraseña.');
+                } finally {
+                  setSavingPass(false);
+                }
+              }}
+              className="mt-4 space-y-3"
+            >
+              <input
+                type="password"
+                required
+                value={newPassInput}
+                onChange={(e) => setNewPassInput(e.target.value)}
+                placeholder="Nueva contraseña"
+                className="w-full border border-[#D0D5D2] px-3 py-2 text-sm outline-none focus:border-[#0056A7]"
+              />
+              <div className="flex justify-end gap-2">
+                <button
+                  type="button"
+                  onClick={() => setChangePassOpen(false)}
+                  className="border border-[#D0D5D2] px-3 py-1.5 text-xs font-semibold text-[#4E4B66]"
+                >
+                  Cerrar
+                </button>
+                <button
+                  type="submit"
+                  disabled={savingPass}
+                  className="bg-[#0056A7] px-4 py-1.5 text-xs font-semibold text-white hover:bg-[#004486] disabled:opacity-50"
+                >
+                  {savingPass ? 'Guardando...' : 'Guardar'}
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      )}
 
       {usingLocalFallback && isAdmin && (
         <div className="border-b border-[#CF2E2E]/30 bg-[#CF2E2E]/5 px-4 py-2 text-center text-xs text-[#CF2E2E]">
