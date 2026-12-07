@@ -3,8 +3,8 @@ import { Lock, Mail, User, AlertCircle, CheckCircle2 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
 export default function AuthView() {
-  const { signIn, signUp } = useAuth();
-  const [mode, setMode] = useState('login'); // 'login' | 'register'
+  const { signIn, signUp, resetPassword } = useAuth();
+  const [mode, setMode] = useState('login'); // 'login' | 'register' | 'forgot'
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [displayName, setDisplayName] = useState('');
@@ -37,6 +37,12 @@ export default function AuthView() {
     try {
       if (mode === 'login') {
         await signIn(email.trim(), password);
+      } else if (mode === 'forgot') {
+        await resetPassword(email.trim());
+        setInfo(
+          'Te hemos enviado un correo con el enlace para restablecer tu contraseña. Revisa tu bandeja de entrada (o spam).'
+        );
+        setMode('login');
       } else {
         const res = await signUp({ email: email.trim(), password, displayName });
         if (!res.session) {
@@ -146,22 +152,39 @@ export default function AuthView() {
               </div>
             </div>
 
-            <div>
-              <label className="mb-1.5 block text-xs font-medium uppercase tracking-wide text-[#4E4B66]">
-                Contraseña
-              </label>
-              <div className="relative">
-                <Lock className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-[#858585]" />
-                <input
-                  type="password"
-                  required
-                  value={password}
-                  onChange={(e) => setPassword(e.target.value)}
-                  placeholder="Mínimo 6 caracteres"
-                  className="w-full border border-[#D0D5D2] bg-white py-2 pl-9 pr-3 text-sm outline-none focus:border-[#0056A7]"
-                />
+            {mode !== 'forgot' && (
+              <div>
+                <div className="mb-1.5 flex items-center justify-between">
+                  <label className="block text-xs font-medium uppercase tracking-wide text-[#4E4B66]">
+                    Contraseña
+                  </label>
+                  {mode === 'login' && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setMode('forgot');
+                        setError('');
+                        setInfo('');
+                      }}
+                      className="text-xs font-medium text-[#0056A7] hover:underline"
+                    >
+                      ¿Olvidaste tu contraseña?
+                    </button>
+                  )}
+                </div>
+                <div className="relative">
+                  <Lock className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-[#858585]" />
+                  <input
+                    type="password"
+                    required
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                    placeholder="Mínimo 6 caracteres"
+                    className="w-full border border-[#D0D5D2] bg-white py-2 pl-9 pr-3 text-sm outline-none focus:border-[#0056A7]"
+                  />
+                </div>
               </div>
-            </div>
+            )}
 
             {mode === 'register' && (
               <label className="flex items-start gap-2.5 pt-1 text-xs text-[#4E4B66]">
@@ -187,8 +210,23 @@ export default function AuthView() {
                 ? 'Procesando...'
                 : mode === 'login'
                 ? 'Entrar al aula'
+                : mode === 'forgot'
+                ? 'Enviar enlace de recuperación'
                 : 'Registrarme'}
             </button>
+
+            {mode === 'forgot' && (
+              <button
+                type="button"
+                onClick={() => {
+                  setMode('login');
+                  setError('');
+                }}
+                className="w-full text-center text-xs font-medium text-[#4E4B66] hover:text-black"
+              >
+                ← Volver a iniciar sesión
+              </button>
+            )}
           </form>
         </div>
       </div>

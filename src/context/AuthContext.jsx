@@ -8,6 +8,7 @@ export function AuthProvider({ children }) {
   const [profile, setProfile] = useState(null);
   const [loading, setLoading] = useState(true);
   const [authError, setAuthError] = useState(null);
+  const [recoveryMode, setRecoveryMode] = useState(false);
 
   async function fetchProfile(user) {
     if (!supabase || !user) {
@@ -64,7 +65,10 @@ export function AuthProvider({ children }) {
       if (mounted) setLoading(false);
     });
 
-    const { data: listener } = supabase.auth.onAuthStateChange(async (_event, nextSession) => {
+    const { data: listener } = supabase.auth.onAuthStateChange(async (event, nextSession) => {
+      if (event === 'PASSWORD_RECOVERY') {
+        setRecoveryMode(true);
+      }
       setSession(nextSession);
       if (nextSession?.user) {
         await fetchProfile(nextSession.user);
@@ -103,11 +107,27 @@ export function AuthProvider({ children }) {
     return data;
   }
 
+  async function resetPassword(email) {
+    setAuthError(null);
+    const { error } = await supabase.auth.resetPasswordForEmail(email, {
+      redirectTo: window.location.origin,
+    });
+    if (error) throw error;
+  }
+
+  async function updatePassword(newPassword) {
+    setAuthError(null);
+    const { error } = await supabase.auth.updateUser({ password: newPassword });
+    if (error) throw error;
+    setRecoveryMode(false);
+  }
+
   async function signOut() {
     if (!supabase) return;
     await supabase.auth.signOut();
     setSession(null);
     setProfile(null);
+    setRecoveryMode(false);
   }
 
   const value = {
@@ -117,8 +137,11 @@ export function AuthProvider({ children }) {
     isAdmin: profile?.role === 'admin',
     loading,
     authError,
+    recoveryMode,
     signIn,
     signUp,
+    resetPassword,
+    updatePassword,
     signOut,
     refreshProfile: () => (session?.user ? fetchProfile(session.user) : Promise.resolve(null)),
   };

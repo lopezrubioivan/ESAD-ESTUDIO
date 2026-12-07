@@ -10,8 +10,63 @@ import AttemptResult from './components/AttemptResult';
 import StudentAttempts from './components/StudentAttempts';
 import AdminPanel from './components/AdminPanel';
 
+function PasswordRecoveryView({ onUpdatePassword }) {
+  const [newPass, setNewPass] = useState('');
+  const [saving, setSaving] = useState(false);
+  const [err, setErr] = useState('');
+
+  async function handleSubmit(e) {
+    e.preventDefault();
+    if (newPass.length < 6) {
+      setErr('La nueva contraseña debe tener al menos 6 caracteres.');
+      return;
+    }
+    setSaving(true);
+    setErr('');
+    try {
+      await onUpdatePassword(newPass);
+    } catch (e2) {
+      setErr(e2.message || 'No se pudo actualizar la contraseña.');
+      setSaving(false);
+    }
+  }
+
+  return (
+    <div className="flex min-h-screen items-center justify-center bg-[#F4F4F4] px-4">
+      <div className="w-full max-w-md border border-[#D0D5D2] bg-white p-6 sm:p-8">
+        <h1 className="font-display text-3xl text-black">Nueva contraseña</h1>
+        <p className="mt-1 text-xs text-[#4E4B66]">
+          Introduce tu nueva contraseña para acceder a ESAD·ESTUDIO.
+        </p>
+        {err && (
+          <div className="mt-4 border border-[#CF2E2E]/40 bg-[#CF2E2E]/5 p-3 text-xs text-[#CF2E2E]">
+            {err}
+          </div>
+        )}
+        <form onSubmit={handleSubmit} className="mt-5 space-y-4">
+          <input
+            type="password"
+            required
+            value={newPass}
+            onChange={(e) => setNewPass(e.target.value)}
+            placeholder="Mínimo 6 caracteres"
+            className="w-full border border-[#D0D5D2] px-3 py-2 text-sm outline-none focus:border-[#0056A7]"
+          />
+          <button
+            type="submit"
+            disabled={saving}
+            className="w-full bg-[#0056A7] py-2.5 text-sm font-semibold text-white hover:bg-[#004486] disabled:opacity-50"
+          >
+            {saving ? 'Guardando...' : 'Guardar nueva contraseña'}
+          </button>
+        </form>
+      </div>
+    </div>
+  );
+}
+
 function AppShell() {
-  const { user, profile, isAdmin, loading } = useAuth();
+  const { user, profile, isAdmin, loading, recoveryMode, updatePassword } = useAuth();
   const [activeTab, setActiveTab] = useState('catalog'); // 'catalog' | 'attempts' | 'admin'
   const [exams, setExams] = useState([]);
   const [questionsByExam, setQuestionsByExam] = useState({});
@@ -178,6 +233,10 @@ function AppShell() {
         Cargando ESAD·ESTUDIO...
       </div>
     );
+  }
+
+  if (recoveryMode) {
+    return <PasswordRecoveryView onUpdatePassword={updatePassword} />;
   }
 
   if (!user) {
