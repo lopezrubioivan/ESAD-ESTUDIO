@@ -37,12 +37,12 @@
         "syllabus_ref": "Tema 12.1: Arrabal en su contexto",
         "statement": "¿Qué trauma biográfico de la infancia marcó profundamente la obra de Fernando Arrabal (violencia, miedo, infancia rota, culpa)?",
         "options": [
-          "La Guerra Civil española y la desaparición de su padre, militar republicano condenado por el franquismo.",
-          "Su estancia como cortesano de Felipe IV.",
+          "Su fracaso como actor en el Teatro de la Cruz.",
           "La Revolución Francesa de 1789.",
-          "Su fracaso como actor en el Teatro de la Cruz."
+          "La Guerra Civil española y la desaparición de su padre, militar republicano condenado por el franquismo.",
+          "Su estancia como cortesano de Felipe IV."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Arrabal (Melilla, 1932) sufrió el trauma de la desaparición de su padre durante la Guerra Civil y la posguerra.",
         "explanation_incorrect": "Ese trauma infantil atraviesa obras como El triciclo, Guernica o Carta de amor."
       },
@@ -52,12 +52,12 @@
         "syllabus_ref": "Tema 12.1: Exilio cultural",
         "statement": "¿Dónde desarrolló Fernando Arrabal la mayor parte de su trayectoria artística a partir de los años cincuenta, en contacto con las vanguardias?",
         "options": [
-          "En Francia (París).",
+          "En Moscú.",
           "En Sevilla.",
           "En Alcalá de Henares.",
-          "En Moscú."
+          "En Francia (París)."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Su traslado a Francia le permitió entrar en contacto directo con el absurdo, el surrealismo y crear libremente fuera de la censura franquista.",
         "explanation_incorrect": "Francia fue su país de adopción artística."
       },
@@ -67,12 +67,12 @@
         "syllabus_ref": "Tema 12.1: Movimiento Pánico",
         "statement": "¿Qué movimiento vanguardista fundó Arrabal junto a Roland Topor y Alejandro Jodorowsky?",
         "options": [
-          "El Movimiento Pánico.",
           "El grupo Arte Nuevo.",
+          "El Teatro del Astillero.",
           "La Generación del 27.",
-          "El Teatro del Astillero."
+          "El Movimiento Pánico."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El Movimiento Pánico (inspirado en el dios Pan) reivindicaba el caos, el humor negro, la provocación, el erotismo y la ruptura racional.",
         "explanation_incorrect": "Arte Nuevo fue de Sastre y Teatro del Astillero de Mayorga y José Ramón Fernández."
       },
@@ -82,12 +82,12 @@
         "syllabus_ref": "Tema 12.2: Influencias teatrales",
         "statement": "¿Con qué tres grandes corrientes del siglo XX se relaciona la poética de Fernando Arrabal?",
         "options": [
-          "El teatro del absurdo (Beckett, Ionesco), el Teatro de la Crueldad (Artaud) y el surrealismo.",
           "El Neoclasicismo, el naturalismo científico y el realismo burgués.",
-          "La comedia nueva barroca y el sainete.",
-          "Únicamente el teatro documental de Piscator."
+          "El teatro del absurdo (Beckett, Ionesco), el Teatro de la Crueldad (Artaud) y el surrealismo.",
+          "Únicamente el teatro documental de Piscator.",
+          "La comedia nueva barroca y el sainete."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Arrabal fusiona la ilogicidad del absurdo con la violencia física/ritual artaudiana y la imaginería surrealista.",
         "explanation_incorrect": "Es una poética radicalmente anticonvencional y antirrealista."
       },
@@ -97,12 +97,12 @@
         "syllabus_ref": "Tema 12.5: Obras de Arrabal",
         "statement": "¿Qué breve pieza antibelicista de Arrabal (1952) muestra a una pareja visitando a su hijo en el frente de guerra como si fuera una excursión?",
         "options": [
-          "Pic-Nic.",
-          "El cementerio de automóviles.",
           "Fando y Lis.",
+          "El cementerio de automóviles.",
+          "Pic-Nic.",
           "El arquitecto y el emperador de Asiria."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Pic-Nic (1952) banaliza de forma absurda la guerra para denunciar su sinsentido.",
         "explanation_incorrect": "Las otras obras son también de Arrabal, pero con argumentos distintos."
       },
@@ -113,9 +113,9 @@
         "statement": "¿Qué obra de Arrabal (1967) representa la etapa más compleja y experimental de su teatro pánico?",
         "options": [
           "El arquitecto y el emperador de Asiria.",
+          "Yerma.",
           "El tragaluz.",
-          "Ninette y un señor de Murcia.",
-          "Yerma."
+          "Ninette y un señor de Murcia."
         ],
         "correct_index": 0,
         "explanation_correct": "El arquitecto y el emperador de Asiria (1967) es una de las cumbres de su teatro pánico y ritual.",
@@ -129,8 +129,8 @@
         "options": [
           "En 1953.",
           "En 1920.",
-          "En 1985.",
-          "En 2004."
+          "En 2004.",
+          "En 1985."
         ],
         "correct_index": 0,
         "explanation_correct": "El triciclo fue escrita en 1953 y constituye una de las primeras obras maestras del teatro inicial de Arrabal.",
@@ -142,12 +142,12 @@
         "syllabus_ref": "El triciclo: Argumento",
         "statement": "¿Cómo intentan sobrevivir Climando, Apal y Mita en El triciclo?",
         "options": [
-          "Alquilando un triciclo para pasear niños en un parque, pero sin poder pagar el plazo del vehículo.",
-          "Trabajando en una editorial de Madrid.",
+          "Actuando en una compañía universitaria.",
           "Regentando una taberna de barrio.",
-          "Actuando en una compañía universitaria."
+          "Trabajando en una editorial de Madrid.",
+          "Alquilando un triciclo para pasear niños en un parque, pero sin poder pagar el plazo del vehículo."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La precariedad del alquiler del triciclo desencadena el plan absurdo de robar al hombre rico y conduce al crimen.",
         "explanation_incorrect": "Las otras opciones remiten a El tragaluz, La taberna fantástica y La Barraca."
       },
@@ -157,12 +157,12 @@
         "syllabus_ref": "El triciclo: Desenlace",
         "statement": "¿Cómo culmina trágicamente la acción de El triciclo?",
         "options": [
+          "Todo resulta ser una broma sin consecuencias.",
           "Climando asesina al hombre de los billetes para pagar el triciclo y los protagonistas acaban condenados a muerte.",
           "Se hacen millonarios y compran diez triciclos.",
-          "Llegan unos investigadores del futuro a salvarlos.",
-          "Todo resulta ser una broma sin consecuencias."
+          "Llegan unos investigadores del futuro a salvarlos."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El crimen cometido con lógica infantil desemboca en la detención y condena a muerte.",
         "explanation_incorrect": "A pesar del humor absurdo, el desenlace es trágico."
       },
@@ -172,12 +172,12 @@
         "syllabus_ref": "El triciclo: Personajes",
         "statement": "¿Qué rasgo define la construcción de Climando, Apal y Mita?",
         "options": [
-          "Son figuras marginales, empobrecidas e infantilizadas, más cercanas a arquetipos vulnerables y simbólicos que a psicologías realistas complejas.",
+          "Son soldados profesionales.",
           "Son personajes burgueses ilustrados de gran elocuencia.",
           "Son nobles del Siglo de Oro.",
-          "Son soldados profesionales."
+          "Son figuras marginales, empobrecidas e infantilizadas, más cercanas a arquetipos vulnerables y simbólicos que a psicologías realistas complejas."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Oscilan constantemente entre la inocencia pueril y la brutalidad inconsciente.",
         "explanation_incorrect": "Carecen de la psicología realista tradicional."
       },
@@ -187,12 +187,12 @@
         "syllabus_ref": "El triciclo: Símbolo del triciclo",
         "statement": "¿Qué simboliza el triciclo en la obra?",
         "options": [
-          "La supervivencia precaria, la fragilidad, la infancia deformada y la imposibilidad de escapar de la marginalidad.",
           "El progreso tecnológico industrial.",
           "La autoridad política del rey.",
-          "El amor romántico redentor."
+          "El amor romántico redentor.",
+          "La supervivencia precaria, la fragilidad, la infancia deformada y la imposibilidad de escapar de la marginalidad."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El triciclo es un objeto-símbolo infantil y laboral que condensa la vulnerabilidad de los protagonistas.",
         "explanation_incorrect": "No representa progreso industrial ni amor redentor."
       },
@@ -202,12 +202,12 @@
         "syllabus_ref": "El triciclo: Espacio escénico",
         "statement": "¿Cómo es el espacio escénico en El triciclo?",
         "options": [
-          "Ambiguo, despojado y simplificado (una orilla de río/parque marginal), generando sensación de vacío, pobreza y desprotección.",
           "Un salón burgués con cuatro puertas numeradas.",
+          "Ambiguo, despojado y simplificado (una orilla de río/parque marginal), generando sensación de vacío, pobreza y desprotección.",
           "Un panteón con estatuas funerarias.",
           "Una finca rural castellana."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Los espacios indefinidos y despojados refuerzan la desorientación existencial propia del absurdo.",
         "explanation_incorrect": "Las otras descripciones corresponden a Moratín, Zorrilla y Benavente."
       },
@@ -217,12 +217,12 @@
         "syllabus_ref": "El triciclo: Tiempo dramático",
         "statement": "¿Qué sensación temporal domina en El triciclo?",
         "options": [
+          "Diez horas nocturnas en una posada.",
           "Espera y repetición sin contextualización histórica precisa, reforzando el carácter universal y absurdo.",
           "Un marco histórico fechado exactamente en 1476.",
-          "Superposición de pasado, presente y futuro.",
-          "Diez horas nocturnas en una posada."
+          "Superposición de pasado, presente y futuro."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La ausencia de coordenadas históricas concretas y la repetición de rutinas son típicas del teatro del absurdo.",
         "explanation_incorrect": "1476 es Fuenteovejuna y la superposición temporal pertenece a El tragaluz."
       },
@@ -232,12 +232,12 @@
         "syllabus_ref": "El triciclo: Lenguaje y estilo",
         "statement": "¿Qué caracteriza el lenguaje de los personajes en El triciclo?",
         "options": [
-          "Mezcla ingenuidad infantil, humor negro, rupturas lógicas, asociaciones inesperadas y violencia verbal.",
-          "Usa un tono solemne y retórico calderoniano.",
           "Reproduce fielmente el habla rural de Castilla.",
-          "Emplea estadísticas documentales."
+          "Mezcla ingenuidad infantil, humor negro, rupturas lógicas, asociaciones inesperadas y violencia verbal.",
+          "Emplea estadísticas documentales.",
+          "Usa un tono solemne y retórico calderoniano."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El diálogo infantilizado y alógico vuelve aún más perturbadora la violencia.",
         "explanation_incorrect": "No es ni calderoniano ni costumbrista rural ni documental."
       },
@@ -249,8 +249,8 @@
         "options": [
           "Una crítica indirecta a la pobreza extrema, la exclusión social y la desigualdad que empujan a los marginados a la desesperación.",
           "Una defensa de los privilegios de la nobleza.",
-          "Una exaltación de la riqueza material.",
-          "No contiene ninguna crítica social."
+          "No contiene ninguna crítica social.",
+          "Una exaltación de la riqueza material."
         ],
         "correct_index": 0,
         "explanation_correct": "A diferencia de un absurdo puramente metafísico, en Arrabal la miseria material y la exclusión tienen un peso determinante.",
@@ -262,12 +262,12 @@
         "syllabus_ref": "El triciclo: El juego",
         "statement": "¿Qué valor simbólico adquiere 'el juego' en El triciclo?",
         "options": [
-          "Las acciones graves (robar, matar, juzgar) aparecen deformadas como juegos infantiles crueles, evidenciando la inocencia destruida.",
           "Sirve para enseñar matemáticas al público.",
           "Es un deporte olímpico representado en escena.",
+          "Las acciones graves (robar, matar, juzgar) aparecen deformadas como juegos infantiles crueles, evidenciando la inocencia destruida.",
           "No hay elementos lúdicos en la obra."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La frontera entre juego infantil y horror criminal se borra de manera inquietante.",
         "explanation_incorrect": "El juego deformado es uno de los sellos de Arrabal."
       },
@@ -277,12 +277,12 @@
         "syllabus_ref": "Tema 12.1: Arrabal frente a Buero y Sastre",
         "statement": "¿Cómo se sitúa Arrabal respecto a Buero Vallejo y Alfonso Sastre en la posguerra española?",
         "options": [
-          "Frente al realismo simbólico o social de Buero y Sastre vinculados a España, Arrabal desarrolla en Francia un universo irracional, absurdo, surrealista y grotesco.",
+          "Arrabal perteneció al siglo XIX.",
           "Arrabal es más conservador y neoclásico que ambos.",
           "Los tres escribieron exactamente el mismo tipo de drama rural.",
-          "Arrabal perteneció al siglo XIX."
+          "Frente al realismo simbólico o social de Buero y Sastre vinculados a España, Arrabal desarrolla en Francia un universo irracional, absurdo, surrealista y grotesco."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Arrabal representa la vanguardia radical del exilio cultural frente al realismo crítico interior.",
         "explanation_incorrect": "Su estética rompe por completo con la verosimilitud realista."
       },
@@ -292,12 +292,12 @@
         "syllabus_ref": "El triciclo: Apal",
         "statement": "¿Cuál es el rasgo físico y conductual más repetido de Apal en El triciclo?",
         "options": [
-          "Duerme constantemente porque cuando piensa le entra hambre y frío, simbolizando la evasión y la impotencia ante la miseria.",
           "Trabaja sin descanso veinte horas al día.",
+          "Duerme constantemente porque cuando piensa le entra hambre y frío, simbolizando la evasión y la impotencia ante la miseria.",
           "Pronuncia largos discursos políticos marxistas.",
           "Canta zarzuelas."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La somnolencia de Apal es un gag absurdo y a la vez una respuesta física a la desnutrición y el desamparo.",
         "explanation_incorrect": "Apal encarna la pasividad extrema frente a la iniciativa ingenua de Climando."
       },
@@ -307,12 +307,12 @@
         "syllabus_ref": "El triciclo: Mita",
         "statement": "¿Qué aporta el personaje femenino de Mita al trío protagonista?",
         "options": [
-          "Momentos de fragilidad, ternura y extraña complicidad afectiva dentro de un entorno degradado.",
           "La autoridad materna opresiva.",
-          "La ambición aristocrática.",
-          "La sabiduría científica."
+          "La sabiduría científica.",
+          "Momentos de fragilidad, ternura y extraña complicidad afectiva dentro de un entorno degradado.",
+          "La ambición aristocrática."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Mita comparte la pobreza y la lógica pueril de Climando, aportando matices de ternura en medio de la sordidez.",
         "explanation_incorrect": "Es tan marginal e infantilizada como sus compañeros."
       },
@@ -323,9 +323,9 @@
         "statement": "¿Qué otro personaje marginal acompaña el entorno del parque tocando un instrumento en El triciclo?",
         "options": [
           "El viejo de la flauta.",
+          "Don Diego.",
           "El Comendador de Calatrava.",
-          "Rubén Darío.",
-          "Don Diego."
+          "Rubén Darío."
         ],
         "correct_index": 0,
         "explanation_correct": "El viejo de la flauta forma parte del paisaje marginal y poético de la obra.",
@@ -337,12 +337,12 @@
         "syllabus_ref": "El triciclo: Incomunicación",
         "statement": "¿Cómo se manifiesta la incomunicación en El triciclo?",
         "options": [
-          "El lenguaje no sirve para resolver problemas ni comprender la realidad; los diálogos dan vueltas en falso o saltan sin lógica.",
-          "Los personajes hablan por teléfono todo el tiempo.",
+          "No hay diálogos en la obra.",
           "Todos se entienden a la perfección con argumentos racionales.",
-          "No hay diálogos en la obra."
+          "El lenguaje no sirve para resolver problemas ni comprender la realidad; los diálogos dan vueltas en falso o saltan sin lógica.",
+          "Los personajes hablan por teléfono todo el tiempo."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Como en Beckett o Ionesco, la palabra evidencia la desorientación y el vacío comunicativo.",
         "explanation_incorrect": "Es un rasgo definitorio del teatro del absurdo."
       },
@@ -352,12 +352,12 @@
         "syllabus_ref": "Tema 12.5: Fando y Lis",
         "statement": "¿Qué obra de Arrabal (1955) narra el viaje absurdo y cruel de una pareja hacia la ciudad imaginaria de Tar?",
         "options": [
-          "Fando y Lis.",
           "Pic-Nic.",
           "Nina.",
+          "Fando y Lis.",
           "Pared."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Fando y Lis (1955) combina poesía, crueldad y búsqueda imposible hacia Tar.",
         "explanation_incorrect": "Nina es de José Ramón Fernández y Pared de Itziar Pascual."
       },
@@ -367,12 +367,12 @@
         "syllabus_ref": "Tema 12.5: El cementerio de automóviles",
         "statement": "¿Qué obra experimental de Arrabal (1958) transcurre en un espacio marginal poblado de personajes degradados entre coches abandonados?",
         "options": [
-          "El cementerio de automóviles.",
           "La taberna fantástica.",
           "El sí de las niñas.",
+          "El cementerio de automóviles.",
           "La vida es sueño."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El cementerio de automóviles (1958) es una de sus piezas simbólicas más influyentes.",
         "explanation_incorrect": "Las demás obras pertenecen a otros autores del programa."
       },
@@ -383,9 +383,9 @@
         "statement": "¿Busca Arrabal ocultar el artificio teatral en El triciclo?",
         "options": [
           "No, potencia la teatralidad visible, la exageración grotesca y la ruptura de la ilusión realista.",
-          "Sí, sigue estrictamente la cuarta pared stanislavskiana.",
+          "No, porque es una novela epistolar.",
           "Sí, imita el naturalismo científico de Zola.",
-          "No, porque es una novela epistolar."
+          "Sí, sigue estrictamente la cuarta pared stanislavskiana."
         ],
         "correct_index": 0,
         "explanation_correct": "La escena se asume abiertamente como juego teatral inquietante y artificioso.",
@@ -398,8 +398,8 @@
         "statement": "¿Cómo aparece integrada la muerte en El triciclo?",
         "options": [
           "De manera absurda y grotesca, despojada de solemnidad trágica clásica, como parte de un juego cruel del que los protagonistas apenas miden las consecuencias.",
-          "Con apoteosis celestial de ángeles.",
           "No hay ninguna muerte en la obra.",
+          "Con apoteosis celestial de ángeles.",
           "Mediante un duelo de honor caballeresco."
         ],
         "correct_index": 0,
@@ -412,12 +412,12 @@
         "syllabus_ref": "Tema 12.4: El grotesco en Arrabal",
         "statement": "¿Entre qué dos polos oscila lo grotesco en el teatro de Arrabal?",
         "options": [
-          "Entre lo ridículo/cómico y lo cruel/perturbador.",
-          "Entre lo neoclásico y lo ilustrado.",
           "Entre la comedia de enredo y el auto sacramental.",
-          "Entre el silencio y la lectura académica."
+          "Entre lo ridículo/cómico y lo cruel/perturbador.",
+          "Entre el silencio y la lectura académica.",
+          "Entre lo neoclásico y lo ilustrado."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El espectador pasa de la risa incómoda ante la ingenuidad de los personajes al espanto ante su crueldad.",
         "explanation_incorrect": "Esa oscilación cómica-cruel define su estilo."
       },
@@ -427,12 +427,12 @@
         "syllabus_ref": "El triciclo: Causa y efecto",
         "statement": "¿Cómo funciona la causalidad en la estructura de El triciclo?",
         "options": [
-          "Con escasa causalidad lógica realista y acciones aparentemente inútiles, aunque manteniendo una progresión hacia la condena final.",
-          "Con rigor lógico matemático de detective.",
           "Con un clímax moral neoclásico.",
-          "Mediante escenas históricas documentales."
+          "Mediante escenas históricas documentales.",
+          "Con rigor lógico matemático de detective.",
+          "Con escasa causalidad lógica realista y acciones aparentemente inútiles, aunque manteniendo una progresión hacia la condena final."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Combina la circularidad e ilogicidad del absurdo con el deterioro progresivo hacia la muerte.",
         "explanation_incorrect": "La lógica cotidiana está constantemente alterada."
       },
@@ -442,12 +442,12 @@
         "syllabus_ref": "Tema 12.5: Guernica",
         "statement": "¿Qué obra de Arrabal (1959) alude directamente a la violencia de la Guerra Civil española y al bombardeo de la ciudad vasca?",
         "options": [
-          "Guernica.",
-          "Pic-Nic.",
+          "El matrimonio Palavrakis.",
           "Carta de amor.",
-          "El matrimonio Palavrakis."
+          "Pic-Nic.",
+          "Guernica."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Guernica (1959) denuncia el horror bélico desde la poética absurda y trágica.",
         "explanation_incorrect": "El matrimonio Palavrakis es de Angélica Liddell."
       },
@@ -457,12 +457,12 @@
         "syllabus_ref": "El triciclo: El hombre de los billetes",
         "statement": "¿Qué representa el personaje del hombre de los billetes?",
         "options": [
-          "La riqueza ociosa y ajena frente a la miseria absoluta de los protagonistas, convirtiéndose en víctima absurda de su desesperación.",
+          "Un juez ilustrado.",
           "Un amigo solidario de Climando.",
           "El padre de Apal.",
-          "Un juez ilustrado."
+          "La riqueza ociosa y ajena frente a la miseria absoluta de los protagonistas, convirtiéndose en víctima absurda de su desesperación."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Su cartera llena de billetes desencadena el contraste económico y el plan absurdo del robo.",
         "explanation_incorrect": "Es un personaje secundario que encarna el dinero y la distancia social."
       },
@@ -472,12 +472,12 @@
         "syllabus_ref": "Tema 12.2: Diferencia con Beckett o Ionesco",
         "statement": "¿Qué diferencia a Fernando Arrabal de otros autores del absurdo como Beckett o Ionesco según el temario?",
         "options": [
+          "Que Beckett escribía en verso octosílabo.",
           "La fuerte presencia en Arrabal de la crueldad física, la violencia, el erotismo, la infancia traumatizada y la provocación pánica.",
           "Que Arrabal respeta las tres unidades neoclásicas.",
-          "Que Arrabal solo escribe comedias románticas.",
-          "Que Beckett escribía en verso octosílabo."
+          "Que Arrabal solo escribe comedias románticas."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Arrabal inyecta en el absurdo la visceralidad de Artaud y su propio trauma infantil y político español.",
         "explanation_incorrect": "Su tono es más visceral, violento y provocador."
       },
@@ -487,12 +487,12 @@
         "syllabus_ref": "El triciclo: Estructura externa",
         "statement": "¿Cómo es la extensión y estructura general de El triciclo?",
         "options": [
+          "Cinco actos en verso polimétrico.",
           "Relativamente breve y lineal en torno al deterioro progresivo de los tres personajes.",
           "Una trilogía de quince horas.",
-          "Cinco actos en verso polimétrico.",
           "Una obra en dos partes separadas por diez años."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Es una pieza concentrada de dos actos breves centrada en la caída progresiva de Climando, Apal y Mita.",
         "explanation_incorrect": "No es una trilogía ni usa verso polimétrico."
       },
@@ -503,9 +503,9 @@
         "statement": "¿Por qué resulta tan inquietante el final de El triciclo?",
         "options": [
           "Porque los personajes mantienen su tono infantil e ingenuo incluso ante el crimen y su propia ejecución.",
+          "Porque la obra se convierte en un sermón moral neoclásico.",
           "Porque los policías bailan con ellos.",
-          "Porque se vuelven ricos de repente.",
-          "Porque la obra se convierte en un sermón moral neoclásico."
+          "Porque se vuelven ricos de repente."
         ],
         "correct_index": 0,
         "explanation_correct": "La persistencia de la puerilidad frente al horror acentúa el desamparo y la crueldad del mundo.",
@@ -517,12 +517,12 @@
         "syllabus_ref": "Tema 12.5: Carta de amor",
         "statement": "¿Qué obra tardía de Arrabal (1999) adopta un tono más íntimo y autobiográfico sobre la memoria y la madre?",
         "options": [
-          "Carta de amor.",
           "El triciclo.",
+          "Carta de amor.",
           "Pic-Nic.",
           "La taberna fantástica."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Carta de amor (1999) vuelve de forma íntima sobre la infancia, la madre y la memoria familiar.",
         "explanation_incorrect": "El triciclo y Pic-Nic son de los años cincuenta."
       },
@@ -532,12 +532,12 @@
         "syllabus_ref": "El triciclo: Título original",
         "statement": "¿Qué otro título tuvo originalmente El triciclo en su primera redacción?",
         "options": [
-          "Los hombres del triciclo (1953).",
           "La taberna del río.",
           "El sí de los niños.",
+          "Los hombres del triciclo (1953).",
           "La tortuga verde."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Fue escrita inicialmente como Los hombres del triciclo en 1953 antes de consolidarse como El triciclo.",
         "explanation_incorrect": "Los demás títulos son inventados."
       },
@@ -547,12 +547,12 @@
         "syllabus_ref": "El triciclo: Repeticiones",
         "statement": "¿Qué función cumplen las repeticiones constantes en los diálogos de El triciclo (ej. 'Porque pueden', 'verde / roja')?",
         "options": [
-          "Crean ritmo mecánico, subrayan la impotencia o la lógica absurda infantil y refuerzan la sensación de encierro sin salida.",
-          "Sirven para que el actor memorice más fácil un texto clásico.",
           "Son errores de imprenta.",
-          "Imitan las décimas de Calderón."
+          "Imitan las décimas de Calderón.",
+          "Crean ritmo mecánico, subrayan la impotencia o la lógica absurda infantil y refuerzan la sensación de encierro sin salida.",
+          "Sirven para que el actor memorice más fácil un texto clásico."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La repetición absurda es un procedimiento central para mostrar el vacío lógico y la circularidad.",
         "explanation_incorrect": "No son errores ni imitan estrofas barrocas."
       },
@@ -563,9 +563,9 @@
         "statement": "Además de dramaturgo, ¿qué otras facetas artísticas ha cultivado Fernando Arrabal?",
         "options": [
           "Novelista, cineasta y artista multidisciplinar.",
-          "Únicamente actor de zarzuela.",
           "Solo profesor de matemáticas.",
-          "Arquitecto neoclásico."
+          "Arquitecto neoclásico.",
+          "Únicamente actor de zarzuela."
         ],
         "correct_index": 0,
         "explanation_correct": "Arrabal es una figura polifacética (teatro, novela, cine pánico, poesía, ajedrez).",
@@ -577,12 +577,12 @@
         "syllabus_ref": "El triciclo: Relación con Liddell",
         "statement": "¿Qué rasgo de Fernando Arrabal anticipa de algún modo la dramaturgia posterior de Angélica Liddell?",
         "options": [
-          "La mezcla de violencia, crueldad escénica, infancia traumática, provocación y ruptura con el realismo convencional.",
-          "El respeto estricto a las tres unidades clásicas.",
+          "El uso del verso octosílabo barroco.",
           "La defensa de la comedia burguesa amable.",
-          "El uso del verso octosílabo barroco."
+          "El respeto estricto a las tres unidades clásicas.",
+          "La mezcla de violencia, crueldad escénica, infancia traumática, provocación y ruptura con el realismo convencional."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Ambos beben de Artaud y utilizan la crueldad y la desestructuración frente a la comodidad burguesa.",
         "explanation_incorrect": "Ninguno sigue el modelo burgués ni el neoclásico."
       },
@@ -592,12 +592,12 @@
         "syllabus_ref": "El triciclo: Violencia escénica",
         "statement": "¿De dónde surge la violencia en El triciclo?",
         "options": [
-          "De la desesperación económica, la marginación y la degradación social, ejecutada con una frialdad casi infantil.",
           "De una guerra entre dos reinos medievales.",
           "De una disputa literaria en un café.",
+          "De la desesperación económica, la marginación y la degradación social, ejecutada con una frialdad casi infantil.",
           "De una maldición astrológica."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La pobreza extrema y la exclusión empujan a los personajes al abismo.",
         "explanation_incorrect": "Las demás opciones pertenecen a otras obras."
       },
@@ -609,8 +609,8 @@
         "options": [
           "En circuitos alternativos y universitarios (teatro de cámara), al margen del teatro comercial dominante.",
           "En los corrales de comedias.",
-          "En Broadway como gran musical.",
-          "En la televisión estatal franquista."
+          "En la televisión estatal franquista.",
+          "En Broadway como gran musical."
         ],
         "correct_index": 0,
         "explanation_correct": "Sus primeras piezas encontraron eco en teatros universitarios y de cámara antes de su proyección internacional en Francia.",
@@ -623,9 +623,9 @@
         "statement": "¿Por qué es esencial El triciclo en el teatro español contemporáneo?",
         "options": [
           "Porque introduce plenamente el teatro del absurdo en España, combinando inocencia, crueldad grotesca y crítica a la exclusión.",
+          "Porque aplica las reglas de Aristóteles.",
           "Porque recupera el auto sacramental.",
-          "Porque consolida el drama burgués decimonónico.",
-          "Porque aplica las reglas de Aristóteles."
+          "Porque consolida el drama burgués decimonónico."
         ],
         "correct_index": 0,
         "explanation_correct": "Es uno de los textos fundacionales de la vanguardia absurda española de posguerra.",
@@ -686,12 +686,12 @@
         "syllabus_ref": "Tema 13.1: Enfoque de su teatro",
         "statement": "Frente al teatro político más explícito o panfletario, ¿en qué se centra la dramaturgia de José Ramón Fernández?",
         "options": [
-          "En la memoria, las heridas íntimas, la derrota, la violencia cotidiana y la dignidad de personajes anónimos y vulnerables.",
           "En la comedia de enredo amoroso con disfraces.",
           "En el humor absurdo de bulevar.",
+          "En la memoria, las heridas íntimas, la derrota, la violencia cotidiana y la dignidad de personajes anónimos y vulnerables.",
           "En la crueldad física extrema y el happening."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Desarrolla un realismo emocional y poético atento a las consecuencias humanas de la historia y el fracaso.",
         "explanation_incorrect": "Su tono es contenido, íntimo y ético."
       },
@@ -701,12 +701,12 @@
         "syllabus_ref": "Tema 13.2: Intertextualidad con Chéjov",
         "statement": "¿Con qué obra clásica de Antón Chéjov dialoga directamente Nina?",
         "options": [
+          "Con Esperando a Godot.",
           "Con La gaviota.",
-          "Con El jardín de los cerezos.",
           "Con Fuenteovejuna.",
-          "Con Esperando a Godot."
+          "Con El jardín de los cerezos."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Nina (2003) es una relectura contemporánea y crítica de La gaviota de Chéjov.",
         "explanation_incorrect": "Retoma el nombre de la protagonista y conflictos de sueños artísticos frustrados de La gaviota."
       },
@@ -716,12 +716,12 @@
         "syllabus_ref": "Tema 13.5: Obras de José Ramón Fernández",
         "statement": "¿Qué obra de José Ramón Fernández (junto a Yolanda Pallín y Javier García Yagüe, 2001) aborda la memoria histórica y la transmisión generacional del trauma?",
         "options": [
-          "Las manos.",
           "El triciclo.",
+          "Las manos.",
           "La malquerida.",
           "Pared."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Las manos (parte de la Trilogía de la Juventud) es una obra emblemática del Teatro del Astillero sobre la memoria.",
         "explanation_incorrect": "Las demás obras pertenecen a Arrabal, Benavente e Itziar Pascual."
       },
@@ -731,12 +731,12 @@
         "syllabus_ref": "Tema 13.5: Otras obras",
         "statement": "¿Qué obra de 2010 de José Ramón Fernández tiene una dimensión histórica centrada en intelectuales de la Segunda República y el exilio?",
         "options": [
-          "La colmena científica o el café de Negrín.",
+          "La tortuga de Darwin.",
           "Don Gil de las calzas verdes.",
-          "Ninette, modas de París.",
-          "La tortuga de Darwin."
+          "La colmena científica o el café de Negrín.",
+          "Ninette, modas de París."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La colmena científica o el café de Negrín (2010) evoca la Residencia de Estudiantes y los científicos republicanos.",
         "explanation_incorrect": "La tortuga de Darwin es de Juan Mayorga."
       },
@@ -748,8 +748,8 @@
         "options": [
           "En 2003.",
           "En 1967.",
-          "En 1934.",
-          "En 1953."
+          "En 1953.",
+          "En 1934."
         ],
         "correct_index": 0,
         "explanation_correct": "Nina se estrenó en 2003 (y obtuvo el Premio Lope de Vega).",
@@ -761,12 +761,12 @@
         "syllabus_ref": "Nina: Argumento",
         "statement": "¿Cuál es la situación dramática central de Nina?",
         "options": [
-          "El regreso de Nina a su pueblo/espacio del pasado y el reencuentro con antiguos conocidos, haciendo emerger sueños rotos, heridas emocionales y recuerdos no resueltos.",
           "Un concurso de baile en Nueva York.",
+          "Una boda concertada en una posada.",
           "Un juicio militar en una trinchera.",
-          "Una boda concertada en una posada."
+          "El regreso de Nina a su pueblo/espacio del pasado y el reencuentro con antiguos conocidos, haciendo emerger sueños rotos, heridas emocionales y recuerdos no resueltos."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El regreso de la protagonista activa la confrontación entre las ilusiones de juventud y el desgaste del presente.",
         "explanation_incorrect": "Las demás opciones remiten a Liddell, Sastre y Moratín."
       },
@@ -777,8 +777,8 @@
         "statement": "¿Qué elemento tiene tanta importancia dramática como las palabras en el estilo de José Ramón Fernández?",
         "options": [
           "El silencio, las pausas y el subtexto (lo no dicho).",
-          "La declamación retórica en verso.",
           "Los gritos rituales y la violencia física.",
+          "La declamación retórica en verso.",
           "Las canciones brechtianas."
         ],
         "correct_index": 0,
@@ -791,12 +791,12 @@
         "syllabus_ref": "Nina: Estructura",
         "statement": "¿Sobre qué se sostiene la progresión dramática en Nina?",
         "options": [
-          "Sobre pequeños desplazamientos emocionales, la revelación progresiva de recuerdos y el reencuentro entre personajes, más que sobre acciones espectaculares.",
           "Sobre duelos a espada y raptos.",
+          "Sobre la ruptura total de personajes.",
           "Sobre una trama policíaca de asesinatos.",
-          "Sobre la ruptura total de personajes."
+          "Sobre pequeños desplazamientos emocionales, la revelación progresiva de recuerdos y el reencuentro entre personajes, más que sobre acciones espectaculares."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La acción externa es limitada; el verdadero drama ocurre en la intimidad emocional de los diálogos.",
         "explanation_incorrect": "Es una estructura contenida e introspectiva."
       },
@@ -807,8 +807,8 @@
         "statement": "¿Qué función cumple el espacio dramático en Nina?",
         "options": [
           "Es un entorno cotidiano ligado a la memoria y al pasado compartido, cargado de resonancias emocionales de decadencia y confrontación.",
-          "Es un palacio barroco simbolista.",
           "Es una nave espacial futurista.",
+          "Es un palacio barroco simbolista.",
           "Es una taberna de delincuentes."
         ],
         "correct_index": 0,
@@ -821,12 +821,12 @@
         "syllabus_ref": "Nina: Tiempo dramático",
         "statement": "¿Cómo interactúan pasado y presente en el tiempo dramático de Nina?",
         "options": [
-          "El tiempo avanza linealmente, pero está constantemente atravesado por evocaciones del pasado, generando tensión entre expectativas juveniles y realidad presente.",
           "Se desarrolla en diez horas estrictas sin alusiones al pasado.",
           "Transcurre en el siglo XVI.",
+          "El tiempo avanza linealmente, pero está constantemente atravesado por evocaciones del pasado, generando tensión entre expectativas juveniles y realidad presente.",
           "Es completamente circular y sin sentido."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El paso del tiempo y el desgaste de los sueños constituyen el núcleo temporal de la obra.",
         "explanation_incorrect": "El peso de la memoria atraviesa todo el presente."
       },
@@ -838,8 +838,8 @@
         "options": [
           "Como individuos cotidianos, anónimos y emocionalmente frágiles, marcados por la derrota, la frustración o la supervivencia emocional.",
           "Como héroes épicos invencibles.",
-          "Como caricaturas esperpénticas animalizadas.",
-          "Como dioses mitológicos."
+          "Como dioses mitológicos.",
+          "Como caricaturas esperpénticas animalizadas."
         ],
         "correct_index": 0,
         "explanation_correct": "Fernández dignifica a personas corrientes heridas por el tiempo y el fracaso.",
@@ -851,12 +851,12 @@
         "syllabus_ref": "Nina: Dimensión metateatral",
         "statement": "¿Por qué se afirma que Nina posee una importante dimensión metateatral?",
         "options": [
-          "Porque el diálogo con La gaviota de Chéjov (y la condición de actriz fracasada/superviviente de Nina) reflexiona sobre el propio teatro, el arte y la permanencia de los conflictos humanos.",
           "Porque los actores interrumpen la obra para leer el periódico.",
           "Porque critica las comedias barrocas en un café.",
+          "Porque el diálogo con La gaviota de Chéjov (y la condición de actriz fracasada/superviviente de Nina) reflexiona sobre el propio teatro, el arte y la permanencia de los conflictos humanos.",
           "Porque no tiene relación con ningún texto previo."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La memoria teatral y literaria se integra en la estructura de la obra para pensar el sentido del arte y la vida.",
         "explanation_incorrect": "La referencia a Chéjov no es mero adorno, sino eje metateatral."
       },
@@ -866,12 +866,12 @@
         "syllabus_ref": "Nina: Temas",
         "statement": "¿Cuál de los siguientes temas NO es central en Nina?",
         "options": [
-          "La memoria y el paso del tiempo.",
-          "El fracaso de los sueños y la supervivencia emocional.",
           "La dificultad de comunicación y el subtexto.",
-          "La venganza feudal contra un comendador."
+          "La memoria y el paso del tiempo.",
+          "La venganza feudal contra un comendador.",
+          "El fracaso de los sueños y la supervivencia emocional."
         ],
-        "correct_index": 3,
+        "correct_index": 2,
         "explanation_correct": "La venganza feudal corresponde a Fuenteovejuna, no al drama íntimo contemporáneo de Fernández.",
         "explanation_incorrect": "Los otros tres temas vertebran Nina."
       },
@@ -881,12 +881,12 @@
         "syllabus_ref": "Tema 13.4: Ritmo dramático",
         "statement": "¿Cómo es el ritmo dramático característico de José Ramón Fernández?",
         "options": [
-          "Pausado, contenido e introspectivo, centrado en la evolución emocional.",
+          "Musical de zarzuela.",
           "Vertiginoso de enredo con puertas que se abren y cierran.",
-          "Frenético y violento como un happening.",
-          "Musical de zarzuela."
+          "Pausado, contenido e introspectivo, centrado en la evolución emocional.",
+          "Frenético y violento como un happening."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Prefiere la escucha, la pausa y la maduración íntima de la tensión.",
         "explanation_incorrect": "No busca el ritmo frenético de la comedia de enredo."
       },
@@ -896,12 +896,12 @@
         "syllabus_ref": "Tema 13.4: Finales",
         "statement": "¿Cómo suelen concluir las obras de José Ramón Fernández como Nina?",
         "options": [
-          "Con estructuras abiertas que mantienen la ambigüedad emocional y moral sin ofrecer soluciones definitivas.",
           "Con una boda feliz restauradora.",
           "Con la condena en el infierno.",
-          "Con un discurso doctrinal político."
+          "Con un discurso doctrinal político.",
+          "Con estructuras abiertas que mantienen la ambigüedad emocional y moral sin ofrecer soluciones definitivas."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La ambigüedad abierta refleja la complejidad real de la supervivencia emocional.",
         "explanation_incorrect": "Evita los cierres fáciles o doctrinales."
       },
@@ -913,8 +913,8 @@
         "options": [
           "Con Juan Mayorga e Itziar Pascual.",
           "Con Lope de Vega y Tirso de Molina.",
-          "Con Leandro Fernández de Moratín.",
-          "Con José Zorrilla."
+          "Con José Zorrilla.",
+          "Con Leandro Fernández de Moratín."
         ],
         "correct_index": 0,
         "explanation_correct": "Pertenece a la generación contemporánea post-transición preocupada por la memoria, la ética y las heridas humanas.",
@@ -927,9 +927,9 @@
         "statement": "¿Qué rasgo ético distingue la mirada de Fernández sobre sus personajes fracasados?",
         "options": [
           "Les concede dignidad humana y respeto afectivo, lejos de la burla o la caricatura.",
-          "Los ridiculiza como muñecos grotescos.",
+          "Los ignora.",
           "Los condena moralmente sin piedad.",
-          "Los ignora."
+          "Los ridiculiza como muñecos grotescos."
         ],
         "correct_index": 0,
         "explanation_correct": "La empatía y la dignidad de los personajes anónimos o derrotados es una constante en su teatro.",
@@ -941,12 +941,12 @@
         "syllabus_ref": "Nina: Relación con La gaviota",
         "statement": "¿Es Nina una simple traducción o adaptación literal de La gaviota de Chéjov?",
         "options": [
+          "No tiene ninguna relación con Chéjov.",
           "No, es una relectura libre, crítica y actualizada que traslada conflictos y ecos chejovianos a un entorno contemporáneo.",
           "Sí, es una traducción palabra por palabra.",
-          "No tiene ninguna relación con Chéjov.",
           "Es una parodia burlesca en verso."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Utiliza la intertextualidad como espejo creativo para reflexionar sobre nuestra época.",
         "explanation_incorrect": "No es traducción literal ni parodia burlesca."
       },
@@ -956,12 +956,12 @@
         "syllabus_ref": "Nina: Violencia cotidiana",
         "statement": "¿Cómo aparece la violencia en el teatro de José Ramón Fernández?",
         "options": [
-          "No de forma espectacular o sangrienta, sino integrada sutilmente en el deterioro de las relaciones familiares, afectivas y sociales.",
+          "No existe ningún tipo de conflicto ni herida.",
           "Mediante torturas físicas explícitas en escena.",
-          "A través de batallas históricas.",
-          "No existe ningún tipo de conflicto ni herida."
+          "No de forma espectacular o sangrienta, sino integrada sutilmente en el deterioro de las relaciones familiares, afectivas y sociales.",
+          "A través de batallas históricas."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La violencia es emocional, íntima y cotidiana, marcada por el silencio y la derrota.",
         "explanation_incorrect": "La violencia física extrema corresponde más a Liddell o Arrabal."
       },
@@ -971,12 +971,12 @@
         "syllabus_ref": "Tema 13.5: Para quemar la memoria",
         "statement": "¿Cuál fue una de las primeras obras relevantes de José Ramón Fernández (1993) sobre memoria, violencia y derrota?",
         "options": [
-          "Para quemar la memoria.",
           "La taberna fantástica.",
+          "Para quemar la memoria.",
           "El concierto de San Ovidio.",
           "Himmelweg."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Para quemar la memoria (1993) inauguró sus preocupaciones temáticas centrales.",
         "explanation_incorrect": "Las otras obras son de Sastre, Buero y Mayorga."
       },
@@ -986,12 +986,12 @@
         "syllabus_ref": "Tema 13.5: La tierra",
         "statement": "¿Qué obra de 1994 de José Ramón Fernández está vinculada al mundo rural y a los conflictos de identidad y pertenencia?",
         "options": [
+          "Fuenteovejuna.",
           "La tierra.",
           "La malquerida.",
-          "Yerma.",
-          "Fuenteovejuna."
+          "Yerma."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La tierra (1994) explora las raíces rurales y la identidad.",
         "explanation_incorrect": "Las demás pertenecen a Benavente, Lorca y Lope."
       },
@@ -1001,12 +1001,12 @@
         "syllabus_ref": "Nina: Lenguaje y lirismo",
         "statement": "¿Cómo combina Nina el realismo con la poesía?",
         "options": [
-          "Mediante un lenguaje cotidiano depurado que, a través de silencios, evocaciones y ritmo contenido, alcanza un lirismo sobrio.",
-          "Mediante sonetos barrocos intercalados.",
+          "Eliminando todo realismo.",
           "Mediante canciones folklóricas de boda.",
-          "Eliminando todo realismo."
+          "Mediante sonetos barrocos intercalados.",
+          "Mediante un lenguaje cotidiano depurado que, a través de silencios, evocaciones y ritmo contenido, alcanza un lirismo sobrio."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Es un 'realismo poético' de tono contenido, sin adornos retóricos artificiales.",
         "explanation_incorrect": "No recurre al verso clásico ni a canciones folklóricas."
       },
@@ -1018,8 +1018,8 @@
         "options": [
           "Fernández apuesta por la contención, el realismo psicológico poético y el silencio sugerido; Liddell apuesta por la ruptura posdramática, el exceso corporal y la violencia verbal extrema.",
           "Liddell es más contenida y realista que Fernández.",
-          "Ambos escriben comedias ligeras.",
-          "Fernández rechaza el texto dramático."
+          "Fernández rechaza el texto dramático.",
+          "Ambos escriben comedias ligeras."
         ],
         "correct_index": 0,
         "explanation_correct": "Representan dos polos de la dramaturgia española contemporánea: la palabra contenida/realismo poético frente al shock posdramático.",
@@ -1031,12 +1031,12 @@
         "syllabus_ref": "Nina: Papel del cine en el fragmento",
         "statement": "En el fragmento leído de Nina, ¿qué simboliza el cierre del viejo cine del pueblo sustituido por los cines del centro comercial?",
         "options": [
+          "Un detalle sin valor simbólico.",
           "El paso del tiempo, la pérdida de espacios culturales de juventud y la transformación fría de la sociedad contemporánea.",
-          "Un negocio muy rentable para Blas.",
           "La victoria artística de Nina.",
-          "Un detalle sin valor simbólico."
+          "Un negocio muy rentable para Blas."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El cine en ruinas ('llevan tres años arreglándolo') refleja el desgaste de las ilusiones y del pasado compartido.",
         "explanation_incorrect": "Refuerza la atmósfera de nostalgia y declive."
       },
@@ -1046,12 +1046,12 @@
         "syllabus_ref": "Nina: Las acotaciones",
         "statement": "¿Qué función cumplen acotaciones como 'BLAS hace que no sabe. Sigue sin despegarse del papel de pariente del pueblo'?",
         "options": [
-          "Orientan al actor y al lector sobre el subtexto psicológico, las intenciones ocultas y las máscaras defensivas de los personajes.",
           "Describen únicamente el color de las paredes.",
           "Indican cambios de acto.",
-          "No aportan información emocional."
+          "No aportan información emocional.",
+          "Orientan al actor y al lector sobre el subtexto psicológico, las intenciones ocultas y las máscaras defensivas de los personajes."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Las acotaciones revelan la distancia entre lo que los personajes dicen y lo que sienten o ocultan.",
         "explanation_incorrect": "Son fundamentales para comprender la tensión subterránea."
       },
@@ -1061,12 +1061,12 @@
         "syllabus_ref": "Tema 13.1: Contexto histórico",
         "statement": "¿En qué contexto sociopolítico español se desarrolla la obra de José Ramón Fernández?",
         "options": [
-          "En la España democrática consolidada de finales del siglo XX y comienzos del XXI.",
-          "En la dictadura de posguerra de los años cuarenta.",
+          "En el Siglo de Oro.",
           "En el reinado de Fernando VII.",
-          "En el Siglo de Oro."
+          "En la España democrática consolidada de finales del siglo XX y comienzos del XXI.",
+          "En la dictadura de posguerra de los años cuarenta."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Su producción comienza en los años noventa en un marco de libertad democrática y apertura estética.",
         "explanation_incorrect": "Pertenece a la generación democrática contemporánea."
       },
@@ -1076,12 +1076,12 @@
         "syllabus_ref": "Tema 13.5: Mi piedra Rosetta",
         "statement": "¿Qué temas explora José Ramón Fernández en su obra Mi piedra Rosetta (2014)?",
         "options": [
-          "Identidad, memoria y lenguaje.",
           "Egiptología cómica del siglo XVIII.",
+          "Identidad, memoria y lenguaje.",
           "Aventuras espaciales.",
           "Comedia de enredo amoroso."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Mi piedra Rosetta (2014) continúa su indagación sobre la memoria, la identidad y las palabras.",
         "explanation_incorrect": "Mantiene la coherencia temática de toda su obra."
       },
@@ -1091,12 +1091,12 @@
         "syllabus_ref": "Nina: Supervivencia emocional",
         "statement": "¿Qué actitud propone finalmente Nina ante el fracaso de los sueños juveniles?",
         "options": [
-          "La necesidad de aceptar las pérdidas y seguir viviendo con dignidad pese a las heridas del pasado.",
-          "El triunfo económico absoluto.",
           "La venganza violenta contra todos.",
-          "El olvido total y feliz."
+          "El triunfo económico absoluto.",
+          "El olvido total y feliz.",
+          "La necesidad de aceptar las pérdidas y seguir viviendo con dignidad pese a las heridas del pasado."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Al igual que la Nina de Chéjov, aprende a resistir y continuar adelante asumiendo su fragilidad.",
         "explanation_incorrect": "No hay venganza ni triunfo material."
       },
@@ -1106,12 +1106,12 @@
         "syllabus_ref": "Tema 13.4: Realismo contemporáneo",
         "statement": "¿Por qué las situaciones de Nina resultan cercanas al espectador actual?",
         "options": [
-          "Porque transcurren en espacios cotidianos reconocibles y muestran relaciones afectivas verosímiles y complejas.",
           "Porque imitan las comedias de capa y espada.",
+          "Porque transcurren en espacios cotidianos reconocibles y muestran relaciones afectivas verosímiles y complejas.",
           "Porque utilizan lenguaje del siglo XVII.",
           "Porque ocurren en un castillo medieval."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El realismo contemporáneo conecta lo íntimo cotidiano con dilemas humanos universales.",
         "explanation_incorrect": "No utiliza marcos históricos lejanos."
       },
@@ -1121,12 +1121,12 @@
         "syllabus_ref": "Nina: Expectativas vs realidad",
         "statement": "¿Qué genera la tensión principal en el tiempo y los personajes de Nina?",
         "options": [
+          "La amenaza de un comendador.",
           "El contraste entre las expectativas e ilusiones del pasado y la realidad desgastada del presente.",
           "Una apuesta entre dos seductores.",
-          "La amenaza de un comendador.",
           "Una profecía astrológica."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La brecha entre lo que soñaron ser y lo que la vida ha hecho de ellos vertebra toda la obra.",
         "explanation_incorrect": "Las demás opciones pertenecen a Zorrilla, Lope y Calderón."
       },
@@ -1136,12 +1136,12 @@
         "syllabus_ref": "Nina: El alcohol en la escena",
         "statement": "En el fragmento de Nina, ¿qué sugiere el gesto de 'Se sirve otro brandy casi de manera mecánica'?",
         "options": [
-          "Desgaste vital, soledad y un intento de anestesiar o sobrellevar la tensión emocional del reencuentro.",
-          "Una celebración alegre de bodas.",
           "Un anuncio comercial.",
-          "Un gag cómico de borrachera esperpéntica."
+          "Un gag cómico de borrachera esperpéntica.",
+          "Una celebración alegre de bodas.",
+          "Desgaste vital, soledad y un intento de anestesiar o sobrellevar la tensión emocional del reencuentro."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Es un gesto físico sutil que delata vulnerabilidad y rutina emocional.",
         "explanation_incorrect": "No es cómico ni festivo."
       },
@@ -1152,9 +1152,9 @@
         "statement": "¿Qué diferencia a José Ramón Fernández del realismo social clásico de los años cincuenta (como el primer Sastre)?",
         "options": [
           "Evita el discurso ideológico directo o panfletario y se centra en las heridas íntimas, el subtexto y la dimensión poética de lo cotidiano.",
+          "Elimina las emociones humanas.",
           "Defiende el capitalismo sin críticas.",
-          "Escribe en verso alejandrino.",
-          "Elimina las emociones humanas."
+          "Escribe en verso alejandrino."
         ],
         "correct_index": 0,
         "explanation_correct": "La dimensión ética sigue presente, pero filtrada a través de la intimidad y la contención.",
@@ -1167,9 +1167,9 @@
         "statement": "¿Qué destaca la crítica teatral en Nina?",
         "options": [
           "La profundidad emocional de los personajes, la precisión del lenguaje, el peso del silencio y la delicada relectura de Chéjov.",
+          "El humor disparatado.",
           "La espectacularidad de los efectos especiales.",
-          "La violencia física extrema.",
-          "El humor disparatado."
+          "La violencia física extrema."
         ],
         "correct_index": 0,
         "explanation_correct": "Es una obra de cámara emocional de gran sutileza literaria y escénica.",
@@ -1181,12 +1181,12 @@
         "syllabus_ref": "Tema 13.3: Relación realidad y ficción",
         "statement": "¿Cómo aparece la relación entre realidad y ficción en obras de José Ramón Fernández como Nina?",
         "options": [
-          "A través de la reflexión sobre el oficio de actriz/actor, la representación teatral y la forma en que construimos narrativamente nuestra memoria.",
-          "Mediante robots que cobran vida.",
           "Mediante la prohibición de mencionar el teatro.",
-          "Mediante marionetas constructivistas."
+          "Mediante robots que cobran vida.",
+          "Mediante marionetas constructivistas.",
+          "A través de la reflexión sobre el oficio de actriz/actor, la representación teatral y la forma en que construimos narrativamente nuestra memoria."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La experiencia teatral funciona como metáfora de la identidad y del recuerdo.",
         "explanation_incorrect": "Está ligada a la condición de Nina como actriz y a Chéjov."
       },
@@ -1196,12 +1196,12 @@
         "syllabus_ref": "Nina: Construcción del diálogo",
         "statement": "¿Por qué los diálogos de Nina parecen sencillos pero resultan tan densos en escena?",
         "options": [
-          "Porque cada frase cotidiana arrastra un subtexto de reproches, afectos no resueltos, silencios y memoria compartida.",
           "Porque usan palabras inventadas.",
-          "Porque están escritos en otro idioma.",
-          "Porque los personajes gritan todo el tiempo."
+          "Porque cada frase cotidiana arrastra un subtexto de reproches, afectos no resueltos, silencios y memoria compartida.",
+          "Porque los personajes gritan todo el tiempo.",
+          "Porque están escritos en otro idioma."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El subtexto es la fuerza motriz de la interpretación actoral en esta obra.",
         "explanation_incorrect": "Es un teatro de contención, no de gritos."
       },
@@ -1211,12 +1211,12 @@
         "syllabus_ref": "Tema 13.5: Imagina",
         "statement": "¿Sobre qué reflexiona la obra Imagina (2002) de José Ramón Fernández?",
         "options": [
-          "Sobre la exclusión social y la dificultad de construir esperanza en contextos de precariedad.",
           "Sobre la corte de Felipe IV.",
+          "Sobre el bombardeo de Guernica.",
           "Sobre el mito de Don Juan.",
-          "Sobre el bombardeo de Guernica."
+          "Sobre la exclusión social y la dificultad de construir esperanza en contextos de precariedad."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Imagina (2002) aborda la precariedad y la exclusión contemporáneas.",
         "explanation_incorrect": "Muestra su constante preocupación social."
       },
@@ -1226,12 +1226,12 @@
         "syllabus_ref": "Nina: Comparación con Buero Vallejo",
         "statement": "¿Qué tema central comparte Nina de José Ramón Fernández con El tragaluz de Buero Vallejo?",
         "options": [
-          "El peso ineludible de la memoria y de cómo las decisiones del pasado condicionan el presente de los personajes.",
           "El disfraz masculino en la corte.",
-          "El humor absurdo en París.",
-          "La mezcla de verso barroco y música."
+          "La mezcla de verso barroco y música.",
+          "El peso ineludible de la memoria y de cómo las decisiones del pasado condicionan el presente de los personajes.",
+          "El humor absurdo en París."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "En ambos autores la memoria y las heridas del pasado estructuran el presente dramático.",
         "explanation_incorrect": "Las demás opciones remiten a Tirso, Mihura y Lope."
       },
@@ -1241,12 +1241,12 @@
         "syllabus_ref": "Tema 13.4: Tipo de lenguaje",
         "statement": "¿Qué registro lingüístico predomina en Nina?",
         "options": [
-          "Cotidiano, natural, sobrio y depurado, con toques de lirismo contenido.",
-          "Culterano y grandilocuente.",
+          "Obsceno y performativo extremo.",
           "Vulgar y agresivo de taberna.",
-          "Obsceno y performativo extremo."
+          "Cotidiano, natural, sobrio y depurado, con toques de lirismo contenido.",
+          "Culterano y grandilocuente."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La sobriedad naturalista y poética define su escritura.",
         "explanation_incorrect": "Se distingue tanto del argot tabernario de Sastre como de la obscenidad extrema de Liddell."
       },
@@ -1256,12 +1256,12 @@
         "syllabus_ref": "Nina: Síntesis",
         "statement": "¿Qué resume mejor la aportación de Nina al teatro español del siglo XXI?",
         "options": [
-          "Una dramaturgia de la memoria y la intimidad que convierte el reencuentro cotidiano en una reflexión poética sobre el fracaso, el tiempo y la dignidad.",
-          "Una farsa antibelicista surrealista.",
           "Un drama rural sangriento en verso.",
-          "Una comedia de costumbres ilustrada."
+          "Una farsa antibelicista surrealista.",
+          "Una comedia de costumbres ilustrada.",
+          "Una dramaturgia de la memoria y la intimidad que convierte el reencuentro cotidiano en una reflexión poética sobre el fracaso, el tiempo y la dignidad."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Nina es un hito de las nuevas dramaturgias españolas centradas en la memoria y la emoción contenida.",
         "explanation_incorrect": "Las otras definiciones corresponden a Arrabal, Lorca y Moratín."
       }
@@ -1305,12 +1305,12 @@
         "syllabus_ref": "Tema 14.1: Formación de Juan Mayorga",
         "statement": "¿Qué doble formación académica posee Juan Mayorga que marca profundamente el rigor conceptual de su dramaturgia?",
         "options": [
-          "Licenciado en Filosofía y Matemáticas (y doctor en Filosofía).",
           "Médico cirujano y arquitecto.",
           "Abogado y militar.",
+          "Licenciado en Filosofía y Matemáticas (y doctor en Filosofía).",
           "Músico de conservatorio únicamente."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Su formación en Filosofía y Matemáticas explica la precisión lógica, el rigor ético y la densidad conceptual de sus obras.",
         "explanation_incorrect": "No es médico ni militar."
       },
@@ -1320,12 +1320,12 @@
         "syllabus_ref": "Tema 14.2: Influencia de Brecht",
         "statement": "¿Qué aspecto de Bertolt Brecht influye especialmente en la poética de Juan Mayorga?",
         "options": [
-          "La concepción de un espectador activo y crítico que piense e interrogue la realidad, aunque evitando el didactismo panfletario.",
           "La obligación de cantar tangos en todas las escenas.",
           "La destrucción física del escenario.",
+          "La concepción de un espectador activo y crítico que piense e interrogue la realidad, aunque evitando el didactismo panfletario.",
           "El rechazo total de la palabra."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Mayorga busca un espectador reflexivo que adopte una posición ética ante conflictos complejos y ambiguos.",
         "explanation_incorrect": "Evita el panfleto directo y trabaja desde la sugerencia y la paradoja."
       },
@@ -1335,12 +1335,12 @@
         "syllabus_ref": "Tema 14.2: El lenguaje en Mayorga",
         "statement": "¿Cómo aparece tratado el lenguaje en la dramaturgia de Juan Mayorga?",
         "options": [
-          "Como instrumento de poder, mecanismo de manipulación y ocultamiento, pero también como posibilidad de memoria y resistencia.",
           "Como un adorno musical sin contenido ideológico.",
+          "Como verso octosílabo barroco.",
           "Como una jerga infantil incoherente.",
-          "Como verso octosílabo barroco."
+          "Como instrumento de poder, mecanismo de manipulación y ocultamiento, pero también como posibilidad de memoria y resistencia."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El control del discurso y de las palabras para construir o deformar la realidad es un tema central en Mayorga (Himmelweg, Silencio, etc.).",
         "explanation_incorrect": "En Mayorga el lenguaje es siempre un campo de batalla ético y político."
       },
@@ -1350,12 +1350,12 @@
         "syllabus_ref": "Tema 14.5: Obras de Mayorga",
         "statement": "¿Qué célebre obra de Juan Mayorga (2003) aborda el Holocausto y la manipulación de la representación mediante un campo de concentración 'modelo'?",
         "options": [
-          "Himmelweg.",
-          "Cartas de amor a Stalin.",
           "El chico de la última fila.",
-          "Reikiavik."
+          "Himmelweg.",
+          "Reikiavik.",
+          "Cartas de amor a Stalin."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Himmelweg (2003) analiza la relación entre verdad, ficción teatral y propaganda nazi.",
         "explanation_incorrect": "Las demás son también grandes obras de Mayorga, pero sobre otros temas."
       },
@@ -1366,9 +1366,9 @@
         "statement": "¿Qué obra de Mayorga (2006) reflexiona sobre los límites entre realidad y ficción y sobre la mirada del espectador a través de un alumno que escribe redacciones sobre la familia de un compañero?",
         "options": [
           "El chico de la última fila.",
-          "Hamelin.",
           "La tortuga de Darwin.",
-          "Siete hombres buenos."
+          "Siete hombres buenos.",
+          "Hamelin."
         ],
         "correct_index": 0,
         "explanation_correct": "El chico de la última fila (2006) es una brillante reflexión metateatral sobre la escritura, el voyeurismo y la ficción.",
@@ -1380,12 +1380,12 @@
         "syllabus_ref": "Tema 14.5: Obras de Mayorga",
         "statement": "¿En qué obra de 2019 convirtió Juan Mayorga su discurso de ingreso en la Real Academia Española en una pieza teatral sobre el lenguaje y la memoria?",
         "options": [
+          "El traductor de Blumemberg.",
           "Silencio.",
-          "Reikiavik.",
           "Más ceniza.",
-          "El traductor de Blumemberg."
+          "Reikiavik."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Silencio (2019) traslada a la escena su discurso académico sobre lo que calla el teatro.",
         "explanation_incorrect": "Reikiavik utiliza el ajedrez como metáfora de la Guerra Fría."
       },
@@ -1410,12 +1410,12 @@
         "syllabus_ref": "La tortuga de Darwin: Personaje de Harriet",
         "statement": "¿Quién es Harriet en La tortuga de Darwin?",
         "options": [
+          "Una cantante de ópera parisina.",
           "La tortuga recogida por Charles Darwin en las Galápagos que ha evolucionado hasta adoptar forma humana y guarda en su memoria la historia europea de los siglos XIX y XX.",
-          "Una reina medieval de Castilla.",
           "Una criada de una posada en Alcalá.",
-          "Una cantante de ópera parisina."
+          "Una reina medieval de Castilla."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Harriet es la protagonista alegórica, testigo vivo de las guerras, revoluciones y horrores de la historia europea contemporánea.",
         "explanation_incorrect": "Es una construcción simbólica que une evolución biológica e historia humana."
       },
@@ -1425,12 +1425,12 @@
         "syllabus_ref": "La tortuga de Darwin: Conflicto con el Profesor",
         "statement": "¿Qué conflicto se plantea entre Harriet y el Profesor de historia?",
         "options": [
-          "El contraste entre la memoria vivida de las víctimas/testigos (Harriet) y la historia oficial académica, sesgada y manipulable que enseña el Profesor.",
-          "Una disputa sobre una herencia familiar.",
           "Un triángulo amoroso romántico.",
-          "Una discusión sobre el precio de un triciclo."
+          "Una disputa sobre una herencia familiar.",
+          "Una discusión sobre el precio de un triciclo.",
+          "El contraste entre la memoria vivida de las víctimas/testigos (Harriet) y la historia oficial académica, sesgada y manipulable que enseña el Profesor."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El Profesor intenta utilizar a Harriet para su prestigio académico mientras ignora o distorsiona los hechos reales que ella presenció.",
         "explanation_incorrect": "El núcleo es epistemológico y ético: quién escribe y manipula la historia."
       },
@@ -1440,12 +1440,12 @@
         "syllabus_ref": "La tortuga de Darwin: El progreso",
         "statement": "¿Qué paradoja sobre la idea de 'progreso' y evolución plantea La tortuga de Darwin?",
         "options": [
-          "Cuestiona si la evolución científica y tecnológica de la humanidad ha ido acompañada de progreso moral o ha multiplicado la barbarie y la violencia.",
-          "Demuestra que el progreso técnico resuelve automáticamente todos los problemas éticos.",
+          "Defiende el regreso al feudalismo.",
           "Niega que haya habido guerras en el siglo XX.",
-          "Defiende el regreso al feudalismo."
+          "Cuestiona si la evolución científica y tecnológica de la humanidad ha ido acompañada de progreso moral o ha multiplicado la barbarie y la violencia.",
+          "Demuestra que el progreso técnico resuelve automáticamente todos los problemas éticos."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Harriet ha visto la Primera y Segunda Guerra Mundial, el totalitarismo y los campos, poniendo en duda la idea ingenua de progreso.",
         "explanation_incorrect": "La obra es profundamente crítica con la violencia histórica moderna."
       },
@@ -1470,12 +1470,12 @@
         "syllabus_ref": "Tema 14.4: Rasgos formales",
         "statement": "¿Qué caracteriza la escritura formal de Juan Mayorga?",
         "options": [
-          "Economía expresiva, condensación dramática, importancia de la elipsis, del silencio y del subtexto.",
           "Exceso retórico barroco con largas tiradas en verso.",
           "Improvisación caótica sin texto.",
-          "Oralidad vulgar de taberna."
+          "Oralidad vulgar de taberna.",
+          "Economía expresiva, condensación dramática, importancia de la elipsis, del silencio y del subtexto."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Sus diálogos son sobrios y precisos, cargados de tensión ética y múltiples niveles de lectura.",
         "explanation_incorrect": "Mayorga cuida al máximo la precisión filosófica y la elipsis."
       },
@@ -1486,8 +1486,8 @@
         "statement": "¿Qué combinación de tonos utiliza Mayorga en La tortuga de Darwin?",
         "options": [
           "Mezcla de humor irónico, fábula fantástica, reflexión histórica y gravedad filosófica.",
-          "Exclusivamente tragedia sangrienta sin humor.",
           "Pura farsa grotesca sin contenido intelectual.",
+          "Exclusivamente tragedia sangrienta sin humor.",
           "Comedia musical."
         ],
         "correct_index": 0,
@@ -1502,8 +1502,8 @@
         "options": [
           "La mirada científica fría que cosifica al otro y reduce la experiencia humana/histórica a mero objeto de estudio biológico o negocio.",
           "La compasión desinteresada y poética.",
-          "La justicia real absoluta.",
-          "Un criado cómico."
+          "Un criado cómico.",
+          "La justicia real absoluta."
         ],
         "correct_index": 0,
         "explanation_correct": "Tanto el Doctor como el Profesor instrumentalizan a Harriet desde sus respectivos saberes sin respeto por su sufrimiento.",
@@ -1530,12 +1530,12 @@
         "syllabus_ref": "Tema 14.5: Hamelin",
         "statement": "¿Qué problema social y ético denuncia Hamelin (2005) de Juan Mayorga?",
         "options": [
-          "El abuso infantil y los mecanismos sociales de silencio, complicidad y encubrimiento.",
           "El matrimonio concertado por dote.",
           "La esterilidad en el campo.",
+          "El abuso infantil y los mecanismos sociales de silencio, complicidad y encubrimiento.",
           "La bohemia madrileña de 1920."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Hamelin utiliza la figura de un acotador en escena para indagar en el silencio culpable de la sociedad ante el abuso.",
         "explanation_incorrect": "Las demás opciones pertenecen a Moratín, Lorca y Valle-Inclán."
       },
@@ -1545,12 +1545,12 @@
         "syllabus_ref": "Tema 14.3: Fragilidad de la verdad",
         "statement": "¿Por qué en el teatro de Mayorga no suele existir una única interpretación cerrada de los hechos?",
         "options": [
-          "Porque muestra perspectivas parciales y conflictivas para obligar al espectador a cuestionar los relatos y construir su propio juicio crítico.",
           "Porque el autor no termina sus obras.",
           "Porque los personajes mienten siempre por diversión.",
-          "Porque sigue el teatro del absurdo sin sentido."
+          "Porque sigue el teatro del absurdo sin sentido.",
+          "Porque muestra perspectivas parciales y conflictivas para obligar al espectador a cuestionar los relatos y construir su propio juicio crítico."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La ambigüedad moral activa la responsabilidad intelectual del público.",
         "explanation_incorrect": "Responde a una poética deliberada del espectador activo."
       },
@@ -1560,12 +1560,12 @@
         "syllabus_ref": "Tema 14.1: Colectivo teatral",
         "statement": "¿Con qué otro autor del temario coincidió Juan Mayorga en el colectivo Teatro del Astillero en los años noventa?",
         "options": [
-          "Con José Ramón Fernández.",
-          "Con Jacinto Benavente.",
           "Con Fernando Arrabal.",
+          "Con Jacinto Benavente.",
+          "Con José Ramón Fernández.",
           "Con Miguel Mihura."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Mayorga y José Ramón Fernández impulsaron juntos Teatro del Astillero.",
         "explanation_incorrect": "Los demás autores pertenecen a generaciones anteriores."
       },
@@ -1577,8 +1577,8 @@
         "options": [
           "La tensión entre identidad, supervivencia, memoria corporal del trauma y la dificultad de integrarse en el mundo humano.",
           "Un simple disfraz cómico de carnaval.",
-          "La riqueza económica.",
-          "El regreso a la infancia feliz."
+          "El regreso a la infancia feliz.",
+          "La riqueza económica."
         ],
         "correct_index": 0,
         "explanation_correct": "Su cuerpo guarda literalmente la huella de su condición híbrida y de la historia vivida.",
@@ -1590,12 +1590,12 @@
         "syllabus_ref": "Tema 14.4: Personajes en Mayorga",
         "statement": "¿Desde qué perspectiva suelen construirse los personajes en Mayorga frente al psicologismo tradicional?",
         "options": [
-          "Más desde su función ética, filosófica o simbólica dentro del conflicto moral que desde el psicologismo costumbrista.",
           "Como tipos cómicos de sainete.",
           "Como cuerpos mudos sin texto.",
-          "Como héroes románticos exaltados."
+          "Como héroes románticos exaltados.",
+          "Más desde su función ética, filosófica o simbólica dentro del conflicto moral que desde el psicologismo costumbrista."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Cada personaje encarna una postura intelectual, ética o histórica ante la verdad.",
         "explanation_incorrect": "No son tipos de sainete ni cuerpos mudos."
       },
@@ -1605,12 +1605,12 @@
         "syllabus_ref": "Tema 14.3: Relación historia y presente",
         "statement": "¿Cómo concibe Juan Mayorga la relación entre pasado histórico y presente?",
         "options": [
-          "El pasado se proyecta constantemente sobre el presente, mostrando la continuidad de los mecanismos de violencia, exclusión y dominación.",
           "El pasado está completamente muerto y no tiene relación con hoy.",
+          "Defiende el olvido como solución.",
           "Solo le interesa la Antigüedad egipcia.",
-          "Defiende el olvido como solución."
+          "El pasado se proyecta constantemente sobre el presente, mostrando la continuidad de los mecanismos de violencia, exclusión y dominación."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La memoria histórica es una herramienta crítica para comprender el presente y evitar repetir la barbarie.",
         "explanation_incorrect": "Se opone frontalmente al olvido."
       },
@@ -1620,12 +1620,12 @@
         "syllabus_ref": "La tortuga de Darwin: Comparación con El tragaluz",
         "statement": "¿Qué punto en común une La tortuga de Darwin (Mayorga) con El tragaluz (Buero Vallejo)?",
         "options": [
-          "Ambas utilizan un dispositivo simbólico o distanciado (una tortuga testigo / unos investigadores del futuro) para interrogar la memoria histórica y la responsabilidad ética.",
           "Ambas están escritas en verso octosílabo.",
-          "Ambas son comedias ligeras sobre turistas.",
-          "Ninguna aborda la memoria."
+          "Ambas utilizan un dispositivo simbólico o distanciado (una tortuga testigo / unos investigadores del futuro) para interrogar la memoria histórica y la responsabilidad ética.",
+          "Ninguna aborda la memoria.",
+          "Ambas son comedias ligeras sobre turistas."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Tanto Buero como Mayorga emplean recursos simbólicos que invitan al espectador a juzgar la historia.",
         "explanation_incorrect": "Ambas son piezas de teatro ético y de memoria."
       },
@@ -1635,12 +1635,12 @@
         "syllabus_ref": "Tema 14.5: Reikiavik",
         "statement": "¿Qué metáfora central utiliza Juan Mayorga en Reikiavik (2013)?",
         "options": [
-          "El ajedrez (el duelo Fischer-Spassky) como metáfora política e histórica de la Guerra Fría.",
+          "Una finca rural.",
           "Una partida de cartas en una hostería.",
-          "Un concurso de baile.",
-          "Una finca rural."
+          "El ajedrez (el duelo Fischer-Spassky) como metáfora política e histórica de la Guerra Fría.",
+          "Un concurso de baile."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Reikiavik recrea el mítico campeonato mundial de ajedrez de 1972 como espejo de las tensiones de la Guerra Fría.",
         "explanation_incorrect": "Las demás opciones pertenecen a Zorrilla, Liddell y Benavente."
       },
@@ -1650,12 +1650,12 @@
         "syllabus_ref": "Tema 14.2: La elipsis",
         "statement": "¿Por qué es tan importante la elipsis en la dramaturgia de Mayorga?",
         "options": [
-          "Porque al omitir explicaciones obvias obliga al espectador a pensar, completar sentidos y descubrir lo oculto.",
           "Porque ahorra papel en la imprenta.",
+          "Porque al omitir explicaciones obvias obliga al espectador a pensar, completar sentidos y descubrir lo oculto.",
           "Porque los actores improvisan lo que falta.",
           "Porque elimina el conflicto."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La condensación y la elipsis hacen al público coautor intelectual del sentido.",
         "explanation_incorrect": "Es un recurso estético de exigencia al espectador."
       },
@@ -1665,12 +1665,12 @@
         "syllabus_ref": "Tema 14.3: Identidad y alteridad",
         "statement": "¿Qué significa el tema de la 'alteridad' en obras como La tortuga de Darwin?",
         "options": [
-          "La reflexión sobre la relación con el 'otro' (el diferente, el extranjero, el animal, la víctima) y cómo la sociedad lo excluye o instrumentaliza.",
           "El cambio constante de vestuario en la comedia de enredo.",
-          "La doble personalidad cómica.",
-          "La indiferencia hacia los demás."
+          "La reflexión sobre la relación con el 'otro' (el diferente, el extranjero, el animal, la víctima) y cómo la sociedad lo excluye o instrumentaliza.",
+          "La indiferencia hacia los demás.",
+          "La doble personalidad cómica."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Harriet encarna al 'otro' radical cuya voz obliga a cuestionar el antropocentrismo y la exclusión.",
         "explanation_incorrect": "La alteridad es un concepto filosófico central en Mayorga."
       },
@@ -1680,12 +1680,12 @@
         "syllabus_ref": "La tortuga de Darwin: Destino de Harriet",
         "statement": "¿Qué desea finalmente Harriet ante la instrumentalización que sufre por parte del Profesor y el Doctor?",
         "options": [
+          "Casarse con el Profesor.",
           "Recuperar su dignidad y regresar a las islas Galápagos (su origen), escapando de quienes quieren explotarla o encerrarla.",
           "Convertirse en ministra de educación.",
-          "Casarse con el Profesor.",
           "Destruir todos los libros de historia."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El deseo de regreso a las Galápagos simboliza la búsqueda de libertad y autenticidad frente a la manipulación humana.",
         "explanation_incorrect": "No busca poder político ni matrimonio."
       },
@@ -1695,12 +1695,12 @@
         "syllabus_ref": "Tema 14.1: Proyección internacional",
         "statement": "¿Cuál es la posición de Juan Mayorga en el panorama teatral actual?",
         "options": [
-          "Es uno de los dramaturgos españoles contemporáneos más traducidos, representados y reconocidos internacionalmente, además de miembro de la RAE.",
           "Es un autor inédito que nunca ha estrenado.",
           "Solo es conocido en Murcia.",
+          "Es uno de los dramaturgos españoles contemporáneos más traducidos, representados y reconocidos internacionalmente, además de miembro de la RAE.",
           "Escribió únicamente en el siglo XIX."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Sus obras se representan en todo el mundo y en 2019 ingresó en la Real Academia Española.",
         "explanation_incorrect": "Goza de enorme prestigio internacional."
       },
@@ -1710,12 +1710,12 @@
         "syllabus_ref": "Tema 14.4: Espacios en Mayorga",
         "statement": "¿Cómo suelen construirse los espacios escénicos en las obras de Juan Mayorga?",
         "options": [
+          "En parques de atracciones.",
           "Como espacios ambiguos, despojados o metafóricos que privilegian la palabra, la imaginación del espectador y el sentido simbólico.",
           "Con decorados hiperrealistas sobrecargados de muebles.",
-          "Exclusivamente en corrales de comedias.",
-          "En parques de atracciones."
+          "Exclusivamente en corrales de comedias."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La sobriedad espacial concentra la atención en el conflicto ético y el diálogo.",
         "explanation_incorrect": "Rechaza el naturalismo recargado."
       },
@@ -1740,12 +1740,12 @@
         "syllabus_ref": "La tortuga de Darwin: Humor",
         "statement": "¿Qué papel desempeña el humor en La tortuga de Darwin?",
         "options": [
-          "Un humor inteligente e irónico (por ejemplo, en el contraste entre la apariencia humana de Harriet y sus hábitos o recuerdos de tortuga) que refuerza la crítica política y filosófica.",
           "Humor chabacano de caídas y golpes.",
           "No hay ningún rasgo de humor.",
+          "Un humor inteligente e irónico (por ejemplo, en el contraste entre la apariencia humana de Harriet y sus hábitos o recuerdos de tortuga) que refuerza la crítica política y filosófica.",
           "Humor costumbrista andaluz."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La mezcla de humor e ironía hace más incisiva la reflexión histórica.",
         "explanation_incorrect": "No es humor chabacano ni costumbrista."
       },
@@ -1756,9 +1756,9 @@
         "statement": "Para Juan Mayorga, ¿qué debe ser fundamentalmente el teatro?",
         "options": [
           "Un espacio de pensamiento, interrogación ética y análisis crítico, más allá del mero entretenimiento.",
-          "Una distracción ligera para olvidar la historia.",
           "Un sermón doctrinal cerrado.",
-          "Una ceremonia corporal sin palabras."
+          "Una ceremonia corporal sin palabras.",
+          "Una distracción ligera para olvidar la historia."
         ],
         "correct_index": 0,
         "explanation_correct": "Mayorga concibe la escena como un 'arte de la reunión' para pensar juntos críticamente.",
@@ -1770,12 +1770,12 @@
         "syllabus_ref": "La tortuga de Darwin: Beti",
         "statement": "¿Qué personaje femenino secundario (la esposa del Profesor) encarna inicialmente el ámbito doméstico y cotidiano frente a la irrupción de Harriet?",
         "options": [
-          "Beti.",
+          "Mita.",
           "Laurencia.",
-          "Doña Irene.",
-          "Mita."
+          "Beti.",
+          "Doña Irene."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Beti, la mujer del Profesor, completa el cuarteto de personajes de La tortuga de Darwin.",
         "explanation_incorrect": "Las demás pertenecen a Lope, Moratín y Arrabal."
       },
@@ -1785,12 +1785,12 @@
         "syllabus_ref": "Tema 14.3: Violencia lingüística",
         "statement": "¿Qué entiende Mayorga por violencia lingüística o simbólica?",
         "options": [
-          "El uso del lenguaje para imponer relatos oficiales, silenciar a las víctimas, justificar la barbarie o manipular la percepción de la realidad.",
           "Hablar en voz muy alta en el teatro.",
+          "Utilizar versos alejandrinos.",
           "Cometer faltas de ortografía.",
-          "Utilizar versos alejandrinos."
+          "El uso del lenguaje para imponer relatos oficiales, silenciar a las víctimas, justificar la barbarie o manipular la percepción de la realidad."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Quien controla las palabras y los nombres controla la memoria y el poder.",
         "explanation_incorrect": "Es un concepto político y ético, no acústico."
       },
@@ -1800,12 +1800,12 @@
         "syllabus_ref": "Tema 14.4: Diálogo filosófico",
         "statement": "¿Cómo avanza el conflicto en las obras de Juan Mayorga?",
         "options": [
-          "Principalmente a través de conversaciones, contradicciones dialécticas, recuerdos y cambios de perspectiva más que por grandes acciones físicas.",
           "Mediante persecuciones y duelos.",
           "Mediante danzas rituales mudas.",
-          "Mediante cambios de disfraz."
+          "Mediante cambios de disfraz.",
+          "Principalmente a través de conversaciones, contradicciones dialécticas, recuerdos y cambios de perspectiva más que por grandes acciones físicas."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La dialéctica verbal y el choque de perspectivas constituyen el motor dramático.",
         "explanation_incorrect": "Es un teatro profundamente dialéctico y de ideas."
       },
@@ -1815,12 +1815,12 @@
         "syllabus_ref": "Tema 14.5: Siete hombres buenos",
         "statement": "¿Sobre qué gira Siete hombres buenos (1989), una de las primeras obras relevantes de Mayorga?",
         "options": [
+          "Sobre una comedia de bulevar.",
           "Sobre los mecanismos de poder, memoria republicana y exclusión.",
-          "Sobre siete novias de un pueblo.",
           "Sobre el descubrimiento de América.",
-          "Sobre una comedia de bulevar."
+          "Sobre siete novias de un pueblo."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Ya en 1989 anticipa su interés por la ética política y la memoria.",
         "explanation_incorrect": "No es comedia de bulevar ni historia colonial."
       },
@@ -1832,8 +1832,8 @@
         "options": [
           "La continuidad de la barbarie y la necesidad de memoria frente a los relatos autocomplacientes de la modernidad.",
           "Una guía turística por Europa.",
-          "Un viaje espacial futurista.",
-          "La huida romántica de dos amantes."
+          "La huida romántica de dos amantes.",
+          "Un viaje espacial futurista."
         ],
         "correct_index": 0,
         "explanation_correct": "Su recorrido conecta el siglo XIX darwiniano con las catástrofes del siglo XX.",
@@ -1845,12 +1845,12 @@
         "syllabus_ref": "Tema 14.2: Diferencia con el teatro comercial",
         "statement": "¿Por qué el teatro de Mayorga exige un esfuerzo activo del espectador?",
         "options": [
+          "Porque prohíbe sentarse en la sala.",
           "Porque no ofrece soluciones morales cerradas ni respuestas fáciles, dejando abiertos los dilemas para que el público reflexione.",
           "Porque está escrito en idiomas muertos.",
-          "Porque prohíbe sentarse en la sala.",
           "Porque no tiene argumento."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La apertura crítica es la esencia de su teatro filosófico.",
         "explanation_incorrect": "Sus textos son claros en escena, pero intelectualmente exigentes."
       },
@@ -1860,12 +1860,12 @@
         "syllabus_ref": "La tortuga de Darwin: Realidad y fábula",
         "statement": "¿Qué permite a Juan Mayorga introducir un elemento fantástico (una tortuga parlante bicentenaria) dentro de un contexto realista?",
         "options": [
-          "Abordar grandes cuestiones históricas, políticas y filosóficas desde una distancia simbólica y poética más eficaz que el realismo plano.",
           "Convertir la obra en un cuento infantil sin crítica.",
+          "Evitar hablar de la historia europea.",
           "Imitar la comedia de enredo barroca.",
-          "Evitar hablar de la historia europea."
+          "Abordar grandes cuestiones históricas, políticas y filosóficas desde una distancia simbólica y poética más eficaz que el realismo plano."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La fábula alegórica funciona como lente de aumento crítico sobre la historia real.",
         "explanation_incorrect": "Precisamente sirve para profundizar en la historia europea."
       },
@@ -1876,9 +1876,9 @@
         "statement": "¿Cómo definió el propio Juan Mayorga el teatro de su contemporánea Angélica Liddell?",
         "options": [
           "Como un 'teatro de shock'.",
-          "Como una comedia neoclásica.",
           "Como un sainete costumbrista.",
-          "Como un auto sacramental."
+          "Como un auto sacramental.",
+          "Como una comedia neoclásica."
         ],
         "correct_index": 0,
         "explanation_correct": "Mayorga acuñó la expresión 'teatro de shock' para describir la confrontación extrema de Liddell.",
@@ -1890,12 +1890,12 @@
         "syllabus_ref": "La tortuga de Darwin: Síntesis",
         "statement": "¿Qué resume mejor la esencia de La tortuga de Darwin?",
         "options": [
-          "Una fábula contemporánea de gran rigor filosófico que enfrenta la memoria viva de la historia con la manipulación del poder y la ciencia.",
-          "Una comedia sentimental de posguerra.",
           "Un drama rural sobre la esterilidad.",
-          "Un esperpento callejero de 1920."
+          "Un esperpento callejero de 1920.",
+          "Una fábula contemporánea de gran rigor filosófico que enfrenta la memoria viva de la historia con la manipulación del poder y la ciencia.",
+          "Una comedia sentimental de posguerra."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Es una de las cumbres del teatro filosófico y político europeo de Juan Mayorga.",
         "explanation_incorrect": "Las demás opciones describen otras obras del programa."
       }

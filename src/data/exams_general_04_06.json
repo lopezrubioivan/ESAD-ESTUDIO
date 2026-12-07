@@ -37,12 +37,12 @@
         "syllabus_ref": "Tema 0.7.3: Stanislavski",
         "statement": "¿Qué sustituyó a la dependencia exclusiva de la 'memoria emotiva' en el segundo periodo de Konstantin Stanislavski?",
         "options": [
-          "El método de las acciones físicas orientadas hacia objetivos concretos.",
           "La biomecánica acrobática de Meyerhold.",
           "La supermarioneta de Craig.",
+          "El método de las acciones físicas orientadas hacia objetivos concretos.",
           "El efecto V-Effekt de Brecht."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Stanislavski comprendió que las acciones físicas concretas despiertan de forma orgánica la vida interior del actor.",
         "explanation_incorrect": "Las demás técnicas pertenecen a otros creadores."
       },
@@ -52,12 +52,12 @@
         "syllabus_ref": "Tema 0.7.1: Naturalismo",
         "statement": "¿Qué tres factores determinan el comportamiento humano según el programa naturalista científico de Émile Zola?",
         "options": [
-          "La herencia, el medio y las circunstancias.",
-          "El destino astrológico, la fe y el libre albedrío.",
+          "El absurdo, la crueldad y el azar.",
           "La razón ilustrada, el decoro y la unidad.",
-          "El absurdo, la crueldad y el azar."
+          "La herencia, el medio y las circunstancias.",
+          "El destino astrológico, la fe y el libre albedrío."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Zola concebía el escenario como un experimento para observar la conducta condicionada por herencia, medio y circunstancias.",
         "explanation_incorrect": "Las demás opciones pertenecen al Barroco, Neoclasicismo y vanguardias."
       },
@@ -67,12 +67,12 @@
         "syllabus_ref": "Tema 0.2: Acotaciones",
         "statement": "¿Qué parte del texto dramático contiene las indicaciones sobre movimientos, luz, sonido, vestuario o tono de los personajes?",
         "options": [
-          "Las acotaciones.",
+          "El epílogo.",
           "Los parlamentos.",
-          "La esticomitia.",
-          "El epílogo."
+          "Las acotaciones.",
+          "La esticomitia."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Las acotaciones guían la puesta en escena y no son pronunciadas por los actores.",
         "explanation_incorrect": "Los parlamentos son el texto hablado."
       },
@@ -82,12 +82,12 @@
         "syllabus_ref": "Tema 1: Lope de Vega",
         "statement": "¿Por qué se afirma que en Fuenteovejuna el principio de 'decoro' no impide la elevación moral de los villanos?",
         "options": [
-          "Porque cada personaje habla acorde a su condición y situación dramática: el pueblo con claridad directa y Laurencia con firmeza moral y retórica en el momento climático.",
           "Porque los villanos hablan siempre en latín.",
+          "Porque Lope no aplicaba el decoro.",
           "Porque el Comendador habla como un gracioso.",
-          "Porque Lope no aplicaba el decoro."
+          "Porque cada personaje habla acorde a su condición y situación dramática: el pueblo con claridad directa y Laurencia con firmeza moral y retórica en el momento climático."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El decoro es coherencia dramática entre carácter, estamento y situación, no rigidez artificial.",
         "explanation_incorrect": "Lope formuló explícitamente el decoro en el Arte nuevo."
       },
@@ -97,12 +97,12 @@
         "syllabus_ref": "Tema 1: Obras de Lope",
         "statement": "¿Cuál de las siguientes obras de Lope de Vega es una tragedia amorosa marcada por el destino y el honor?",
         "options": [
-          "El caballero de Olmedo.",
           "La dama duende.",
-          "Don Gil de las calzas verdes.",
-          "El sí de las niñas."
+          "El caballero de Olmedo.",
+          "El sí de las niñas.",
+          "Don Gil de las calzas verdes."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El caballero de Olmedo es una de las cumbres trágicas de Lope de Vega.",
         "explanation_incorrect": "Las demás obras son de Calderón, Tirso y Moratín."
       },
@@ -127,12 +127,12 @@
         "syllabus_ref": "Tema 2: Ironía dramática",
         "statement": "¿Por qué hay ironía dramática constante en Don Gil de las calzas verdes?",
         "options": [
-          "Porque el público sabe que 'Don Gil' es en realidad Doña Juana disfrazada, mientras los demás personajes la toman por un galán.",
           "Porque ningún personaje dice la verdad al público.",
           "Porque la obra termina en tragedia sangrienta.",
-          "Porque está escrita en prosa fría."
+          "Porque está escrita en prosa fría.",
+          "Porque el público sabe que 'Don Gil' es en realidad Doña Juana disfrazada, mientras los demás personajes la toman por un galán."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La asimetría de conocimiento entre espectador y personajes multiplica el humor y el doble sentido.",
         "explanation_incorrect": "Es una comedia de enredo en verso."
       },
@@ -142,12 +142,12 @@
         "syllabus_ref": "Tema 3: La vida es sueño",
         "statement": "¿Qué representa la figura de Clarín en La vida es sueño?",
         "options": [
-          "El gracioso cobarde y parlanchín cuya muerte inesperada en la batalla ilustra la imposibilidad de huir del destino huyendo de la lucha.",
-          "El rey de Polonia.",
           "El padre de Rosaura.",
-          "Un ángel redentor."
+          "Un ángel redentor.",
+          "El rey de Polonia.",
+          "El gracioso cobarde y parlanchín cuya muerte inesperada en la batalla ilustra la imposibilidad de huir del destino huyendo de la lucha."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Clarín combina humor barroco y lección moral al morir escondido.",
         "explanation_incorrect": "El rey es Basilio y el padre de Rosaura es Clotaldo."
       },
@@ -157,12 +157,12 @@
         "syllabus_ref": "Tema 3: Calderón",
         "statement": "¿Qué diferencia a la generación de Calderón de la de Lope de Vega en el Siglo de Oro?",
         "options": [
-          "Mayor concentración arquitectónica, lenguaje conceptista más elaborado y densidad filosófica y simbólica.",
           "El abandono del verso en favor de la prosa.",
+          "Mayor concentración arquitectónica, lenguaje conceptista más elaborado y densidad filosófica y simbólica.",
           "La eliminación de las tres jornadas.",
           "La vuelta a los pasos de Lope de Rueda."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Calderón sistematiza e intelectualiza el modelo barroco lopista.",
         "explanation_incorrect": "Mantiene el verso polimétrico y las tres jornadas."
       },
@@ -172,12 +172,12 @@
         "syllabus_ref": "Tema 4: El sí de las niñas",
         "statement": "¿Qué crítica educativa formula Don Diego en el tercer acto de El sí de las niñas?",
         "options": [
-          "Denuncia una educación femenina basada en el miedo, el silencio y la obediencia ciega que impide a las jóvenes expresar libremente su voluntad.",
-          "Critica que las mujeres aprendan a leer.",
+          "Propone abolir la familia.",
           "Defiende el encierro perpetuo en conventos.",
-          "Propone abolir la familia."
+          "Denuncia una educación femenina basada en el miedo, el silencio y la obediencia ciega que impide a las jóvenes expresar libremente su voluntad.",
+          "Critica que las mujeres aprendan a leer."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Moratín defiende el consentimiento libre y una educación sincera y racional.",
         "explanation_incorrect": "El reformismo ilustrado promueve la educación, no la ignorancia."
       },
@@ -188,9 +188,9 @@
         "statement": "¿Qué tragedias neoclásicas españolas precedieron a la obra de Leandro Fernández de Moratín en el siglo XVIII?",
         "options": [
           "Hormesinda (de su padre Nicolás Fernández de Moratín) y Raquel (de Vicente García de la Huerta).",
-          "Don Juan Tenorio y El trovador.",
+          "Escuadra hacia la muerte y La mordaza.",
           "Fuenteovejuna y Peribáñez.",
-          "Escuadra hacia la muerte y La mordaza."
+          "Don Juan Tenorio y El trovador."
         ],
         "correct_index": 0,
         "explanation_correct": "Ambos autores impulsaron el teatro trágico neoclásico en la segunda mitad del XVIII.",
@@ -202,12 +202,12 @@
         "syllabus_ref": "Tema 5: Don Juan Tenorio",
         "statement": "¿Por qué Don Juan Tenorio rompe con las tres unidades clásicas?",
         "options": [
-          "Porque transcurre en múltiples escenarios (hostería, convento, quinta, panteón) y abarca un salto temporal de varios años entre sus dos partes.",
           "Porque dura solo diez horas en una posada.",
           "Porque tiene un único personaje.",
-          "Porque carece de acción."
+          "Porque carece de acción.",
+          "Porque transcurre en múltiples escenarios (hostería, convento, quinta, panteón) y abarca un salto temporal de varios años entre sus dos partes."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La libertad espacio-temporal es un rasgo esencial del drama romántico.",
         "explanation_incorrect": "Las diez horas en una posada corresponden a Moratín."
       },
@@ -217,12 +217,12 @@
         "syllabus_ref": "Tema 5: Zorrilla",
         "statement": "¿Qué otro drama histórico escribió José Zorrilla además de Don Juan Tenorio?",
         "options": [
-          "Traidor, inconfeso y mártir (o El zapatero y el rey).",
-          "La comedia nueva o El café.",
           "Los intereses creados.",
-          "El concierto de San Ovidio."
+          "El concierto de San Ovidio.",
+          "La comedia nueva o El café.",
+          "Traidor, inconfeso y mártir (o El zapatero y el rey)."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Zorrilla cultivó con éxito el drama histórico legendario nacional.",
         "explanation_incorrect": "Las demás obras son de Moratín, Benavente y Buero."
       },
@@ -233,9 +233,9 @@
         "statement": "¿Qué recurso dramático predomina en La malquerida para revelar progresivamente el deseo prohibido de Esteban?",
         "options": [
           "El subtexto, las insinuaciones, los silencios y la acumulación de indicios psicológicos en el diálogo cotidiano.",
-          "Carteles brechtianos explicativos.",
+          "Monólogos filosóficos en décimas.",
           "Canciones rituales y coros.",
-          "Monólogos filosóficos en décimas."
+          "Carteles brechtianos explicativos."
         ],
         "correct_index": 0,
         "explanation_correct": "Benavente sugiere la violencia latente bajo la aparente normalidad doméstica.",
@@ -247,12 +247,12 @@
         "syllabus_ref": "Tema 6: Realismo burgués",
         "statement": "¿Por qué se sitúa a Jacinto Benavente como figura de transición al inicio del siglo XX?",
         "options": [
-          "Porque mantiene la estructura lineal realista del XIX pero introduce mayor sutileza psicológica e ironía crítica sobre la hipocresía social.",
           "Porque inventó el teatro posdramático.",
+          "Porque rompió con toda verosimilitud.",
           "Porque escribió solo en verso barroco.",
-          "Porque rompió con toda verosimilitud."
+          "Porque mantiene la estructura lineal realista del XIX pero introduce mayor sutileza psicológica e ironía crítica sobre la hipocresía social."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Renovó el teatro comercial español sin dar el salto vanguardista de Valle-Inclán.",
         "explanation_incorrect": "No fue vanguardista ni posdramático."
       },
@@ -263,9 +263,9 @@
         "statement": "¿Qué representa Max Estrella en Luces de Bohemia?",
         "options": [
           "Al poeta ciego y arruinado, lúcido testigo de la degradación moral, política y cultural de la España de su tiempo.",
-          "Al ministro corrupto que triunfa en el sistema.",
           "Al librero avaro Zaratustra.",
-          "A un joven turista en París."
+          "A un joven turista en París.",
+          "Al ministro corrupto que triunfa en el sistema."
         ],
         "correct_index": 0,
         "explanation_correct": "Max encarna la tragedia grotesca del intelectual honesto en una sociedad miserable.",
@@ -277,12 +277,12 @@
         "syllabus_ref": "Tema 7: Esperpento",
         "statement": "¿Qué efecto busca la mezcla de dolor trágico y humor negro grotesco en el esperpento?",
         "options": [
-          "El extrañamiento y el distanciamiento crítico del espectador frente a la realidad deformada.",
-          "La evasión alegre sin problemas.",
           "La identificación sentimental melodramática.",
-          "El respeto al decoro clásico."
+          "El extrañamiento y el distanciamiento crítico del espectador frente a la realidad deformada.",
+          "El respeto al decoro clásico.",
+          "La evasión alegre sin problemas."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Anticipa el distanciamiento brechtiano impidiendo la complacencia emocional.",
         "explanation_incorrect": "Rompe el melodrama y el decoro clásico."
       },
@@ -292,12 +292,12 @@
         "syllabus_ref": "Tema 8: Yerma",
         "statement": "¿Cómo se estructura externamente Yerma?",
         "options": [
-          "En tres actos divididos en seis cuadros (dos cuadros por acto).",
           "En quince escenas autónomas.",
           "En cinco actos neoclásicos.",
-          "En un único monólogo."
+          "En un único monólogo.",
+          "En tres actos divididos en seis cuadros (dos cuadros por acto)."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Cada acto consta de dos cuadros, alternando espacios cerrados y abiertos.",
         "explanation_incorrect": "Las quince escenas corresponden a Luces de Bohemia."
       },
@@ -308,8 +308,8 @@
         "statement": "¿Por qué no busca Yerma un hijo con otro hombre a pesar de desearlo desesperadamente?",
         "options": [
           "Porque su rígido sentido del honor y la moral tradicional la encadena a Juan, haciendo insoluble el conflicto.",
-          "Porque Juan se lo prohíbe bajo amenaza de muerte desde el acto I.",
           "Porque en el fondo no desea ser madre.",
+          "Porque Juan se lo prohíbe bajo amenaza de muerte desde el acto I.",
           "Porque Víctor ya está casado con su hermana."
         ],
         "correct_index": 0,
@@ -322,12 +322,12 @@
         "syllabus_ref": "Tema 9: Ninette y un señor de Murcia",
         "statement": "¿Qué simboliza la oposición entre París y Murcia en la comedia de Mihura?",
         "options": [
-          "La libertad moderna y desprejuiciada frente al conservadurismo moral y la represión de la España franquista.",
           "La pobreza rural frente a la corte real.",
-          "El pasado medieval frente al futuro.",
-          "No tiene valor simbólico."
+          "La libertad moderna y desprejuiciada frente al conservadurismo moral y la represión de la España franquista.",
+          "No tiene valor simbólico.",
+          "El pasado medieval frente al futuro."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El contraste geográfico vertebra todo el humor ideológico de la obra.",
         "explanation_incorrect": "Es un contraste cultural y moral claro."
       },
@@ -337,12 +337,12 @@
         "syllabus_ref": "Tema 9: Mihura",
         "statement": "¿Qué recurso cómico utiliza Mihura al mostrar a Andrés dirigiéndose brevemente al público en el Acto I?",
         "options": [
-          "Ruptura suave de la cuarta pared mediante confidencias irónicas que refuerzan la complicidad cómica.",
-          "Efecto de inmersión trágica bueriana.",
           "Distanciamiento político marxista.",
+          "Efecto de inmersión trágica bueriana.",
+          "Ruptura suave de la cuarta pared mediante confidencias irónicas que refuerzan la complicidad cómica.",
           "Teatro de la Crueldad."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Las confidencias de Andrés subrayan su ingenuidad provinciana ante lo que ocurre en París.",
         "explanation_incorrect": "Es un recurso ligero de comedia."
       },
@@ -352,12 +352,12 @@
         "syllabus_ref": "Tema 10: El tragaluz",
         "statement": "¿Qué función cumple el personaje de Encarna en El tragaluz?",
         "options": [
-          "Representa la posibilidad de futuro y cambio vinculada a Mario, frente a la manipulación de Vicente.",
-          "Es la madre silenciosa de los hermanos.",
           "Es una investigadora del futuro.",
+          "Es la madre silenciosa de los hermanos.",
+          "Representa la posibilidad de futuro y cambio vinculada a Mario, frente a la manipulación de Vicente.",
           "Es una vecina cotilla."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Su embarazo abre al final la perspectiva de esperanza ética junto a Mario.",
         "explanation_incorrect": "La madre y los investigadores son personajes distintos."
       },
@@ -368,9 +368,9 @@
         "statement": "¿Qué obra de 1949 consolidó a Antonio Buero Vallejo como figura central del teatro español de posguerra?",
         "options": [
           "Historia de una escalera.",
-          "La taberna fantástica.",
           "El triciclo.",
-          "Tres sombreros de copa."
+          "Tres sombreros de copa.",
+          "La taberna fantástica."
         ],
         "correct_index": 0,
         "explanation_correct": "Historia de una escalera (Premio Lope de Vega) abrió el realismo comprometido de posguerra.",
@@ -397,12 +397,12 @@
         "syllabus_ref": "Tema 11: Sastre",
         "statement": "¿Qué obra de Alfonso Sastre (1954) utiliza el ámbito familiar para metaforizar el miedo y el autoritarismo franquista?",
         "options": [
-          "La mordaza.",
           "La malquerida.",
-          "Pared.",
-          "El sí de las niñas."
+          "El sí de las niñas.",
+          "La mordaza.",
+          "Pared."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La mordaza (1954) denuncia la represión y el silencio impuesto por el miedo.",
         "explanation_incorrect": "Las demás son de Benavente, Pascual y Moratín."
       },
@@ -412,12 +412,12 @@
         "syllabus_ref": "Tema 12: El triciclo",
         "statement": "¿Qué caracteriza los diálogos de Climando, Apal y Mita en El triciclo?",
         "options": [
+          "El subtexto realista chejoviano.",
           "Una mezcla de ingenuidad infantil, lógica absurda, repeticiones y violencia latente.",
           "La elegancia racional neoclásica.",
-          "La polimetría barroca.",
-          "El subtexto realista chejoviano."
+          "La polimetría barroca."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Arrabal combina absurdidad lingüística y puerilidad cruel.",
         "explanation_incorrect": "Se aleja de la lógica realista y clásica."
       },
@@ -427,12 +427,12 @@
         "syllabus_ref": "Tema 12: Arrabal",
         "statement": "¿Por qué pudo Arrabal escribir con mayor libertad formal y temática que Buero o Sastre en los años 50–60?",
         "options": [
+          "Porque solo escribía comedias blancas.",
           "Porque se trasladó a Francia, desarrollando su carrera en el exilio cultural fuera del control directo de la censura franquista.",
           "Porque fue amigo personal de los censores.",
-          "Porque solo escribía comedias blancas.",
           "Porque vivió en el siglo XIX."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Su exilio en París lo conectó directamente con el absurdo y el surrealismo europeos.",
         "explanation_incorrect": "No estuvo sometido al estreno comercial bajo la censura española."
       },
@@ -442,12 +442,12 @@
         "syllabus_ref": "Tema 13: Nina",
         "statement": "¿Qué función cumplen los silencios y pausas en Nina de José Ramón Fernández?",
         "options": [
-          "Sugieren emociones reprimidas, heridas no resueltas y la dificultad de comunicación tras el paso del tiempo.",
-          "Sirven para rellenar el tiempo por falta de texto.",
+          "Buscan un efecto cómico de farsa.",
           "Indican cambios de decorado barroco.",
-          "Buscan un efecto cómico de farsa."
+          "Sirven para rellenar el tiempo por falta de texto.",
+          "Sugieren emociones reprimidas, heridas no resueltas y la dificultad de comunicación tras el paso del tiempo."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "En Fernández, lo silenciado pesa tanto como lo verbalizado.",
         "explanation_incorrect": "Es un teatro íntimo de contención emocional."
       },
@@ -457,12 +457,12 @@
         "syllabus_ref": "Tema 13: José Ramón Fernández",
         "statement": "¿Qué rasgo define a los personajes de José Ramón Fernández?",
         "options": [
-          "Son personas corrientes, anónimas y vulnerables, tratadas con dignidad y empatía frente a la derrota.",
           "Son héroes épicos aristocráticos.",
-          "Son marionetas grotescas.",
-          "Son cuerpos posdramáticos sin historia."
+          "Son personas corrientes, anónimas y vulnerables, tratadas con dignidad y empatía frente a la derrota.",
+          "Son cuerpos posdramáticos sin historia.",
+          "Son marionetas grotescas."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Dignifica a personajes cotidianos marcados por la memoria y la pérdida.",
         "explanation_incorrect": "Evita la caricatura y el heroísmo grandilocuente."
       },
@@ -473,9 +473,9 @@
         "statement": "¿Qué cuestiona La tortuga de Darwin mediante el personaje de Harriet?",
         "options": [
           "La idea ingenua de progreso histórico, la manipulación de la memoria por el poder académico y la deshumanización científica.",
+          "La utilidad de las comedias de enredo.",
           "La existencia de las islas Galápagos.",
-          "El matrimonio por conveniencia.",
-          "La utilidad de las comedias de enredo."
+          "El matrimonio por conveniencia."
         ],
         "correct_index": 0,
         "explanation_correct": "Harriet confronta su memoria vivida de la barbarie europea con la historia oficial.",
@@ -488,9 +488,9 @@
         "statement": "¿Qué obra de Juan Mayorga (1998) aborda la censura y el miedo a través de la relación imaginaria entre Bulgákov y Stalin?",
         "options": [
           "Cartas de amor a Stalin.",
+          "El chico de la última fila.",
           "Himmelweg.",
-          "Hamelin.",
-          "El chico de la última fila."
+          "Hamelin."
         ],
         "correct_index": 0,
         "explanation_correct": "Cartas de amor a Stalin indaga en el poder totalitario sobre la creación literaria.",
@@ -502,12 +502,12 @@
         "syllabus_ref": "Tema 15: El matrimonio Palavrakis",
         "statement": "¿Cómo se organiza la estructura de El matrimonio Palavrakis?",
         "options": [
-          "Mediante escenas fragmentarias, monólogos, discursos violentos y asociaciones emocionales sin linealidad clásica.",
-          "En tres actos cerrados con unidad de tiempo.",
           "En cinco actos neoclásicos.",
+          "En tres actos cerrados con unidad de tiempo.",
+          "Mediante escenas fragmentarias, monólogos, discursos violentos y asociaciones emocionales sin linealidad clásica.",
           "En tres jornadas en verso."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Responde a los procedimientos del teatro posdramático.",
         "explanation_incorrect": "Rompe la causalidad y linealidad tradicionales."
       },
@@ -517,12 +517,12 @@
         "syllabus_ref": "Tema 15: Angélica Liddell",
         "statement": "¿Qué obra de Angélica Liddell (2009) profundiza en la violencia contra las mujeres y el cuerpo como espacio político?",
         "options": [
-          "La casa de la fuerza.",
           "Pared.",
           "Yerma.",
+          "La casa de la fuerza.",
           "La malquerida."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La casa de la fuerza (2009) es una de sus piezas más emblemáticas.",
         "explanation_incorrect": "Las otras obras son de Pascual, Lorca y Benavente."
       },
@@ -532,12 +532,12 @@
         "syllabus_ref": "Tema 16: Pared",
         "statement": "¿Qué convierte a Pared (2004) en una obra representativa de las dramaturgias con perspectiva de género?",
         "options": [
-          "Su visibilización ética de la violencia doméstica cotidiana, el miedo y la responsabilidad del silencio vecinal sin caer en el panfleto.",
           "Su defensa de la obediencia femenina.",
-          "Su uso del humor absurdo de bulevar.",
-          "Su ambientación en el Siglo de Oro."
+          "Su visibilización ética de la violencia doméstica cotidiana, el miedo y la responsabilidad del silencio vecinal sin caer en el panfleto.",
+          "Su ambientación en el Siglo de Oro.",
+          "Su uso del humor absurdo de bulevar."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Pascual aborda las violencias invisibles desde la intimidad y la escucha.",
         "explanation_incorrect": "Es una obra contemporánea comprometida."
       },
@@ -548,8 +548,8 @@
         "statement": "¿Qué obra de Itziar Pascual (2007) toma como referencia a una figura histórica de la lucha contra la discriminación racial?",
         "options": [
           "Variaciones sobre Rosa Parks.",
-          "Las voces de Penélope.",
           "Pared.",
+          "Las voces de Penélope.",
           "Fuga."
         ],
         "correct_index": 0,
@@ -562,12 +562,12 @@
         "syllabus_ref": "Tema 0.3: Farsa",
         "statement": "¿Qué caracteriza a la 'farsa' frente a la comedia costumbrista?",
         "options": [
+          "La solemnidad trágica elevada.",
           "La exageración caricaturesca y grotesca de situaciones y personajes con finalidad crítica o burlesca.",
           "La verosimilitud psicológica moderada.",
-          "La solemnidad trágica elevada.",
           "El respeto estricto al decoro neoclásico."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La farsa deforma y exagera para ridiculizar o criticar.",
         "explanation_incorrect": "Se aleja de la moderación realista y neoclásica."
       },
@@ -577,12 +577,12 @@
         "syllabus_ref": "Tema 0.2: Evolución del personaje",
         "statement": "¿Cómo se clasifica un personaje que no cambia su carácter ni sus valores desde el inicio hasta el final de la obra?",
         "options": [
-          "Estático.",
-          "Dinámico.",
+          "Colectivo.",
           "Simbólico.",
-          "Colectivo."
+          "Dinámico.",
+          "Estático."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Frente al dinámico (que evoluciona por el conflicto), el estático permanece inalterado.",
         "explanation_incorrect": "Simbólico y colectivo atienden a su construcción o función, no a su evolución."
       },
@@ -592,12 +592,12 @@
         "syllabus_ref": "Tema 3: La vida es sueño",
         "statement": "¿Qué decide Segismundo al final de La vida es sueño respecto a su padre Basilio?",
         "options": [
-          "Perdonarlo públicamente y actuar con prudencia y templanza como gobernante justo.",
-          "Encerrarlo en la torre para vengarse.",
           "Desterrarlo a Moscovia.",
-          "Ejecutarlo."
+          "Encerrarlo en la torre para vengarse.",
+          "Ejecutarlo.",
+          "Perdonarlo públicamente y actuar con prudencia y templanza como gobernante justo."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El perdón a Basilio sella la victoria moral de Segismundo sobre sus instintos.",
         "explanation_incorrect": "Demuestra que el libre albedrío vence la profecía."
       },
@@ -607,12 +607,12 @@
         "syllabus_ref": "Tema 5: Don Juan Tenorio",
         "statement": "¿Por qué Don Juan Tenorio pasó a representarse tradicionalmente en la festividad de Todos los Santos?",
         "options": [
-          "Por el protagonismo de las ánimas, el panteón, las estatuas funerarias y la salvación del alma en su Parte Segunda.",
-          "Porque se estrenó en Navidad.",
           "Porque trata sobre la vendimia de otoño.",
-          "Porque era un auto sacramental del Corpus."
+          "Por el protagonismo de las ánimas, el panteón, las estatuas funerarias y la salvación del alma en su Parte Segunda.",
+          "Porque era un auto sacramental del Corpus.",
+          "Porque se estrenó en Navidad."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Su imaginería funeraria y trascendente conectó con la celebración popular de los difuntos.",
         "explanation_incorrect": "No es un auto sacramental."
       },
@@ -622,12 +622,12 @@
         "syllabus_ref": "Tema 15: Teatro posdramático",
         "statement": "¿Qué relación establece el teatro posdramático entre el actor y la creación escénica?",
         "options": [
-          "El actor actúa como creador y presencia escénica viva, más que como mero intérprete subordinado a un personaje psicológico cerrado.",
-          "El actor debe esconderse detrás de un biombo.",
           "El actor recita sin mover un músculo.",
-          "El actor imita fielmente la vida privada tras la cuarta pared."
+          "El actor imita fielmente la vida privada tras la cuarta pared.",
+          "El actor actúa como creador y presencia escénica viva, más que como mero intérprete subordinado a un personaje psicológico cerrado.",
+          "El actor debe esconderse detrás de un biombo."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La performatividad y la presencia corporal sustituyen la representación mimética tradicional.",
         "explanation_incorrect": "La cuarta pared pertenece al realismo stanislavskiano."
       }
@@ -671,12 +671,12 @@
         "syllabus_ref": "Tema 0.6.c: Comedia nueva",
         "statement": "¿En qué año publicó Lope de Vega su tratado teórico Arte nuevo de hacer comedias en este tiempo?",
         "options": [
-          "1609.",
-          "1737.",
+          "1920.",
           "1806.",
-          "1920."
+          "1609.",
+          "1737."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "En 1609 Lope defendió ante la Academia de Madrid su fórmula teatral pensada para gustar al público.",
         "explanation_incorrect": "Las demás fechas corresponden a otros hitos históricos."
       },
@@ -686,12 +686,12 @@
         "syllabus_ref": "Tema 0.7.5: Bertolt Brecht",
         "statement": "¿Qué entiende Bertolt Brecht por 'gestus social'?",
         "options": [
-          "La actitud física y verbal del actor que revela las relaciones de poder y las circunstancias históricas entre los personajes.",
           "El recuerdo afectivo personal del actor.",
+          "La declamación trágica griega.",
           "El saludo final de la compañía.",
-          "La declamación trágica griega."
+          "La actitud física y verbal del actor que revela las relaciones de poder y las circunstancias históricas entre los personajes."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El gestus hace visible en escena la condición social e histórica de la conducta.",
         "explanation_incorrect": "El recuerdo afectivo pertenece a Stanislavski."
       },
@@ -703,8 +703,8 @@
         "options": [
           "Porque el texto dramático es un material abierto que cobra sentido final en el diálogo con la dirección, los actores y el diseño escénico.",
           "Porque los actores nunca leen el texto.",
-          "Porque está prohibido dirigir obras de autores vivos.",
-          "Porque el texto solo sirve para leerlo en silencio."
+          "Porque el texto solo sirve para leerlo en silencio.",
+          "Porque está prohibido dirigir obras de autores vivos."
         ],
         "correct_index": 0,
         "explanation_correct": "El hecho teatral une dimensión literaria (texto) y dimensión espectacular (puesta en escena).",
@@ -718,8 +718,8 @@
         "options": [
           "La rebelión del pueblo cordobés de Fuenteovejuna contra los abusos del comendador Fernán Gómez de Guzmán de la Orden de Calatrava.",
           "La Guerra de la Independencia contra Napoleón.",
-          "El motín de Esquilache.",
-          "La conquista de Sevilla."
+          "La conquista de Sevilla.",
+          "El motín de Esquilache."
         ],
         "correct_index": 0,
         "explanation_correct": "Lope tomó el episodio de las crónicas del siglo XV, situando la justicia final en los Reyes Católicos.",
@@ -731,12 +731,12 @@
         "syllabus_ref": "Tema 1: Lope de Vega",
         "statement": "¿Qué representa el personaje de Esteban, padre de Laurencia, en Fuenteovejuna?",
         "options": [
-          "El alcalde honesto pero limitado ante la tiranía señorial hasta que el discurso de Laurencia impulsa la rebelión.",
-          "El aliado corrupto del Comendador.",
           "El rey de Aragón.",
-          "El gracioso."
+          "El alcalde honesto pero limitado ante la tiranía señorial hasta que el discurso de Laurencia impulsa la rebelión.",
+          "El gracioso.",
+          "El aliado corrupto del Comendador."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Esteban encarna la autoridad local sometida que reacciona al ser interpelada en su honor.",
         "explanation_incorrect": "El gracioso es Mengo."
       },
@@ -746,12 +746,12 @@
         "syllabus_ref": "Tema 2: Tirso de Molina",
         "statement": "¿En qué género se inscribe El condenado por desconfiado de Tirso de Molina?",
         "options": [
-          "Drama religioso y teológico.",
+          "Esperpento.",
           "Comedia de enredo urbano.",
-          "Sainete costumbrista.",
-          "Esperpento."
+          "Drama religioso y teológico.",
+          "Sainete costumbrista."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Muestra la vertiente teológica y moral profunda de Tirso frente a sus comedias de enredo.",
         "explanation_incorrect": "Don Gil de las calzas verdes es su comedia de enredo."
       },
@@ -776,12 +776,12 @@
         "syllabus_ref": "Tema 3: La vida es sueño",
         "statement": "¿Qué ocurre cuando Segismundo es llevado por primera vez al palacio y actúa con furia violenta?",
         "options": [
-          "Basilio lo narcotiza y lo devuelve a la torre haciéndole creer que todo fue un sueño.",
           "Basilio lo corona inmediatamente como rey definitivo.",
-          "Segismundo perdona a todos desde el primer instante.",
-          "Rosaura lo mata."
+          "Basilio lo narcotiza y lo devuelve a la torre haciéndole creer que todo fue un sueño.",
+          "Rosaura lo mata.",
+          "Segismundo perdona a todos desde el primer instante."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Esa experiencia engañosa provoca la crisis reflexiva del protagonista en el famoso monólogo de la Jornada II.",
         "explanation_incorrect": "El perdón llega al final de la Jornada III."
       },
@@ -791,12 +791,12 @@
         "syllabus_ref": "Tema 3: Calderón",
         "statement": "¿Qué simboliza la astrología en boca del rey Basilio en La vida es sueño?",
         "options": [
-          "La confianza excesiva en una razón determinista que pretende prever y forzar el futuro por encima de la libertad y la justicia.",
           "La sabiduría cómica popular.",
           "La superstición campesina de Lorca.",
+          "La confianza excesiva en una razón determinista que pretende prever y forzar el futuro por encima de la libertad y la justicia.",
           "El método científico de Zola."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Calderón critica el determinismo astrológico afirmando el libre albedrío cristiano y ético.",
         "explanation_incorrect": "Es un tema filosófico y teológico barroco."
       },
@@ -806,12 +806,12 @@
         "syllabus_ref": "Tema 4: El sí de las niñas",
         "statement": "¿En qué radica el valor dramático del silencio de Doña Francisca (Paquita) en El sí de las niñas?",
         "options": [
-          "Expresa la represión de su educación conventual y su conflicto interior entre obedecer a su madre y amar a Don Carlos.",
-          "Demuestra que está plenamente conforme con casarse con Don Diego.",
           "Indica que es muda.",
-          "Sirve para hacer reír al público."
+          "Sirve para hacer reír al público.",
+          "Demuestra que está plenamente conforme con casarse con Don Diego.",
+          "Expresa la represión de su educación conventual y su conflicto interior entre obedecer a su madre y amar a Don Carlos."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Su silencio revela lo que el miedo y la obediencia impuesta le impiden decir.",
         "explanation_incorrect": "Es un rasgo psicológico sutil y crítico."
       },
@@ -821,12 +821,12 @@
         "syllabus_ref": "Tema 4: Moratín",
         "statement": "¿De qué género decimonónico se considera antecedente directo El sí de las niñas?",
         "options": [
+          "Del Teatro de la Crueldad.",
           "Del drama burgués.",
           "Del esperpento.",
-          "Del auto sacramental.",
-          "Del Teatro de la Crueldad."
+          "Del auto sacramental."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Por su prosa cotidiana y su foco en conflictos familiares y morales, anticipa el drama burgués del XIX.",
         "explanation_incorrect": "Las demás corrientes son opuestas."
       },
@@ -836,12 +836,12 @@
         "syllabus_ref": "Tema 5: Don Juan Tenorio",
         "statement": "¿Cuál es la causa de la huida de Don Juan al final de la Parte Primera de Don Juan Tenorio?",
         "options": [
-          "Ha matado en duelo a Don Gonzalo de Ulloa (padre de Doña Inés) y a Don Luis Mejía.",
           "Ha robado un triciclo.",
-          "Ha perdido la apuesta con Don Luis.",
-          "Se ha casado con Doña Ana."
+          "Ha matado en duelo a Don Gonzalo de Ulloa (padre de Doña Inés) y a Don Luis Mejía.",
+          "Se ha casado con Doña Ana.",
+          "Ha perdido la apuesta con Don Luis."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El doble homicidio lo obliga a huir de Sevilla hasta su regreso años después en la Parte Segunda.",
         "explanation_incorrect": "Había ganado la apuesta, pero los duelos desencadenan la tragedia."
       },
@@ -852,9 +852,9 @@
         "statement": "¿Qué tres dramaturgos románticos españoles destacan junto a José Zorrilla en la década de 1830?",
         "options": [
           "Ángel de Saavedra (Duque de Rivas), Antonio García Gutiérrez y Juan Eugenio Hartzenbusch.",
+          "Mayorga, Fernández y Pascual.",
           "Lope, Tirso y Calderón.",
-          "Buero, Sastre y Mihura.",
-          "Mayorga, Fernández y Pascual."
+          "Buero, Sastre y Mihura."
         ],
         "correct_index": 0,
         "explanation_correct": "Autores de Don Álvaro o la fuerza del sino, El trovador y Los amantes de Teruel respectivamente.",
@@ -866,12 +866,12 @@
         "syllabus_ref": "Tema 6: La malquerida",
         "statement": "¿Qué representa el espacio cerrado de la finca rural en La malquerida?",
         "options": [
-          "Un entorno de control, aislamiento y rigidez moral donde las pasiones ocultas se intensifican hasta estallar.",
           "Un espacio abierto y libre sin normas.",
-          "Un café bohemio de Madrid.",
-          "Una posada de paso."
+          "Una posada de paso.",
+          "Un entorno de control, aislamiento y rigidez moral donde las pasiones ocultas se intensifican hasta estallar.",
+          "Un café bohemio de Madrid."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El aislamiento campesino refuerza la opresión familiar y el peso del qué dirán.",
         "explanation_incorrect": "Es un espacio opresivo y cerrado."
       },
@@ -881,12 +881,12 @@
         "syllabus_ref": "Tema 6: Benavente",
         "statement": "¿Qué obra de Jacinto Benavente (1903) muestra una vertiente más simbolista y estilizada frente a su realismo habitual?",
         "options": [
-          "La noche del sábado.",
           "La malquerida.",
-          "Señora ama.",
-          "El sí de las niñas."
+          "El sí de las niñas.",
+          "La noche del sábado.",
+          "Señora ama."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La noche del sábado (1903) se acerca al simbolismo cosmopolita.",
         "explanation_incorrect": "La malquerida y Señora ama son dramas rurales."
       },
@@ -896,12 +896,12 @@
         "syllabus_ref": "Tema 7: Luces de Bohemia",
         "statement": "¿Por qué Luces de Bohemia rompe con el concepto clásico de 'héroe'?",
         "options": [
+          "Porque no aparecen personas humanas.",
           "Porque sus personajes son seres marginales, degradados, caricaturescos o fracasados que reflejan la decadencia moral del país.",
-          "Porque el protagonista es un rey invencible.",
           "Porque todos son ejemplos morales perfectos.",
-          "Porque no aparecen personas humanas."
+          "Porque el protagonista es un rey invencible."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El esperpento degrada y deshumaniza a los personajes como máscaras grotescas.",
         "explanation_incorrect": "El heroísmo clásico resulta imposible en una España esperpéntica."
       },
@@ -911,12 +911,12 @@
         "syllabus_ref": "Tema 7: Valle-Inclán",
         "statement": "¿Qué obra intermedia de Valle-Inclán precede a Luces de Bohemia intensificando lo grotesco en un entorno rural?",
         "options": [
+          "La taberna fantástica.",
           "Divinas palabras.",
-          "Sonata de otoño.",
           "Yerma.",
-          "La taberna fantástica."
+          "Sonata de otoño."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Divinas palabras marca la transición hacia la estética deformadora del esperpento.",
         "explanation_incorrect": "Las otras no son de esa transición teatral."
       },
@@ -927,9 +927,9 @@
         "statement": "¿Qué simboliza el contraste entre espacios abiertos (campo, arroyo) y cerrados (casa) en Yerma?",
         "options": [
           "La tensión entre libertad/fertilidad natural y opresión/esterilidad doméstica.",
-          "La riqueza frente a la pobreza urbana.",
           "El paso del Barroco al Neoclasicismo.",
-          "No tiene significado simbólico."
+          "No tiene significado simbólico.",
+          "La riqueza frente a la pobreza urbana."
         ],
         "correct_index": 0,
         "explanation_correct": "La casa vigilada por Juan y sus hermanas asfixia el deseo vital de Yerma.",
@@ -941,12 +941,12 @@
         "syllabus_ref": "Tema 8: Lorca",
         "statement": "¿Qué suceso histórico interrumpió violentamente el proyecto cultural de la Segunda República y costó la vida a Federico García Lorca?",
         "options": [
-          "El estallido de la Guerra Civil española en 1936.",
           "El Desastre del 98.",
+          "La Transición de 1975.",
           "La invasión napoleónica de 1808.",
-          "La Transición de 1975."
+          "El estallido de la Guerra Civil española en 1936."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Lorca fue asesinado al inicio de la Guerra Civil en agosto de 1936.",
         "explanation_incorrect": "Las demás fechas corresponden a otros momentos históricos."
       },
@@ -956,12 +956,12 @@
         "syllabus_ref": "Tema 9: Ninette y un señor de Murcia",
         "statement": "¿Qué rasgo define a Ninette frente a Andrés?",
         "options": [
-          "Es espontánea, moderna, libre y desprejuiciada en lo afectivo, frente al conservadurismo e ingenuidad de Andrés.",
           "Es una monja de clausura.",
           "Es una madre autoritaria tradicional.",
-          "Es una víctima silenciosa."
+          "Es una víctima silenciosa.",
+          "Es espontánea, moderna, libre y desprejuiciada en lo afectivo, frente al conservadurismo e ingenuidad de Andrés."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Ninette encarna la libertad de costumbres parisina de los años sesenta.",
         "explanation_incorrect": "Es el contrapunto moderno de Andrés."
       },
@@ -971,12 +971,12 @@
         "syllabus_ref": "Tema 9: Mihura",
         "statement": "¿Qué otro autor humorístico de posguerra renovó la comedia española junto a Miguel Mihura mediante lo inverosímil?",
         "options": [
-          "Enrique Jardiel Poncela.",
           "Antonio Buero Vallejo.",
+          "Enrique Jardiel Poncela.",
           "Alfonso Sastre.",
           "Juan Mayorga."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Jardiel Poncela y Mihura fueron los grandes renovadores del humor teatral español del siglo XX.",
         "explanation_incorrect": "Los demás cultivaron el teatro serio, político o filosófico."
       },
@@ -987,9 +987,9 @@
         "statement": "¿Por qué El tragaluz combina tres planos temporales (pasado, presente y futuro)?",
         "options": [
           "Para mostrar que la memoria histórica atraviesa el presente y someter las decisiones humanas al juicio crítico del futuro.",
+          "Para respetar la unidad de tiempo de 24 horas.",
           "Por un error en el montaje de escenas.",
-          "Para imitar la comedia de enredo barroca.",
-          "Para respetar la unidad de tiempo de 24 horas."
+          "Para imitar la comedia de enredo barroca."
         ],
         "correct_index": 0,
         "explanation_correct": "El tiempo funciona como reconstrucción moral de la memoria.",
@@ -1001,12 +1001,12 @@
         "syllabus_ref": "Tema 10: Buero Vallejo",
         "statement": "¿En qué obra de 1958 abordó Buero Vallejo la figura ilustrada de Esquilache y el choque entre reformismo y pueblo?",
         "options": [
-          "Un soñador para un pueblo.",
           "El concierto de San Ovidio.",
           "En la ardiente oscuridad.",
-          "Historia de una escalera."
+          "Historia de una escalera.",
+          "Un soñador para un pueblo."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Un soñador para un pueblo (1958) inaugura su ciclo de dramas históricos simbólicos.",
         "explanation_incorrect": "Las demás abordan la ceguera o la posguerra."
       },
@@ -1031,12 +1031,12 @@
         "syllabus_ref": "Tema 11: Sastre",
         "statement": "¿Qué pensador y dramaturgo alemán influyó decisivamente en la dimensión política del teatro de Alfonso Sastre?",
         "options": [
-          "Bertolt Brecht (y Erwin Piscator).",
+          "Victor Hugo.",
           "Aristóteles.",
-          "Leandro Fernández de Moratín.",
-          "Victor Hugo."
+          "Bertolt Brecht (y Erwin Piscator).",
+          "Leandro Fernández de Moratín."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El teatro político y épico alemán inspiró su concepción de la escena como herramienta de transformación social.",
         "explanation_incorrect": "Las otras referencias pertenecen a otras tradiciones."
       },
@@ -1046,12 +1046,12 @@
         "syllabus_ref": "Tema 12: El triciclo",
         "statement": "¿Qué simboliza la condena a muerte final de los protagonistas en El triciclo?",
         "options": [
-          "La imposibilidad de escapar de la marginalidad y la tragedia absurda de unas víctimas empujadas por la miseria.",
           "Un premio por su buena conducta.",
+          "La imposibilidad de escapar de la marginalidad y la tragedia absurda de unas víctimas empujadas por la miseria.",
           "El triunfo de la justicia ilustrada.",
           "El comienzo de una comedia alegre."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Arrabal cierra la obra combinando el absurdo con la crueldad trágica.",
         "explanation_incorrect": "Es un desenlace sombrío y trágico."
       },
@@ -1061,12 +1061,12 @@
         "syllabus_ref": "Tema 12: Arrabal",
         "statement": "¿Qué obra de Arrabal (1955) narra un viaje absurdo hacia la ciudad imaginaria de Tar?",
         "options": [
-          "Fando y Lis.",
-          "Pic-Nic.",
           "El cementerio de automóviles.",
+          "Pic-Nic.",
+          "Fando y Lis.",
           "Carta de amor."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Fando y Lis (1955) une crueldad, poesía y búsqueda existencial imposible.",
         "explanation_incorrect": "Las otras pertenecen también a Arrabal pero con argumentos distintos."
       },
@@ -1076,12 +1076,12 @@
         "syllabus_ref": "Tema 13: Nina",
         "statement": "¿Qué conflicto temporal viven los personajes de Nina?",
         "options": [
-          "La confrontación entre los sueños e ilusiones de la juventud y la realidad desgastada y frustrada del presente.",
           "Un viaje en el tiempo al futuro.",
-          "La espera de un juicio feudal.",
-          "Una boda concertada en una noche."
+          "Una boda concertada en una noche.",
+          "La confrontación entre los sueños e ilusiones de la juventud y la realidad desgastada y frustrada del presente.",
+          "La espera de un juicio feudal."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El paso del tiempo y el fracaso de las expectativas son ejes centrales en Nina.",
         "explanation_incorrect": "No hay ciencia ficción ni bodas concertadas."
       },
@@ -1106,12 +1106,12 @@
         "syllabus_ref": "Tema 14: La tortuga de Darwin",
         "statement": "¿Qué función cumple el humor irónico en La tortuga de Darwin?",
         "options": [
-          "Permite abordar desde la distancia de la fábula alegórica cuestiones graves sobre la barbarie europea y el falso progreso.",
-          "Anula toda reflexión filosófica.",
+          "Imita el sainete costumbrista.",
           "Convierte la obra en un chiste fácil.",
-          "Imita el sainete costumbrista."
+          "Permite abordar desde la distancia de la fábula alegórica cuestiones graves sobre la barbarie europea y el falso progreso.",
+          "Anula toda reflexión filosófica."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Humor y pensamiento crítico se refuerzan mutuamente en Mayorga.",
         "explanation_incorrect": "Es una obra de gran rigor filosófico."
       },
@@ -1121,12 +1121,12 @@
         "syllabus_ref": "Tema 14: Juan Mayorga",
         "statement": "¿Qué obra de Mayorga (2005) denuncia el silencio social y el encubrimiento ante el abuso infantil?",
         "options": [
-          "Hamelin.",
-          "Himmelweg.",
           "Reikiavik.",
-          "Silencio."
+          "Himmelweg.",
+          "Silencio.",
+          "Hamelin."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Hamelin (2005) reflexiona sobre la complicidad colectiva y el lenguaje jurídico frente al abuso.",
         "explanation_incorrect": "Las demás abordan el Holocausto, la Guerra Fría y la palabra teatral."
       },
@@ -1137,9 +1137,9 @@
         "statement": "¿Qué simboliza la violencia extrema en El matrimonio Palavrakis de Angélica Liddell?",
         "options": [
           "La destrucción de los vínculos afectivos y la violencia estructural de la sociedad contemporánea vivida en el cuerpo y el lenguaje.",
-          "Una simple pelea cómica de pareja.",
+          "Una crítica neoclásica.",
           "Un duelo caballeresco del siglo XVII.",
-          "Una crítica neoclásica."
+          "Una simple pelea cómica de pareja."
         ],
         "correct_index": 0,
         "explanation_correct": "El cuerpo y la familia aparecen como territorios de trauma, dominación y ritual sacrificial.",
@@ -1151,12 +1151,12 @@
         "syllabus_ref": "Tema 15: Angélica Liddell",
         "statement": "¿Qué ocurre con la cuarta pared en el teatro performativo de Angélica Liddell?",
         "options": [
-          "Se rompe totalmente: busca la confrontación directa, física y emocional con el espectador.",
           "Se mantiene cerrada con rigor naturalista.",
           "Se sustituye por un telón pintado barroco.",
-          "No existe escenario ni público."
+          "No existe escenario ni público.",
+          "Se rompe totalmente: busca la confrontación directa, física y emocional con el espectador."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Liddell interpela y sacude al espectador rompiendo la distancia cómoda de la representación.",
         "explanation_incorrect": "Es un rasgo esencial del teatro posdramático."
       },
@@ -1166,12 +1166,12 @@
         "syllabus_ref": "Tema 16: Pared",
         "statement": "¿Por qué las conversaciones cotidianas de Pared resultan tan inquietantes?",
         "options": [
+          "Porque cuentan chistes absurdos.",
           "Porque la rutina doméstica aparentemente normal convive con la sospecha constante y los sonidos de violencia tras el tabique.",
-          "Porque los personajes hablan en un idioma inventado.",
           "Porque aparecen fantasmas en escena.",
-          "Porque cuentan chistes absurdos."
+          "Porque los personajes hablan en un idioma inventado."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La normalización de la violencia dentro de la vida diaria genera una tensión acumulativa asfixiante.",
         "explanation_incorrect": "No hay fantasmas ni humor absurdo."
       },
@@ -1181,12 +1181,12 @@
         "syllabus_ref": "Tema 16: Itziar Pascual",
         "statement": "¿Qué rasgo estilístico distingue a Pared frente a otras obras contemporáneas más explícitas?",
         "options": [
-          "La contención, el subtexto, las frases incompletas y el uso simbólico del fuera de escena.",
           "La obscenidad verbal extrema.",
           "La deformación grotesca esperpéntica.",
+          "La contención, el subtexto, las frases incompletas y el uso simbólico del fuera de escena.",
           "El verso polimétrico."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La sugerencia y el silencio tienen un peso ético y poético fundamental.",
         "explanation_incorrect": "Evita el sensacionalismo explícito."
       },
@@ -1196,12 +1196,12 @@
         "syllabus_ref": "Tema 0.2: Espacio escénico",
         "statement": "¿Qué diferencia a un espacio escénico múltiple de uno único?",
         "options": [
-          "El múltiple presenta diversos lugares a lo largo de la obra (típico del Barroco o Romanticismo); el único mantiene un solo escenario (regla neoclásica).",
           "El múltiple solo se usa en el siglo XVIII.",
-          "El único prohíbe la entrada de actores.",
-          "No existe diferencia."
+          "El múltiple presenta diversos lugares a lo largo de la obra (típico del Barroco o Romanticismo); el único mantiene un solo escenario (regla neoclásica).",
+          "No existe diferencia.",
+          "El único prohíbe la entrada de actores."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La unidad de lugar neoclásica exige espacio único; Lope, Zorrilla o Valle-Inclán emplean espacios múltiples.",
         "explanation_incorrect": "Es una distinción estructural básica."
       },
@@ -1211,12 +1211,12 @@
         "syllabus_ref": "Tema 2: Tirso de Molina",
         "statement": "¿Qué relación mantiene Don Gil de las calzas verdes con el código social de su tiempo?",
         "options": [
-          "Cuestiona irónicamente la rigidez de los roles de género y el matrimonio por dinero mediante el disfraz, aunque al final restablece el orden con la boda legítima.",
+          "Ignora el tema del honor.",
           "Destruye la institución del matrimonio para siempre.",
           "Defiende el abandono de las mujeres.",
-          "Ignora el tema del honor."
+          "Cuestiona irónicamente la rigidez de los roles de género y el matrimonio por dinero mediante el disfraz, aunque al final restablece el orden con la boda legítima."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Transgrede temporalmente la norma mediante el ingenio para restituir la justicia amorosa.",
         "explanation_incorrect": "El desenlace barroco restaura el orden matrimonial."
       },
@@ -1226,12 +1226,12 @@
         "syllabus_ref": "Tema 6: Corrientes del XX",
         "statement": "¿Qué corriente filosófica del siglo XX sitúa al individuo 'condenado a ser libre' y enfrentado a la angustia de elegir?",
         "options": [
-          "El existencialismo.",
-          "El Neoclasicismo.",
           "El naturalismo.",
-          "El modernismo."
+          "El modernismo.",
+          "El Neoclasicismo.",
+          "El existencialismo."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Heidegger y Sartre influyeron profundamente en el teatro existencial y del absurdo.",
         "explanation_incorrect": "Las demás corrientes no formulan esa tesis."
       },
@@ -1242,8 +1242,8 @@
         "statement": "¿Qué contraste moral se produce cuando Rogelio está borracho en la taberna mientras pasa el entierro de su madre?",
         "options": [
           "Combina la degradación grotesca del alcoholismo con el dolor afectivo y la vulnerabilidad humana, ejemplo de la 'tragedia compleja'.",
-          "Muestra que Rogelio es un villano sin corazón que odia a su madre.",
           "Es una escena de comedia rosa.",
+          "Muestra que Rogelio es un villano sin corazón que odia a su madre.",
           "Imita el velatorio de Don Juan Tenorio."
         ],
         "correct_index": 0,
@@ -1256,12 +1256,12 @@
         "syllabus_ref": "Tema 16: Pared",
         "statement": "¿Qué valor simbólico tiene que las mujeres de Pared oigan pero no actúen de inmediato ante la violencia tras la pared?",
         "options": [
-          "Cuestiona los mecanismos sociales de miedo, parálisis y silencio colectivo que perpetúan la violencia de género.",
           "Demuestra que no tienen oído.",
           "Indica que aprueban la violencia con alegría.",
-          "Sirve para alargar la obra."
+          "Sirve para alargar la obra.",
+          "Cuestiona los mecanismos sociales de miedo, parálisis y silencio colectivo que perpetúan la violencia de género."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Pascual interpela la conciencia ética del espectador sobre la indiferencia.",
         "explanation_incorrect": "El silencio nace del miedo y la impotencia, no de la alegría."
       }
@@ -1305,12 +1305,12 @@
         "syllabus_ref": "Tema 0.6.a: Aristóteles",
         "statement": "¿Qué efecto purificador atribuía Aristóteles a la tragedia en su Poética?",
         "options": [
-          "La catarsis.",
           "La mímesis.",
+          "La catarsis.",
           "El decoro.",
           "El distanciamiento."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La catarsis es la purificación emocional del espectador mediante el temor y la compasión.",
         "explanation_incorrect": "La mímesis es la imitación de la acción; el distanciamiento es brechtiano."
       },
@@ -1320,12 +1320,12 @@
         "syllabus_ref": "Tema 0.7.2: Edward Gordon Craig",
         "statement": "¿Qué figura teórica propuso Edward Gordon Craig para sustituir la emoción accidental del actor bajo el control total del director?",
         "options": [
-          "La supermarioneta.",
           "El si mágico.",
+          "El gestus social.",
           "La cuarta pared.",
-          "El gestus social."
+          "La supermarioneta."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Craig defendió la supermarioneta y la supremacía creadora del director de escena.",
         "explanation_incorrect": "Las otras nociones pertenecen a Stanislavski y Brecht."
       },
@@ -1335,12 +1335,12 @@
         "syllabus_ref": "Tema 0.2: Elementos del drama",
         "statement": "¿Qué elemento es la 'fuerza motriz' de la acción dramática?",
         "options": [
-          "El conflicto.",
           "La acotación.",
-          "El vestuario.",
-          "El título."
+          "El conflicto.",
+          "El título.",
+          "El vestuario."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El conflicto (interno, externo o mixto) impulsa la acción desde el planteamiento hasta el desenlace.",
         "explanation_incorrect": "Sin conflicto no hay progresión dramática."
       },
@@ -1350,12 +1350,12 @@
         "syllabus_ref": "Tema 1: Fuenteovejuna",
         "statement": "¿Cuál es la relación de Fuenteovejuna con el poder monárquico de los Reyes Católicos?",
         "options": [
-          "El pueblo se rebela contra el abuso feudal del Comendador, pero apela a los Reyes Católicos, quienes lo absuelven y legitiman el orden justo.",
-          "El pueblo derroca a los Reyes Católicos.",
+          "Los Reyes no aparecen en la obra.",
           "Los Reyes Católicos condenan a muerte a todo el pueblo.",
-          "Los Reyes no aparecen en la obra."
+          "El pueblo derroca a los Reyes Católicos.",
+          "El pueblo se rebela contra el abuso feudal del Comendador, pero apela a los Reyes Católicos, quienes lo absuelven y legitiman el orden justo."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Lope legitima la monarquía justa frente a la tiranía señorial.",
         "explanation_incorrect": "Los Reyes intervienen directamente en el desenlace absolutorio."
       },
@@ -1365,12 +1365,12 @@
         "syllabus_ref": "Tema 1: Siglo de Oro",
         "statement": "¿Qué autor del siglo XVI es precursor del teatro popular español con sus 'pasos'?",
         "options": [
-          "Lope de Rueda.",
-          "Pedro Calderón de la Barca.",
           "Leandro Fernández de Moratín.",
-          "José Zorrilla."
+          "Lope de Rueda.",
+          "José Zorrilla.",
+          "Pedro Calderón de la Barca."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Lope de Rueda pertenece a la primera etapa de formación del teatro áureo.",
         "explanation_incorrect": "Los demás pertenecen a siglos posteriores o a la culminación barroca."
       },
@@ -1380,12 +1380,12 @@
         "syllabus_ref": "Tema 2: Don Gil de las calzas verdes",
         "statement": "¿Cómo recupera Doña Juana su honor en Don Gil de las calzas verdes?",
         "options": [
-          "Mediante el disfraz masculino de 'Don Gil', la astucia estratégica y el enredo verbal, sin violencia física.",
           "Mediante una rebelión armada popular.",
+          "Renunciando al mundo en un convento.",
           "Mediante un duelo a muerte con Don Martín.",
-          "Renunciando al mundo en un convento."
+          "Mediante el disfraz masculino de 'Don Gil', la astucia estratégica y el enredo verbal, sin violencia física."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Su ingenio la convierte en directora oculta del enredo hasta restituir su matrimonio legítimo.",
         "explanation_incorrect": "No recurre a la violencia ni se retira al convento."
       },
@@ -1397,8 +1397,8 @@
         "options": [
           "La prudencia en la mujer.",
           "La malquerida.",
-          "El sí de las niñas.",
-          "Mariana Pineda."
+          "Mariana Pineda.",
+          "El sí de las niñas."
         ],
         "correct_index": 0,
         "explanation_correct": "La prudencia en la mujer confirma el interés de Tirso por las figuras femeninas inteligentes.",
@@ -1410,12 +1410,12 @@
         "syllabus_ref": "Tema 3: La vida es sueño",
         "statement": "¿Qué reflexión barroca sintetiza el monólogo '¿Qué es la vida? Un frenesí / ¿Qué es la vida? Una ilusión...'?",
         "options": [
-          "El desengaño barroco ante la fugacidad e irrealidad del mundo y del poder, que lleva a Segismundo a elegir obrar bien.",
-          "La defensa del hedonismo sin límites.",
+          "La sátira contra las comedias.",
           "El elogio de la astrología determinista.",
-          "La sátira contra las comedias."
+          "La defensa del hedonismo sin límites.",
+          "El desengaño barroco ante la fugacidad e irrealidad del mundo y del poder, que lleva a Segismundo a elegir obrar bien."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La metáfora del sueño expresa la inestabilidad de lo terrenal y la necesidad de prudencia moral.",
         "explanation_incorrect": "Rechaza el determinismo y el hedonismo."
       },
@@ -1427,8 +1427,8 @@
         "options": [
           "El alcalde de Zalamea.",
           "La dama duende.",
-          "El gran teatro del mundo.",
-          "Fuenteovejuna."
+          "Fuenteovejuna.",
+          "El gran teatro del mundo."
         ],
         "correct_index": 0,
         "explanation_correct": "El alcalde de Zalamea es otra obra maestra de Calderón sobre el honor y la justicia.",
@@ -1440,12 +1440,12 @@
         "syllabus_ref": "Tema 4: El sí de las niñas",
         "statement": "¿Por qué se dice que Don Diego evoluciona psicológicamente en El sí de las niñas?",
         "options": [
-          "Porque pasa de creer legítimo su matrimonio concertado con una joven de 16 años a escuchar la verdad y renunciar en favor de Don Carlos y Paquita.",
+          "Porque no cambia de opinión en toda la obra.",
           "Porque se vuelve tiránico y encierra a Paquita.",
-          "Porque huye de la posada sin pagar.",
-          "Porque no cambia de opinión en toda la obra."
+          "Porque pasa de creer legítimo su matrimonio concertado con una joven de 16 años a escuchar la verdad y renunciar en favor de Don Carlos y Paquita.",
+          "Porque huye de la posada sin pagar."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Su rectificación racional materializa el ideal reformista ilustrado.",
         "explanation_incorrect": "Es un personaje dinámico y moralmente coherente."
       },
@@ -1455,12 +1455,12 @@
         "syllabus_ref": "Tema 4: Neoclasicismo",
         "statement": "¿Qué género popular cultivó Ramón de la Cruz paralelamente al teatro neoclásico en el siglo XVIII?",
         "options": [
-          "El sainete costumbrista.",
-          "El auto sacramental.",
           "El esperpento.",
+          "El auto sacramental.",
+          "El sainete costumbrista.",
           "El teatro del absurdo."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Ramón de la Cruz representó la vertiente castiza popular frente a la reforma culta ilustrada.",
         "explanation_incorrect": "Las demás formas pertenecen a otros siglos."
       },
@@ -1470,12 +1470,12 @@
         "syllabus_ref": "Tema 5: Don Juan Tenorio",
         "statement": "¿Qué simboliza Doña Inés en la Parte Segunda de Don Juan Tenorio?",
         "options": [
-          "La gracia y la fuerza espiritual del amor puro capaz de interceder por la redención de Don Juan ante el juicio divino.",
+          "La astucia del disfraz.",
           "La venganza implacable contra Don Juan.",
-          "La codicia burguesa.",
-          "La astucia del disfraz."
+          "La gracia y la fuerza espiritual del amor puro capaz de interceder por la redención de Don Juan ante el juicio divino.",
+          "La codicia burguesa."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El amor redentor de Doña Inés transforma el desenlace tradicional del mito.",
         "explanation_incorrect": "Quien encarna el castigo es la estatua de Don Gonzalo."
       },
@@ -1485,12 +1485,12 @@
         "syllabus_ref": "Tema 5: Romanticismo",
         "statement": "¿Qué caracteriza el verso en Don Juan Tenorio?",
         "options": [
-          "Polimetría, gran musicalidad, ritmo ágil y tono exaltado y retórico.",
           "Verso libre sin rima.",
           "Prosa sobria neoclásica.",
-          "Silencios constantes."
+          "Silencios constantes.",
+          "Polimetría, gran musicalidad, ritmo ágil y tono exaltado y retórico."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La musicalidad del verso de Zorrilla explica su enorme arraigo popular.",
         "explanation_incorrect": "Está escrita en verso polimétrico, no en prosa ni verso libre."
       },
@@ -1501,9 +1501,9 @@
         "statement": "¿Qué papel cumple el tío Eusebio en La malquerida?",
         "options": [
           "Es el padre del joven asesinado que reclama justicia y mantiene viva la sospecha sobre el entorno de Esteban.",
+          "Es el juez de Madrid.",
           "Es el prometido de Raimunda.",
-          "Es un criado cómico.",
-          "Es el juez de Madrid."
+          "Es un criado cómico."
         ],
         "correct_index": 0,
         "explanation_correct": "Su dolor y desconfianza contribuyen a desenmascarar la verdad oculta.",
@@ -1515,12 +1515,12 @@
         "syllabus_ref": "Tema 6: Benavente",
         "statement": "¿Por qué no es Benavente un autor vanguardista a pesar de su Premio Nobel de 1922?",
         "options": [
-          "Porque mantiene las estructuras lineales y la verosimilitud del realismo burgués del XIX, renovándolo desde la psicología y la ironía sin ruptura formal.",
           "Porque escribió en el siglo XVII.",
           "Porque solo escribía teatro posdramático.",
+          "Porque mantiene las estructuras lineales y la verosimilitud del realismo burgués del XIX, renovándolo desde la psicología y la ironía sin ruptura formal.",
           "Porque nunca estrenó en Madrid."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Representa la transición moderada del realismo burgués al siglo XX.",
         "explanation_incorrect": "Fue un autor de gran éxito comercial en Madrid."
       },
@@ -1530,12 +1530,12 @@
         "syllabus_ref": "Tema 7: Luces de Bohemia",
         "statement": "¿Qué personajes reales de la literatura aparecen o son aludidos directamente en escena en Luces de Bohemia?",
         "options": [
-          "Rubén Darío (y personajes inspirados en la bohemia madrileña, además de la mención a figuras como Bradomín o Víctor Hugo).",
           "Aristóteles y Platón en escena.",
-          "Lope de Vega y Cervantes dialogando en el café.",
-          "Sartre y Camus."
+          "Sartre y Camus.",
+          "Rubén Darío (y personajes inspirados en la bohemia madrileña, además de la mención a figuras como Bradomín o Víctor Hugo).",
+          "Lope de Vega y Cervantes dialogando en el café."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Rubén Darío dialoga con Max Estrella en el café y con el Marqués de Bradomín en el cementerio.",
         "explanation_incorrect": "Los demás no aparecen como personajes en la obra."
       },
@@ -1560,12 +1560,12 @@
         "syllabus_ref": "Tema 8: Yerma",
         "statement": "¿Qué papel cumplen las hermanas de Juan (cuñadas) en Yerma?",
         "options": [
+          "Cantan coplas alegres en París.",
           "Vigilan en silencio a Yerma, simbolizando el encierro doméstico y el control moral patriarcal.",
           "La ayudan a tener un hijo con Víctor.",
-          "Son personajes cómicos.",
-          "Cantan coplas alegres en París."
+          "Son personajes cómicos."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Refuerzan la sensación de prisión asfixiante dentro de la casa.",
         "explanation_incorrect": "Encarnan la opresión silenciosa."
       },
@@ -1575,12 +1575,12 @@
         "syllabus_ref": "Tema 8: Lorca",
         "statement": "¿Qué caracteriza el tiempo dramático en Yerma?",
         "options": [
-          "Un tiempo cíclico ligado a la naturaleza y las estaciones que contrasta la fertilidad del entorno con la esterilidad de la protagonista.",
-          "Diez horas exactas de una noche.",
           "Saltos al siglo XXII.",
-          "Tiempo documental histórico fechado día a día."
+          "Tiempo documental histórico fechado día a día.",
+          "Un tiempo cíclico ligado a la naturaleza y las estaciones que contrasta la fertilidad del entorno con la esterilidad de la protagonista.",
+          "Diez horas exactas de una noche."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El paso cíclico del tiempo agrava la desesperación de Yerma.",
         "explanation_incorrect": "Las diez horas nocturnas corresponden a El sí de las niñas."
       },
@@ -1590,12 +1590,12 @@
         "syllabus_ref": "Tema 9: Ninette y un señor de Murcia",
         "statement": "¿Por qué el conflicto de Ninette y un señor de Murcia es más ideológico que dramático según el temario?",
         "options": [
-          "Porque no hay gran clímax trágico, sino una sucesión amable de choques culturales y morales entre tradición española y libertad parisina.",
           "Porque no hay diálogos.",
-          "Porque trata sobre una guerra civil.",
-          "Porque muere el protagonista."
+          "Porque no hay gran clímax trágico, sino una sucesión amable de choques culturales y morales entre tradición española y libertad parisina.",
+          "Porque muere el protagonista.",
+          "Porque trata sobre una guerra civil."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La comedia avanza suavemente exponiendo mentalidades contrapuestas.",
         "explanation_incorrect": "Es una comedia de costumbres sin violencia ni muerte."
       },
@@ -1605,12 +1605,12 @@
         "syllabus_ref": "Tema 9: Mihura",
         "statement": "¿En qué década se estrenó Ninette y un señor de Murcia?",
         "options": [
-          "En los años sesenta (1964).",
-          "En los años veinte (1920).",
           "En los años treinta (1934).",
-          "En el siglo XIX (1844)."
+          "En los años veinte (1920).",
+          "En el siglo XIX (1844).",
+          "En los años sesenta (1964)."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Se estrenó en 1964, en pleno desarrollismo franquista y apertura turística.",
         "explanation_incorrect": "Las otras fechas corresponden a Valle-Inclán, Lorca y Zorrilla."
       },
@@ -1620,12 +1620,12 @@
         "syllabus_ref": "Tema 10: El tragaluz",
         "statement": "¿Por qué El tragaluz termina de manera abierta?",
         "options": [
-          "Porque Buero traslada al espectador la pregunta ética sobre la memoria y la responsabilidad ante la historia sin ofrecer respuestas cerradas.",
-          "Porque faltaba el último acto.",
           "Porque todos los personajes olvidan lo ocurrido.",
-          "Porque es una comedia ligera."
+          "Porque faltaba el último acto.",
+          "Porque es una comedia ligera.",
+          "Porque Buero traslada al espectador la pregunta ética sobre la memoria y la responsabilidad ante la historia sin ofrecer respuestas cerradas."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El espectador activo debe posicionarse moralmente tras la obra.",
         "explanation_incorrect": "Es un rasgo esencial de su teatro ético."
       },
@@ -1635,12 +1635,12 @@
         "syllabus_ref": "Tema 10: Buero Vallejo",
         "statement": "¿Qué diferencia a Buero Vallejo de Bertolt Brecht respecto a la emoción del público?",
         "options": [
-          "Buero busca implicar emocionalmente al espectador (identificación y efectos de inmersión) para llevarlo a la reflexión ética, mientras Brecht busca el distanciamiento racional.",
-          "Buero prohíbe la emoción.",
+          "No hay ninguna diferencia.",
           "Brecht busca la catarsis sentimental.",
-          "No hay ninguna diferencia."
+          "Buero busca implicar emocionalmente al espectador (identificación y efectos de inmersión) para llevarlo a la reflexión ética, mientras Brecht busca el distanciamiento racional.",
+          "Buero prohíbe la emoción."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Ambos buscan conciencia crítica, pero por vías opuestas (inmersión frente a distanciamiento).",
         "explanation_incorrect": "Es una distinción teórica clave en el teatro del XX."
       },
@@ -1650,12 +1650,12 @@
         "syllabus_ref": "Tema 11: La taberna fantástica",
         "statement": "¿Qué elemento económico concreto en La taberna fantástica ilustra la desesperación de los marginados?",
         "options": [
-          "La venta de su propia sangre a precio fijo para sobrevivir.",
-          "La compra de acciones en bolsa.",
           "La herencia de un palacio.",
-          "El pago de una dote de setenta mil ducados."
+          "El pago de una dote de setenta mil ducados.",
+          "La venta de su propia sangre a precio fijo para sobrevivir.",
+          "La compra de acciones en bolsa."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Paco calcula cuánto dinero saca vendiendo sangre aunque pierda años de vida.",
         "explanation_incorrect": "La dote pertenece a Don Gil de las calzas verdes."
       },
@@ -1665,12 +1665,12 @@
         "syllabus_ref": "Tema 11: Alfonso Sastre",
         "statement": "¿Qué drama histórico de 1965 escribió Alfonso Sastre sobre Miguel Servet?",
         "options": [
-          "La sangre y la ceniza.",
+          "Crónicas romanas.",
           "Escuadra hacia la muerte.",
           "La mordaza.",
-          "Crónicas romanas."
+          "La sangre y la ceniza."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La sangre y la ceniza reflexiona sobre el fanatismo y la intolerancia ideológica.",
         "explanation_incorrect": "Las demás son de Sastre pero sobre otros temas."
       },
@@ -1680,12 +1680,12 @@
         "syllabus_ref": "Tema 12: El triciclo",
         "statement": "¿Qué espacio indeterminado y despojado enmarca la acción de El triciclo?",
         "options": [
-          "Un entorno urbano marginal simplificado (orilla de río/parque), que refuerza la pobreza, el vacío y la desorientación.",
-          "Un palacio cortesano.",
           "Una posada de Alcalá.",
+          "Un palacio cortesano.",
+          "Un entorno urbano marginal simplificado (orilla de río/parque), que refuerza la pobreza, el vacío y la desorientación.",
           "Una cocina burguesa."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Los espacios indefinidos y despojados son típicos de Arrabal y el absurdo.",
         "explanation_incorrect": "No es un espacio realista detallado."
       },
@@ -1697,8 +1697,8 @@
         "options": [
           "Carta de amor.",
           "Pic-Nic.",
-          "El triciclo.",
-          "El cementerio de automóviles."
+          "El cementerio de automóviles.",
+          "El triciclo."
         ],
         "correct_index": 0,
         "explanation_correct": "Carta de amor (1999) vuelve sobre la memoria infantil y materna.",
@@ -1710,12 +1710,12 @@
         "syllabus_ref": "Tema 13: Nina",
         "statement": "¿Por qué Nina evita el dramatismo grandilocuente?",
         "options": [
-          "Porque construye la intensidad desde la contención, las pausas, los pequeños gestos y el subtexto cotidiano.",
-          "Porque es una comedia ligera de risa.",
+          "Porque los personajes son marionetas.",
           "Porque no tiene conflictos.",
-          "Porque los personajes son marionetas."
+          "Porque es una comedia ligera de risa.",
+          "Porque construye la intensidad desde la contención, las pausas, los pequeños gestos y el subtexto cotidiano."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El lirismo contenido y el silencio definen la escritura de José Ramón Fernández.",
         "explanation_incorrect": "Hay conflicto íntimo profundo, pero contenido."
       },
@@ -1727,8 +1727,8 @@
         "options": [
           "La colmena científica o el café de Negrín.",
           "Para quemar la memoria.",
-          "La tierra.",
-          "Imagina."
+          "Imagina.",
+          "La tierra."
         ],
         "correct_index": 0,
         "explanation_correct": "La colmena científica o el café de Negrín (2010) combina memoria histórica y rigor documental poético.",
@@ -1741,8 +1741,8 @@
         "statement": "¿Qué deseo final expresa Harriet frente al uso interesado que hacen de ella el Profesor y el Doctor?",
         "options": [
           "Regresar a las islas Galápagos, recuperando su libertad y dignidad lejos de la manipulación humana.",
-          "Convertirse en catedrática de historia.",
           "Casarse con el Doctor.",
+          "Convertirse en catedrática de historia.",
           "Viajar a París."
         ],
         "correct_index": 0,
@@ -1755,12 +1755,12 @@
         "syllabus_ref": "Tema 14: Juan Mayorga",
         "statement": "¿Qué elemento funciona como metáfora de la Guerra Fría en Reikiavik (2013) de Juan Mayorga?",
         "options": [
-          "El ajedrez.",
-          "Un triciclo.",
           "Un tragaluz.",
-          "Una pared."
+          "Una pared.",
+          "El ajedrez.",
+          "Un triciclo."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La partida entre Fischer y Spassky en 1972 simboliza el enfrentamiento geopolítico.",
         "explanation_incorrect": "Los demás objetos pertenecen a Arrabal, Buero y Pascual."
       },
@@ -1771,8 +1771,8 @@
         "statement": "¿Qué ocurre con la identidad de los personajes en El matrimonio Palavrakis?",
         "options": [
           "Aparece fragmentada y desestabilizada, funcionando más como voces y cuerpos en conflicto extremo que como psicologías estables.",
-          "Es completamente coherente y racional.",
           "Se oculta tras un disfraz masculino de comedia.",
+          "Es completamente coherente y racional.",
           "Se resuelve con una boda feliz."
         ],
         "correct_index": 0,
@@ -1785,12 +1785,12 @@
         "syllabus_ref": "Tema 15: Angélica Liddell",
         "statement": "¿Por qué mezcla Angélica Liddell material confesional/autobiográfico y ficción poética?",
         "options": [
-          "Para generar ambigüedad entre experiencia real y representación escénica, intensificando la verdad emocional y el choque con el público.",
-          "Para respetar el decoro neoclásico.",
           "Para hacer reír sin incomodar.",
-          "Para escribir un tratado histórico objetivo."
+          "Para generar ambigüedad entre experiencia real y representación escénica, intensificando la verdad emocional y el choque con el público.",
+          "Para escribir un tratado histórico objetivo.",
+          "Para respetar el decoro neoclásico."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La exposición íntima convierte el escenario en espacio de verdad brutal.",
         "explanation_incorrect": "Busca incomodar, no tranquilizar."
       },
@@ -1800,12 +1800,12 @@
         "syllabus_ref": "Tema 16: Pared",
         "statement": "¿Qué tema social visibiliza Pared (2004) de Itziar Pascual?",
         "options": [
-          "La violencia doméstica y de género oculta tras los tabiques cotidianos y la complicidad del silencio vecinal.",
-          "La explotación laboral en las minas.",
           "La censura en los corrales de comedias.",
-          "La bohemia literaria."
+          "La explotación laboral en las minas.",
+          "La bohemia literaria.",
+          "La violencia doméstica y de género oculta tras los tabiques cotidianos y la complicidad del silencio vecinal."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Denuncia la invisibilización y normalización de la violencia en el ámbito doméstico.",
         "explanation_incorrect": "Las demás opciones pertenecen a otros ámbitos."
       },
@@ -1815,12 +1815,12 @@
         "syllabus_ref": "Tema 16: Itziar Pascual",
         "statement": "¿Qué caracteriza la estructura dramática de Pared?",
         "options": [
-          "Escenas breves, conversaciones cotidianas, repeticiones y tensión acumulativa progresiva mediante indicios fuera de escena.",
           "Cinco actos neoclásicos.",
-          "Tres jornadas en verso.",
-          "Un único monólogo de choque violento."
+          "Escenas breves, conversaciones cotidianas, repeticiones y tensión acumulativa progresiva mediante indicios fuera de escena.",
+          "Un único monólogo de choque violento.",
+          "Tres jornadas en verso."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La acumulación lenta de silencios y sonidos genera incomodidad creciente.",
         "explanation_incorrect": "No sigue modelos clásicos ni el shock explícito."
       },
@@ -1831,9 +1831,9 @@
         "statement": "¿Qué diferencia esencial existe entre el teatro dramático tradicional y el posdramático?",
         "options": [
           "El posdramático abandona la primacía del texto, la trama lineal y el personaje cerrado en favor de la presencia, el cuerpo, la fragmentación y la mezcla de lenguajes.",
-          "El posdramático exige respetar las tres unidades de Aristóteles.",
           "El posdramático prohíbe el uso de vídeo o danza.",
-          "No existe diferencia alguna."
+          "No existe diferencia alguna.",
+          "El posdramático exige respetar las tres unidades de Aristóteles."
         ],
         "correct_index": 0,
         "explanation_correct": "El desplazamiento del texto-centro a la escena-experiencia define el teatro posdramático.",
@@ -1845,12 +1845,12 @@
         "syllabus_ref": "Tema 4: Moratín",
         "statement": "¿Por qué resultó polémica El sí de las niñas para los sectores conservadores de principios del XIX?",
         "options": [
-          "Porque cuestionaba la autoridad paterna absoluta, la educación represiva en conventos y defendía la libertad de consentimiento femenino.",
           "Porque estaba escrita en verso barroco.",
-          "Porque incluía fantasmas en un cementerio.",
-          "Porque defendía el absolutismo."
+          "Porque cuestionaba la autoridad paterna absoluta, la educación represiva en conventos y defendía la libertad de consentimiento femenino.",
+          "Porque defendía el absolutismo.",
+          "Porque incluía fantasmas en un cementerio."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Su crítica reformista a la educación y al matrimonio impuesto chocó con el conservadurismo e inquisición.",
         "explanation_incorrect": "Las demás características pertenecen al Barroco o Romanticismo."
       },
@@ -1860,12 +1860,12 @@
         "syllabus_ref": "Tema 7: Valle-Inclán",
         "statement": "¿Por qué anticipa Luces de Bohemia el teatro épico de Brecht?",
         "options": [
+          "Porque termina con una boda feliz.",
           "Por su estructura episódica en escenas autónomas y por romper la identificación emocional para provocar distancia crítica.",
-          "Porque está escrita en prosa neoclásica.",
           "Porque defiende la cuarta pared stanislavskiana.",
-          "Porque termina con una boda feliz."
+          "Porque está escrita en prosa neoclásica."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Sus 15 escenas itinerantes y su ironía amarga impiden la empatía sentimental pasiva.",
         "explanation_incorrect": "Se opone a la cuarta pared y al ilusionismo."
       },
@@ -1875,12 +1875,12 @@
         "syllabus_ref": "Tema 10: El tragaluz",
         "statement": "¿Qué representa la dualidad luz / oscuridad en El tragaluz?",
         "options": [
-          "La oposición entre lucidez moral/verdad y ocultación/autoengaño ante el pasado.",
-          "Un simple detalle de decoración sin símbolo.",
           "La alegría festiva de la posguerra.",
-          "El paso de las estaciones agrícolas."
+          "La oposición entre lucidez moral/verdad y ocultación/autoengaño ante el pasado.",
+          "El paso de las estaciones agrícolas.",
+          "Un simple detalle de decoración sin símbolo."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La iluminación escénica acompaña el proceso de revelación de la verdad.",
         "explanation_incorrect": "Tiene un claro valor ético y simbólico."
       },
@@ -1891,8 +1891,8 @@
         "statement": "¿Por qué Juan Mayorga evita el panfleto ideológico en sus obras?",
         "options": [
           "Porque prefiere plantear dilemas morales complejos y abiertos que obliguen al espectador a pensar y posicionarse críticamente.",
-          "Porque no le interesan los temas políticos ni históricos.",
           "Porque escribe únicamente comedias ligeras.",
+          "Porque no le interesan los temas políticos ni históricos.",
           "Porque está prohibido por la ley."
         ],
         "correct_index": 0,

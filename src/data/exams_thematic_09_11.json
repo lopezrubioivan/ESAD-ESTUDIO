@@ -37,12 +37,12 @@
         "syllabus_ref": "Tema 9.1: Mihura en su contexto",
         "statement": "¿En qué contexto histórico y político desarrolló Miguel Mihura su obra teatral?",
         "options": [
+          "En la Transición de los años ochenta.",
           "Durante el franquismo, en un contexto de censura y predominio del teatro comercial.",
           "Durante la Segunda República antes de 1936 exclusivamente.",
-          "En la Ilustración del siglo XVIII.",
-          "En la Transición de los años ochenta."
+          "En la Ilustración del siglo XVIII."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Mihura (1905–1977) estrenó la mayor parte de su teatro durante la dictadura franquista, sorteando la censura mediante el humor.",
         "explanation_incorrect": "Aunque escribió Tres sombreros de copa en 1932, su consagración escénica tuvo lugar en la posguerra franquista."
       },
@@ -52,12 +52,12 @@
         "syllabus_ref": "Tema 9.1: Línea humorística",
         "statement": "¿Con qué otro autor renovador del humor español comparte Mihura la línea del teatro humorístico renovador de posguerra?",
         "options": [
-          "Enrique Jardiel Poncela.",
           "Alfonso Sastre.",
-          "Pedro Calderón de la Barca.",
-          "José Zorrilla."
+          "José Zorrilla.",
+          "Enrique Jardiel Poncela.",
+          "Pedro Calderón de la Barca."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Mihura y Jardiel Poncela renovaron la comedia española introduciendo el absurdo y lo inverosímil frente al costumbrismo tradicional.",
         "explanation_incorrect": "Sastre pertenece al realismo social y político."
       },
@@ -67,12 +67,12 @@
         "syllabus_ref": "Tema 9.2: Mihura frente a Jardiel",
         "statement": "¿En qué se diferencia el humor de Miguel Mihura del de Jardiel Poncela según el temario?",
         "options": [
-          "En que Mihura no construye un mundo completamente disparatado, sino que introduce lo extraño y absurdo suavemente dentro de situaciones cotidianas aparentemente realistas.",
           "En que Mihura solo escribe tragedias rurales en verso.",
           "En que Mihura rechaza todo tipo de humor.",
+          "En que Mihura no construye un mundo completamente disparatado, sino que introduce lo extraño y absurdo suavemente dentro de situaciones cotidianas aparentemente realistas.",
           "En que Jardiel escribió únicamente autos sacramentales."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Mihura trabaja el contraste entre normalidad y extrañeza dentro de estructuras accesibles de comedia burguesa.",
         "explanation_incorrect": "Su humor es más sutil y cotidiano que el disparate desaforado de Jardiel."
       },
@@ -82,12 +82,12 @@
         "syllabus_ref": "Tema 9.2: Poética de Mihura",
         "statement": "¿Qué función cumple el humor en la poética de Miguel Mihura frente a la censura?",
         "options": [
+          "Imita el teatro épico documental de Piscator.",
           "Sirve como herramienta de crítica indirecta que desestabiliza las convenciones morales y revela las contradicciones de una sociedad cerrada.",
           "Sirve únicamente para alabar el régimen político.",
-          "Imita el teatro épico documental de Piscator.",
           "Evita cualquier alusión a la sociedad española."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Bajo apariencia ligera o evasiva, Mihura convierte la risa en reflexión irónica sobre la represión moral y sexual.",
         "explanation_incorrect": "No es mero entretenimiento vacío, sino comedia con subtexto crítico."
       },
@@ -112,12 +112,12 @@
         "syllabus_ref": "Tema 9.5: Secuela de Ninette",
         "statement": "¿Qué obra escribió Mihura en 1966 como continuación de Ninette y un señor de Murcia (1964)?",
         "options": [
+          "La malquerida.",
           "Ninette, modas de París.",
           "Ninette en Murcia.",
-          "La malquerida.",
           "Maribel y la extraña familia."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Tras el éxito de Ninette y un señor de Murcia (1964), Mihura estrenó Ninette, modas de París en 1966.",
         "explanation_incorrect": "Ninette, modas de París es la secuela directa."
       },
@@ -127,12 +127,12 @@
         "syllabus_ref": "Ninette: Argumento",
         "statement": "¿Cuál es el punto de partida argumental de Ninette y un señor de Murcia?",
         "options": [
-          "Andrés, un hombre ingenuo y conservador de Murcia, viaja a París buscando una experiencia vital más libre y conoce a Ninette, una joven moderna y desprejuiciada.",
           "Un grupo de delincuentes se reúne en una taberna marginal.",
-          "Una familia es observada por investigadores del futuro.",
-          "Una joven se disfraza de hombre para perseguir a su prometido."
+          "Una joven se disfraza de hombre para perseguir a su prometido.",
+          "Andrés, un hombre ingenuo y conservador de Murcia, viaja a París buscando una experiencia vital más libre y conoce a Ninette, una joven moderna y desprejuiciada.",
+          "Una familia es observada por investigadores del futuro."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La llegada de Andrés a París y su convivencia con la familia de Ninette generan el choque cultural y moral de la comedia.",
         "explanation_incorrect": "Las demás opciones resumen La taberna fantástica, El tragaluz y Don Gil."
       },
@@ -142,12 +142,12 @@
         "syllabus_ref": "Ninette: Desenlace",
         "statement": "¿Qué sucede finalmente con la evolución del protagonista Andrés?",
         "options": [
-          "Lejos de transformarse profundamente, acaba regresando a su entorno conservador manteniendo en gran medida su mentalidad inicial.",
-          "Se convierte en un líder revolucionario en París.",
           "Muere trágicamente en un duelo.",
-          "Se queda ciego como Max Estrella."
+          "Se convierte en un líder revolucionario en París.",
+          "Se queda ciego como Max Estrella.",
+          "Lejos de transformarse profundamente, acaba regresando a su entorno conservador manteniendo en gran medida su mentalidad inicial."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Andrés vuelve a Murcia casi sin cambiar, lo que subraya irónicamente la fuerza de las convenciones y la inadaptación.",
         "explanation_incorrect": "No hay transformación radical ni tragedia sangrienta."
       },
@@ -157,12 +157,12 @@
         "syllabus_ref": "Ninette: Estructura",
         "statement": "¿Cómo es la estructura dramática de Ninette y un señor de Murcia?",
         "options": [
-          "Tradicional y lineal, dividida en actos, con un conflicto más ideológico/cultural que dramático y una evolución suave sin gran clímax violento.",
-          "Fragmentaria en 15 escenas esperpénticas.",
           "Posdramática sin argumento.",
+          "Fragmentaria en 15 escenas esperpénticas.",
+          "Tradicional y lineal, dividida en actos, con un conflicto más ideológico/cultural que dramático y una evolución suave sin gran clímax violento.",
           "En verso octosílabo en tres jornadas barrocas."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Mihura emplea una estructura de comedia tradicional accesible para introducir el contraste ideológico.",
         "explanation_incorrect": "No hay ruptura formal vanguardista extrema en su etapa madura."
       },
@@ -172,12 +172,12 @@
         "syllabus_ref": "Ninette: Espacio simbólico",
         "statement": "¿Qué valor simbólico adquiere la oposición espacial entre París y Murcia en la obra?",
         "options": [
-          "París simboliza la libertad, la modernidad y la apertura moral frente a Murcia (implícita), símbolo de la tradición cerrada y conservadora.",
-          "París simboliza la dictadura y Murcia la vanguardia.",
+          "Ambos lugares representan el más allá.",
           "El espacio es totalmente irrelevante.",
-          "Ambos lugares representan el más allá."
+          "París simboliza la dictadura y Murcia la vanguardia.",
+          "París simboliza la libertad, la modernidad y la apertura moral frente a Murcia (implícita), símbolo de la tradición cerrada y conservadora."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El contraste geográfico funciona como metáfora de dos mentalidades opuestas en la España de los sesenta.",
         "explanation_incorrect": "El contraste simbólico París/Murcia vertebra toda la comedia."
       },
@@ -188,8 +188,8 @@
         "statement": "¿Qué representan principalmente los personajes de Ninette y un señor de Murcia?",
         "options": [
           "Modelos de pensamiento y mentalidades culturales (Andrés la España tradicional; Ninette la modernidad libre), sin una evolución psicológica profunda.",
-          "Héroes trágicos griegos.",
           "Arquetipos de capa y espada.",
+          "Héroes trágicos griegos.",
           "Personajes colectivos corales."
         ],
         "correct_index": 0,
@@ -202,12 +202,12 @@
         "syllabus_ref": "Ninette: Temas",
         "statement": "¿Cuál de los siguientes temas NO pertenece a Ninette y un señor de Murcia?",
         "options": [
-          "El contraste cultural entre tradición y modernidad.",
           "La represión sexual y moral.",
+          "La Guerra Civil como trauma de violencia armada en una trinchera.",
           "La crítica irónica a la moral burguesa.",
-          "La Guerra Civil como trauma de violencia armada en una trinchera."
+          "El contraste cultural entre tradición y modernidad."
         ],
-        "correct_index": 3,
+        "correct_index": 1,
         "explanation_correct": "Aunque los padres de Ninette son exiliados españoles en París, la obra es una comedia de contraste moral y sexual, no un drama bélico de trincheras.",
         "explanation_incorrect": "Los otros tres temas son centrales en Ninette."
       },
@@ -217,12 +217,12 @@
         "syllabus_ref": "Ninette: Lenguaje y estilo",
         "statement": "¿Qué caracteriza el lenguaje de Ninette y un señor de Murcia?",
         "options": [
-          "Lenguaje natural y coloquial, ironía constante, humor por choque de perspectivas y subtexto crítico.",
-          "Verso culterano conceptista.",
+          "Gritos y sonidos rituales sin sentido.",
           "Prosa solemne neoclásica.",
-          "Gritos y sonidos rituales sin sentido."
+          "Verso culterano conceptista.",
+          "Lenguaje natural y coloquial, ironía constante, humor por choque de perspectivas y subtexto crítico."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El diálogo suena cotidiano y ligero, pero está cargado de intención irónica y doble lectura.",
         "explanation_incorrect": "Está escrita en prosa coloquial de gran agilidad cómica."
       },
@@ -233,9 +233,9 @@
         "statement": "¿Qué detalle irónico añade Mihura sobre la familia de Ninette en París (Pedro y Madame Bernarda)?",
         "options": [
           "Que sus padres son españoles exiliados que viven en París pero conservan costumbres, comidas y manías hispanas (vino de Valdepeñas, sidra, gaita), creando más contraste cómico.",
+          "Que son policías secretos.",
           "Que son nobles franceses del siglo XVII.",
-          "Que no hablan español ni saben qué es España.",
-          "Que son policías secretos."
+          "Que no hablan español ni saben qué es España."
         ],
         "correct_index": 0,
         "explanation_correct": "Pedro y Bernarda mantienen el casticismo español en pleno París, generando situaciones hilarantes con Andrés.",
@@ -247,12 +247,12 @@
         "syllabus_ref": "Ninette: El amigo de Andrés",
         "statement": "¿Quién es el amigo murciano de Andrés que lo anima a viajar a París y lo mete en enredos?",
         "options": [
-          "Armando.",
+          "Simón.",
           "Don Latino.",
           "Frondoso.",
-          "Simón."
+          "Armando."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Armando es el amigo de Andrés que ya conoce París y desencadena los primeros equívocos en la pensión.",
         "explanation_incorrect": "Los demás nombres pertenecen a Valle-Inclán, Lope y Moratín."
       },
@@ -262,12 +262,12 @@
         "syllabus_ref": "Tema 9.2: Lo importante detrás de la palabra",
         "statement": "En el estilo de Mihura, ¿por qué se dice que 'lo importante no es lo que se dice, sino lo que se revela detrás'?",
         "options": [
-          "Porque bajo diálogos cotidianos aparentemente triviales se esconde la crítica a los prejuicios, la hipocresía y la represión.",
-          "Porque los actores hablan en un idioma inventado.",
           "Porque el texto no tiene sentido lógico alguno.",
-          "Porque las acotaciones contradicen siempre al diálogo."
+          "Porque bajo diálogos cotidianos aparentemente triviales se esconde la crítica a los prejuicios, la hipocresía y la represión.",
+          "Porque las acotaciones contradicen siempre al diálogo.",
+          "Porque los actores hablan en un idioma inventado."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El subtexto irónico permite al espectador percibir lo absurdo de ciertas normas sociales sin sermones explícitos.",
         "explanation_incorrect": "El diálogo es lógico y realista en apariencia, con doble fondo crítico."
       },
@@ -278,9 +278,9 @@
         "statement": "¿Cómo es el tiempo dramático en Ninette y un señor de Murcia?",
         "options": [
           "Lineal, sin complejidad ni saltos experimentales.",
-          "Cíclico y mítico.",
           "Superpuesto con el futuro.",
-          "Retrospectivo."
+          "Retrospectivo.",
+          "Cíclico y mítico."
         ],
         "correct_index": 0,
         "explanation_correct": "La obra sigue una cronología lineal clara durante la estancia de Andrés en París.",
@@ -292,12 +292,12 @@
         "syllabus_ref": "Ninette: Valoración",
         "statement": "¿Qué papel ocupa Ninette y un señor de Murcia dentro de la trayectoria de Mihura?",
         "options": [
-          "Es el mejor ejemplo de su etapa madura, combinando accesibilidad comercial, humor cultural y crítica sutil a la España franquista.",
           "Es su primera obra juvenil rechazada por el público.",
           "Es una tragedia rural.",
-          "Es un drama histórico medieval."
+          "Es un drama histórico medieval.",
+          "Es el mejor ejemplo de su etapa madura, combinando accesibilidad comercial, humor cultural y crítica sutil a la España franquista."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Representa la madurez de Mihura en los años sesenta, cuando logra aunar éxito de público e ironía crítica.",
         "explanation_incorrect": "Su obra juvenil rupturista fue Tres sombreros de copa."
       },
@@ -307,12 +307,12 @@
         "syllabus_ref": "Ninette: Apartes al público",
         "statement": "En el Acto I de Ninette, ¿qué recurso teatral clásico utiliza Andrés en ocasiones al quedarse momentáneamente solo o reflexionar?",
         "options": [
-          "Dirigirse directamente al público con confidencias cómicas que rompen suavemente la cuarta pared.",
           "Cantar arias de ópera en italiano.",
           "Leer estadísticas económicas.",
-          "Recitar décimas calderonianas."
+          "Recitar décimas calderonianas.",
+          "Dirigirse directamente al público con confidencias cómicas que rompen suavemente la cuarta pared."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Las confidencias de Andrés al público refuerzan su ingenuidad y la complicidad cómica con el espectador.",
         "explanation_incorrect": "Es un recurso cómico directo y accesible."
       },
@@ -338,9 +338,9 @@
         "statement": "¿Qué simboliza la incapacidad de Andrés para adaptarse plenamente a la vida parisina?",
         "options": [
           "El peso de la educación moral tradicional española y el miedo al cambio real más allá de la aventura pasajera.",
-          "Su odio hacia el idioma francés.",
+          "Su pobreza extrema.",
           "Su deseo de convertirse en artista vanguardista.",
-          "Su pobreza extrema."
+          "Su odio hacia el idioma francés."
         ],
         "correct_index": 0,
         "explanation_correct": "Andrés desea la libertad en teoría, pero cuando la vive de cerca se siente desbordado y prefiere volver a su rutina murciana.",
@@ -352,12 +352,12 @@
         "syllabus_ref": "Ninette: Trabajo de Ninette",
         "statement": "¿Dónde trabaja Ninette en París, detalle que refuerza su imagen moderna y urbana?",
         "options": [
-          "En las Galerías Lafayette.",
-          "En una finca rural castellana.",
           "En un convento de Guadalajara.",
-          "En una taberna de Madrid."
+          "En una taberna de Madrid.",
+          "En una finca rural castellana.",
+          "En las Galerías Lafayette."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Su trabajo en las Galerías Lafayette simboliza la sociedad de consumo, la moda y la independencia laboral femenina frente al modelo tradicional español.",
         "explanation_incorrect": "Los demás lugares corresponden a otras obras del temario."
       },
@@ -369,8 +369,8 @@
         "options": [
           "Se adelanta parcialmente con Tres sombreros de copa en 1932, pero en su etapa madura integra una lógica suavemente absurda dentro de comedias accesibles.",
           "Copia literalmente Esperando a Godot en 1964.",
-          "Rechaza cualquier rasgo de ilogicidad en el diálogo.",
-          "Escribió todas sus obras en francés."
+          "Escribió todas sus obras en francés.",
+          "Rechaza cualquier rasgo de ilogicidad en el diálogo."
         ],
         "correct_index": 0,
         "explanation_correct": "Mihura es un precursor original del humor absurdo en España que luego suavizó para conectar con el público comercial.",
@@ -384,8 +384,8 @@
         "options": [
           "No es solo evasión: evidencia las contradicciones sociales y convierte la risa en una forma de reflexión amable pero crítica.",
           "Sirve para ocultar por completo cualquier tema serio.",
-          "Produce terror ritual artaudiano.",
-          "Es un efecto involuntario sin intención autoral."
+          "Es un efecto involuntario sin intención autoral.",
+          "Produce terror ritual artaudiano."
         ],
         "correct_index": 0,
         "explanation_correct": "Mihura demuestra que la comedia puede ser vehículo de crítica social inteligente.",
@@ -397,12 +397,12 @@
         "syllabus_ref": "Ninette: Relación amorosa",
         "statement": "¿Qué actitud muestra Ninette ante el matrimonio y el amor en contraste con Andrés?",
         "options": [
-          "Espontánea, libre de prejuicios y desvinculada del convencionalismo rígido del noviazgo tradicional.",
+          "Sometida ciegamente a la voluntad de su madre.",
           "Obsesionada con casarse por la iglesia al día siguiente.",
           "Aterrorizada ante cualquier contacto humano.",
-          "Sometida ciegamente a la voluntad de su madre."
+          "Espontánea, libre de prejuicios y desvinculada del convencionalismo rígido del noviazgo tradicional."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Ninette representa una sexualidad y afectividad más libres y naturales.",
         "explanation_incorrect": "Es el polo opuesto al puritanismo tradicional."
       },
@@ -412,12 +412,12 @@
         "syllabus_ref": "Ninette: El tobillo de Andrés",
         "statement": "¿Qué incidente físico retiene a Andrés encerrado en la pensión de los padres de Ninette durante buena parte de la obra?",
         "options": [
-          "Una torcedura/lesión en el tobillo que le impide salir a recorrer París.",
-          "Una ceguera repentina.",
           "Una herida de duelo a espada.",
-          "Una enfermedad contagiosa."
+          "Una torcedura/lesión en el tobillo que le impide salir a recorrer París.",
+          "Una enfermedad contagiosa.",
+          "Una ceguera repentina."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La lesión en el tobillo justifica de forma cómica y verosímil que Andrés apenas salga a la calle en París y viva encerrado en la pensión.",
         "explanation_incorrect": "Es un recurso cómico de ironía situacional: viaja a París y no ve la ciudad."
       },
@@ -427,12 +427,12 @@
         "syllabus_ref": "Tema 9.4: Rasgos formales",
         "statement": "¿Qué expresión del temario define mejor a los personajes de Mihura?",
         "options": [
-          "'Personajes verosímiles, pero desajustados'.",
           "'Marionetas constructivistas'.",
+          "'Personajes verosímiles, pero desajustados'.",
           "'Héroes románticos satánicos'.",
           "'Víctimas del destino astrológico'."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Parecen personas reales de su tiempo, pero su lógica o sus reacciones chocan cómicamente con lo esperado.",
         "explanation_incorrect": "Las demás descripciones corresponden a Meyerhold, Zorrilla y Calderón."
       },
@@ -443,9 +443,9 @@
         "statement": "¿Qué diferencia el tratamiento del choque de mentalidades en Mihura respecto al de Moratín en El sí de las niñas?",
         "options": [
           "Moratín busca la reforma moral seria y didáctica mediante la razón; Mihura utiliza la ironía, el absurdo suave y la comicidad cotidiana sin sermones.",
-          "Moratín escribe comedias disparatadas y Mihura tragedias.",
           "Ambos pertenecen al mismo siglo XVIII.",
-          "Mihura respeta la unidad de lugar en una posada de Alcalá."
+          "Mihura respeta la unidad de lugar en una posada de Alcalá.",
+          "Moratín escribe comedias disparatadas y Mihura tragedias."
         ],
         "correct_index": 0,
         "explanation_correct": "Aunque ambos observan costumbres, Moratín moraliza desde la razón ilustrada y Mihura ironiza desde la comedia moderna.",
@@ -457,12 +457,12 @@
         "syllabus_ref": "Ninette: La España de los 60",
         "statement": "¿Por qué París tenía un atractivo mítico para el español medio de los años sesenta reflejado en Andrés?",
         "options": [
-          "Porque representaba la libertad política, cultural y sexual frente al aislamiento y puritanismo de la España franquista.",
-          "Porque en España estaba prohibido hablar de amor en el teatro.",
           "Porque París era la capital del Siglo de Oro.",
+          "Porque en España estaba prohibido hablar de amor en el teatro.",
+          "Porque representaba la libertad política, cultural y sexual frente al aislamiento y puritanismo de la España franquista.",
           "Porque allí vivían los Reyes Católicos."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "En el imaginario español del desarrollismo franquista, cruzar los Pirineos hacia París simbolizaba escapar de la represión.",
         "explanation_incorrect": "El mito de París en los sesenta explica toda la premisa de la obra."
       },
@@ -472,12 +472,12 @@
         "syllabus_ref": "Ninette: División externa",
         "statement": "¿Cómo está dividida externamente Ninette y un señor de Murcia?",
         "options": [
-          "En dos actos (el primero dividido en un prólogo y dos cuadros).",
+          "En tres jornadas en verso.",
           "En quince escenas esperpénticas.",
           "En cinco actos clásicos.",
-          "En tres jornadas en verso."
+          "En dos actos (el primero dividido en un prólogo y dos cuadros)."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Se estructura en dos actos con prólogo y cuadros, manteniendo agilidad escénica.",
         "explanation_incorrect": "No sigue las tres jornadas barrocas ni los cinco actos."
       },
@@ -487,12 +487,12 @@
         "syllabus_ref": "Tema 9.1: Teatro comercial vs crítico",
         "statement": "¿Qué vía intermedia representa Miguel Mihura en la posguerra española?",
         "options": [
-          "Entre el teatro comercial de evasión y las formas modernas del humor absurdo y la crítica de costumbres.",
           "Entre el teatro griego y el auto sacramental.",
           "Entre el naturalismo de Zola y el esperpento.",
+          "Entre el teatro comercial de evasión y las formas modernas del humor absurdo y la crítica de costumbres.",
           "Entre Brecht y Artaud."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Mihura logró triunfar en circuitos comerciales sin renunciar a una mirada irónica y moderna.",
         "explanation_incorrect": "Su singularidad radica en esa vía media accesible pero lúcida."
       },
@@ -502,12 +502,12 @@
         "syllabus_ref": "Ninette: Ironía sobre el turismo",
         "statement": "¿Qué paradoja cómica encarna el personaje de Pedro (el padre de Ninette) respecto a la Torre Eiffel?",
         "options": [
-          "Dice que al pasar junto a la Torre Eiffel se tapa los ojos porque los franceses tampoco van a oírle tocar la gaita, ridiculizando el chauvinismo cerrado.",
-          "Trabaja como arquitecto jefe de la Torre Eiffel.",
+          "Quiere comprarla para llevarla a Murcia.",
           "Vive en lo alto de la torre.",
-          "Quiere comprarla para llevarla a Murcia."
+          "Dice que al pasar junto a la Torre Eiffel se tapa los ojos porque los franceses tampoco van a oírle tocar la gaita, ridiculizando el chauvinismo cerrado.",
+          "Trabaja como arquitecto jefe de la Torre Eiffel."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La ocurrencia absurda de Pedro satiriza el orgullo localista y la cerrazón cultural.",
         "explanation_incorrect": "Es uno de los gags más representativos del humor mihuriano."
       },
@@ -517,12 +517,12 @@
         "syllabus_ref": "Ninette: Diálogo realista",
         "statement": "¿Por qué se afirma que el diálogo de Ninette es 'aparentemente realista'?",
         "options": [
-          "Porque suena natural y cotidiano en la superficie, pero introduce lógicas insólitas, exageraciones irónicas y giros inesperados.",
-          "Porque es una grabación documental real.",
           "Porque está escrito en verso alejandrino.",
-          "Porque carece de humor."
+          "Porque carece de humor.",
+          "Porque suena natural y cotidiano en la superficie, pero introduce lógicas insólitas, exageraciones irónicas y giros inesperados.",
+          "Porque es una grabación documental real."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Mihura parte de la conversación cotidiana para deslizar en ella la extrañeza humorística.",
         "explanation_incorrect": "No es un documental ni está en verso."
       },
@@ -532,12 +532,12 @@
         "syllabus_ref": "Ninette: Evolución suave",
         "statement": "¿Por qué afirma el temario que en Ninette 'no hay gran clímax, sino evolución suave'?",
         "options": [
+          "Porque termina con la muerte de todos.",
           "Porque el conflicto es ideológico y de contraste de costumbres, desarrollándose mediante situaciones cómicas cotidianas sin catástrofe trágica.",
-          "Porque la obra se interrumpe a mitad del primer acto.",
           "Porque no pasa nada ni hablan los personajes.",
-          "Porque termina con la muerte de todos."
+          "Porque la obra se interrumpe a mitad del primer acto."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El ritmo de comedia de costumbres privilegia el enredo amable y la observación irónica sobre la tensión trágica.",
         "explanation_incorrect": "Es una comedia completa, pero sin clímax trágico."
       },
@@ -548,9 +548,9 @@
         "statement": "¿Cómo aparece el tema de la incomunicación en Ninette y un señor de Murcia?",
         "options": [
           "A través de los malentendidos culturales y morales entre Andrés y el entorno parisino, que hablan idiomas distintos en lo vital.",
-          "Porque los personajes son mudos.",
           "Mediante gritos rituales sin palabras.",
-          "Por un fallo eléctrico."
+          "Por un fallo eléctrico.",
+          "Porque los personajes son mudos."
         ],
         "correct_index": 0,
         "explanation_correct": "La incomprensión mutua entre mentalidad tradicional y libertad moderna genera gran parte de la comicidad.",
@@ -562,12 +562,12 @@
         "syllabus_ref": "Ninette: Crítica a la doble moral",
         "statement": "¿Qué aspecto de la sociedad española de los sesenta queda en evidencia con la actitud de Andrés?",
         "options": [
-          "La doble moral: rigidez puritana en público y deseo reprimido o hipocresía en privado.",
           "El exceso de libertad sexual en Murcia.",
           "La ausencia total de prejuicios.",
+          "La doble moral: rigidez puritana en público y deseo reprimido o hipocresía en privado.",
           "El desprecio por el dinero."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Andrés defiende la moral estricta pero viaja a París buscando aventuras fáciles, revelando la hipocresía de la época.",
         "explanation_incorrect": "Es una sátira amable pero certera de la doble moral."
       },
@@ -577,12 +577,12 @@
         "syllabus_ref": "Tema 9.2: Comedia burguesa",
         "statement": "¿Qué conserva Mihura de la comedia burguesa tradicional en Ninette?",
         "options": [
+          "La unidad de lugar en una posada del siglo XVIII.",
           "La estructura lineal en actos, el espacio doméstico reconocible (la sala de la pensión) y la accesibilidad para el público.",
-          "La defensa acrítica de todos los valores conservadores.",
           "El uso del verso octosílabo.",
-          "La unidad de lugar en una posada del siglo XVIII."
+          "La defensa acrítica de todos los valores conservadores."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Mantiene un marco formal tradicional y accesible como vehículo para su humor crítico.",
         "explanation_incorrect": "No defiende acríticamente los valores conservadores ni usa verso."
       },
@@ -592,12 +592,12 @@
         "syllabus_ref": "Ninette: Madame Bernarda",
         "statement": "¿Qué actitud adopta Madame Bernarda, madre de Ninette, ante la relación de su hija con Andrés?",
         "options": [
-          "Pragmática y protectora de su hogar, participando de la convivencia pintoresca de la pensión junto a Pedro.",
           "Exige un duelo a muerte.",
-          "Encierra a Ninette en un convento.",
-          "Abandona París inmediatamente."
+          "Abandona París inmediatamente.",
+          "Pragmática y protectora de su hogar, participando de la convivencia pintoresca de la pensión junto a Pedro.",
+          "Encierra a Ninette en un convento."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Los padres de Ninette completan el cuadro cómico de una familia española exiliada adaptada a su modo a París.",
         "explanation_incorrect": "No hay encerramiento conventual ni duelo."
       },
@@ -607,12 +607,12 @@
         "syllabus_ref": "Tema 9.1: Censura franquista",
         "statement": "¿Por qué la obra de Mihura resultó tan significativa bajo la dictadura franquista?",
         "options": [
+          "Porque solo se representó en secreto en sótanos.",
           "Porque demostró que el humor y la ironía podían cuestionar la moral oficial y el inmovilismo social sorteando la censura.",
-          "Porque fue prohibida durante cien años.",
           "Porque defendía la censura en sus prólogos.",
-          "Porque solo se representó en secreto en sótanos."
+          "Porque fue prohibida durante cien años."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Su inteligencia escénica le permitió estrenar en teatros comerciales manteniendo una mirada irónica sobre su tiempo.",
         "explanation_incorrect": "Fue un autor de enorme éxito en los escenarios comerciales."
       },
@@ -622,12 +622,12 @@
         "syllabus_ref": "Ninette: Síntesis",
         "statement": "¿Qué resume mejor la esencia de Ninette y un señor de Murcia?",
         "options": [
-          "Una comedia accesible basada en el contraste cultural entre la España tradicional y la modernidad parisina, donde la risa desvela contradicciones morales.",
-          "Una tragedia existencialista sobre la Guerra Civil.",
           "Un esperpento grotesco sobre la muerte.",
-          "Un drama rural sobre la esterilidad."
+          "Una tragedia existencialista sobre la Guerra Civil.",
+          "Un drama rural sobre la esterilidad.",
+          "Una comedia accesible basada en el contraste cultural entre la España tradicional y la modernidad parisina, donde la risa desvela contradicciones morales."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Aúna humor cultural, ironía constante y crítica suave a la represión moral.",
         "explanation_incorrect": "Las otras opciones describen a Buero, Valle-Inclán y Lorca."
       }
@@ -671,12 +671,12 @@
         "syllabus_ref": "Tema 10.1: Buero en su contexto",
         "statement": "¿Qué experiencia biográfica de la Guerra Civil marcó profundamente la temática de culpa, memoria y prisión en Antonio Buero Vallejo?",
         "options": [
-          "Combatió en el bando republicano, fue encarcelado tras la victoria franquista y pasó varios años en prisión.",
-          "Se exilió en París en 1820.",
+          "Nunca vivió en España durante el franquismo.",
           "Fue dramaturgo oficial de la corte de Felipe IV.",
-          "Nunca vivió en España durante el franquismo."
+          "Se exilió en París en 1820.",
+          "Combatió en el bando republicano, fue encarcelado tras la victoria franquista y pasó varios años en prisión."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Buero (1916–2000) sufrió prisión tras la Guerra Civil, experiencia que impregna su reflexión sobre la memoria y la responsabilidad.",
         "explanation_incorrect": "Permaneció en España y estrenó dentro del sistema teatral franquista."
       },
@@ -686,12 +686,12 @@
         "syllabus_ref": "Tema 10.2: Realismo simbólico",
         "statement": "¿Cómo se denomina la poética fundamental creada por Antonio Buero Vallejo?",
         "options": [
-          "Realismo simbólico.",
-          "Esperpento grotesco.",
           "Movimiento Pánico.",
-          "Teatro posdramático puro."
+          "Esperpento grotesco.",
+          "Teatro posdramático puro.",
+          "Realismo simbólico."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Buero combina situaciones y personajes realistas verosímiles con elementos escénicos simbólicos que amplían el sentido y sortean la censura.",
         "explanation_incorrect": "El esperpento es de Valle-Inclán y el Movimiento Pánico de Arrabal."
       },
@@ -701,12 +701,12 @@
         "syllabus_ref": "Tema 10.2: Tragedia esperanzada",
         "statement": "¿Qué significa el concepto bueriano de 'tragedia esperanzada'?",
         "options": [
-          "Que sus obras parten de situaciones duras de injusticia o fracaso, pero no cierran el sentido sino que dejan abierta una posibilidad de toma de conciencia y cambio.",
-          "Que todas sus tragedias terminan con una boda cómica.",
+          "Que los personajes son siempre optimistas e ingenuos.",
           "Que niega la existencia de conflictos trágicos.",
-          "Que los personajes son siempre optimistas e ingenuos."
+          "Que todas sus tragedias terminan con una boda cómica.",
+          "Que sus obras parten de situaciones duras de injusticia o fracaso, pero no cierran el sentido sino que dejan abierta una posibilidad de toma de conciencia y cambio."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La esperanza en Buero no es optimismo fácil, sino responsabilidad ética y posibilidad de lucidez ante la realidad.",
         "explanation_incorrect": "Mantiene la gravedad trágica pero abierta a la reflexión moral."
       },
@@ -716,12 +716,12 @@
         "syllabus_ref": "Tema 10.2: Efectos de inmersión",
         "statement": "¿Qué función ética cumplen los 'efectos de inmersión' en el teatro de Buero Vallejo?",
         "options": [
-          "Hacen que el espectador experimente físicamente las limitaciones sensoriales o perceptivas de los personajes para implicarlo en el conflicto.",
-          "Sirven para mojar al público con agua real.",
           "Buscan distanciar fríamente al espectador como en Brecht.",
-          "Sustituyen los diálogos por música."
+          "Sustituyen los diálogos por música.",
+          "Hacen que el espectador experimente físicamente las limitaciones sensoriales o perceptivas de los personajes para implicarlo en el conflicto.",
+          "Sirven para mojar al público con agua real."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "A diferencia del distanciamiento brechtiano, Buero busca que el público 'viva' desde dentro la limitación (ceguera, encierro, obsesión) para reflexionar.",
         "explanation_incorrect": "Su función es inmersiva y ética, no de distanciamiento épico frío."
       },
@@ -731,12 +731,12 @@
         "syllabus_ref": "Tema 10.3: La ceguera simbólica",
         "statement": "¿Qué simboliza habitualmente la ceguera o limitación física en las obras de Buero Vallejo?",
         "options": [
-          "La incapacidad o negativa moral de los seres humanos para ver, comprender o aceptar la verdad de la realidad.",
-          "Un simple recurso cómico de farsa.",
           "Un defecto técnico de iluminación.",
+          "Un simple recurso cómico de farsa.",
+          "La incapacidad o negativa moral de los seres humanos para ver, comprender o aceptar la verdad de la realidad.",
           "La superioridad física sobre los demás."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "No querer ver o ver solo parcialmente funciona como metáfora de la evasión moral y la autojustificación.",
         "explanation_incorrect": "Tiene un hondo valor simbólico y ético."
       },
@@ -746,12 +746,12 @@
         "syllabus_ref": "Tema 10.5: Obras de Buero Vallejo",
         "statement": "¿Con qué obra de 1949 inició Buero Vallejo su consagración en la posguerra española?",
         "options": [
-          "Historia de una escalera.",
-          "Escuadra hacia la muerte.",
           "Tres sombreros de copa.",
-          "La taberna fantástica."
+          "La taberna fantástica.",
+          "Escuadra hacia la muerte.",
+          "Historia de una escalera."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Historia de una escalera (1949) abrió el camino del realismo comprometido en la posguerra.",
         "explanation_incorrect": "Escuadra hacia la muerte y La taberna fantástica son de Alfonso Sastre; Tres sombreros de copa de Mihura."
       },
@@ -762,9 +762,9 @@
         "statement": "¿Cuál de las siguientes obras NO pertenece a Antonio Buero Vallejo?",
         "options": [
           "La mordaza.",
-          "En la ardiente oscuridad.",
+          "Un soñador para un pueblo.",
           "El concierto de San Ovidio.",
-          "Un soñador para un pueblo."
+          "En la ardiente oscuridad."
         ],
         "correct_index": 0,
         "explanation_correct": "La mordaza (1954) es de Alfonso Sastre; las otras tres son obras clave de Buero Vallejo.",
@@ -776,12 +776,12 @@
         "syllabus_ref": "El tragaluz: Fecha",
         "statement": "¿En qué año se estrenó El tragaluz?",
         "options": [
+          "En 1985.",
           "En 1967.",
-          "En 1949.",
           "En 1934.",
-          "En 1985."
+          "En 1949."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El tragaluz se estrenó en 1967 en plena madurez creativa de Buero Vallejo.",
         "explanation_incorrect": "1949 es Historia de una escalera y 1985 el estreno de La taberna fantástica."
       },
@@ -791,12 +791,12 @@
         "syllabus_ref": "El tragaluz: Argumento",
         "statement": "¿Qué acontecimiento traumático ocurrido durante la Guerra Civil divide moralmente a los hermanos Vicente y Mario?",
         "options": [
-          "En la huida tras la guerra, Vicente subió a un tren dejando atrás a su familia y llevándose las provisiones, lo que provocó la muerte de su hermana pequeña.",
           "Mario traicionó a Vicente entregándolo a la policía en París.",
           "Ambos lucharon en bandos opuestos en el siglo XIX.",
+          "En la huida tras la guerra, Vicente subió a un tren dejando atrás a su familia y llevándose las provisiones, lo que provocó la muerte de su hermana pequeña.",
           "Vicente incendió la casa familiar por accidente."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La decisión egoísta de Vicente de subir al tren marca la culpa oculta que separa la trayectoria de ambos hermanos.",
         "explanation_incorrect": "El episodio del tren es el núcleo traumático del pasado familiar."
       },
@@ -806,12 +806,12 @@
         "syllabus_ref": "El tragaluz: Marco metateatral",
         "statement": "¿Qué recurso estructural innovador enmarca la acción de El tragaluz?",
         "options": [
-          "Unos investigadores del futuro (Él y Ella) observan y reconstruyen la vida de la familia como si fuera un experimento histórico.",
           "Un coro de lavanderas comenta la acción en verso.",
-          "Un apuntador interrumpe para corregir errores.",
-          "El público sube a votar el final."
+          "Unos investigadores del futuro (Él y Ella) observan y reconstruyen la vida de la familia como si fuera un experimento histórico.",
+          "El público sube a votar el final.",
+          "Un apuntador interrumpe para corregir errores."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Los Investigadores del futuro introducen una dimensión metateatral y una distancia reflexiva crítica.",
         "explanation_incorrect": "Es uno de los dispositivos escénicos más originales de Buero."
       },
@@ -821,12 +821,12 @@
         "syllabus_ref": "El tragaluz: Símbolo del tragaluz",
         "statement": "¿Qué simboliza el 'tragaluz' del sótano en la obra?",
         "options": [
-          "Una visión limitada, parcial y fragmentaria de la realidad y de la historia (solo se ven las piernas de quienes pasan por la calle).",
-          "La riqueza económica de la familia.",
+          "Un espejo cóncavo esperpéntico.",
           "La libertad absoluta sin obstáculos.",
-          "Un espejo cóncavo esperpéntico."
+          "La riqueza económica de la familia.",
+          "Una visión limitada, parcial y fragmentaria de la realidad y de la historia (solo se ven las piernas de quienes pasan por la calle)."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El tragaluz es metáfora de cómo los seres humanos perciben de forma incompleta o deformada el mundo y el pasado.",
         "explanation_incorrect": "El sótano con el tragaluz subraya la limitación y el encierro."
       },
@@ -836,12 +836,12 @@
         "syllabus_ref": "El tragaluz: Personaje de Vicente",
         "statement": "¿Qué representa el personaje de Vicente?",
         "options": [
-          "La adaptación oportunista al sistema, el éxito profesional y social construido sobre la negación y el olvido del pasado.",
-          "La parálisis ética y el rechazo del mundo moderno.",
           "La locura traumática sin habla.",
+          "La parálisis ética y el rechazo del mundo moderno.",
+          "La adaptación oportunista al sistema, el éxito profesional y social construido sobre la negación y el olvido del pasado.",
           "La inocencia campesina."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Vicente es el triunfador que autojustifica su egoísmo pasado hasta que la confrontación familiar derrumba su relato.",
         "explanation_incorrect": "Quien encarna la parálisis ética ligada a la memoria es Mario."
       },
@@ -851,12 +851,12 @@
         "syllabus_ref": "El tragaluz: Personaje de Mario",
         "statement": "¿Qué encarna Mario frente a su hermano Vicente?",
         "options": [
-          "La memoria, la conciencia moral y la resistencia ética frente al sistema, aunque marcado por cierta parálisis e impotencia.",
           "La ambición empresarial sin escrúpulos.",
-          "La indiferencia total ante el sufrimiento de sus padres.",
-          "El cinismo cómico."
+          "La memoria, la conciencia moral y la resistencia ética frente al sistema, aunque marcado por cierta parálisis e impotencia.",
+          "El cinismo cómico.",
+          "La indiferencia total ante el sufrimiento de sus padres."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Mario permanece en el sótano junto a sus padres, encarnando la fidelidad a la memoria frente al olvido interesado de Vicente.",
         "explanation_incorrect": "Buero tampoco idealiza a Mario, mostrando su estancamiento."
       },
@@ -866,12 +866,12 @@
         "syllabus_ref": "El tragaluz: Personaje del Padre",
         "statement": "¿Qué manifiesta la conducta obsesiva del Padre en El tragaluz (recortando figuras de postales y preguntando '¿Quién es ese?')?",
         "options": [
+          "Su deseo de viajar a París.",
           "El trauma profundo por la muerte de su hija y su incapacidad de asumir la realidad brutal de la historia y la culpa.",
-          "Un pasatiempo artístico alegre sin trasfondo.",
           "Su profesión de periodista moderno.",
-          "Su deseo de viajar a París."
+          "Un pasatiempo artístico alegre sin trasfondo."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El padre está atrapado en el trauma de la guerra; su obsesión por identificar a cada persona en las postales expresa la pregunta ética por la identidad y la responsabilidad.",
         "explanation_incorrect": "Su aparente locura encierra una profunda lucidez simbólica."
       },
@@ -881,12 +881,12 @@
         "syllabus_ref": "El tragaluz: Personaje de Encarna",
         "statement": "¿Qué función simbólica cumple el personaje de Encarna (secretaria y amante de Vicente, vinculada también a Mario)?",
         "options": [
-          "Introduce una dimensión de futuro y posibilidad de cambio vinculada a Mario, siendo víctima también de las contradicciones de Vicente.",
           "Es la madre de los dos hermanos.",
+          "Es la dueña de la taberna.",
           "Es una investigadora del siglo XXX.",
-          "Es la dueña de la taberna."
+          "Introduce una dimensión de futuro y posibilidad de cambio vinculada a Mario, siendo víctima también de las contradicciones de Vicente."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Encarna queda embarazada y abre al final una perspectiva de futuro y regeneración junto a Mario.",
         "explanation_incorrect": "La madre es un personaje distinto, silencioso y sufrido."
       },
@@ -897,9 +897,9 @@
         "statement": "¿Qué tres niveles temporales se superponen en El tragaluz?",
         "options": [
           "El pasado traumático que se reconstruye, el presente de los personajes y el futuro desde el que observan los investigadores.",
+          "Solo el tiempo mítico de las estaciones.",
           "Únicamente diez horas de una noche.",
-          "Tres siglos de la Edad Media.",
-          "Solo el tiempo mítico de las estaciones."
+          "Tres siglos de la Edad Media."
         ],
         "correct_index": 0,
         "explanation_correct": "El tiempo no es lineal simple, sino un proceso complejo de reconstrucción de la memoria histórica.",
@@ -912,9 +912,9 @@
         "statement": "¿Qué simboliza el sonido recurrente del tren en El tragaluz?",
         "options": [
           "El momento decisivo del pasado, símbolo de elección moral, huida, ruptura y culpa persistente.",
+          "Un adorno realista sin significado.",
           "El progreso turístico de los años sesenta.",
-          "La llegada de unos invitados a una boda.",
-          "Un adorno realista sin significado."
+          "La llegada de unos invitados a una boda."
         ],
         "correct_index": 0,
         "explanation_correct": "El tren actúa como efecto sonoro inmersivo y símbolo constante de la decisión irreversible de Vicente.",
@@ -926,12 +926,12 @@
         "syllabus_ref": "El tragaluz: Desenlace",
         "statement": "¿Cómo concluye El tragaluz?",
         "options": [
-          "Con un desenlace trágico y abierto (el padre mata a Vicente, pero el conflicto ético se traslada al espectador para que juzgue y tome conciencia).",
           "Con el perdón alegre y una fiesta familiar.",
-          "Con la huida de todos a América.",
-          "Con Vicente recibiendo un premio nacional."
+          "Con Vicente recibiendo un premio nacional.",
+          "Con un desenlace trágico y abierto (el padre mata a Vicente, pero el conflicto ético se traslada al espectador para que juzgue y tome conciencia).",
+          "Con la huida de todos a América."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El final abierto interpela directamente al espectador sobre el presente y el pasado sin ofrecer respuestas fáciles.",
         "explanation_incorrect": "No es un final feliz ni cerrado."
       },
@@ -941,12 +941,12 @@
         "syllabus_ref": "El tragaluz: Lenguaje y estilo",
         "statement": "¿Cómo es el lenguaje de El tragaluz?",
         "options": [
+          "Basado en chistes absurdos de bulevar.",
           "Aparentemente sencillo y realista, pero cargado de subtexto ético, silencios significativos, repeticiones obsesivas y elementos simbólicos.",
           "Lleno de neologismos surrealistas incomprensibles.",
-          "Escrito en verso polimétrico.",
-          "Basado en chistes absurdos de bulevar."
+          "Escrito en verso polimétrico."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Permite una doble lectura: inmediata (drama familiar comprensible) y reflexiva (alegoría moral e histórica).",
         "explanation_incorrect": "No es absurdo ni comedia de bulevar."
       },
@@ -956,12 +956,12 @@
         "syllabus_ref": "Tema 10.1: Buero frente a Sastre",
         "statement": "¿En qué se diferenció la estrategia teatral de Buero Vallejo respecto a la de Alfonso Sastre bajo el franquismo?",
         "options": [
-          "Buero optó por el simbolismo y la metáfora para sortear la censura y estrenar dentro del sistema; Sastre adoptó una denuncia política más directa y sufrió mayores prohibiciones.",
-          "Buero se exilió y Sastre fue censor oficial.",
           "Sastre escribió solo comedias de humor y Buero farsas.",
+          "Buero se exilió y Sastre fue censor oficial.",
+          "Buero optó por el simbolismo y la metáfora para sortear la censura y estrenar dentro del sistema; Sastre adoptó una denuncia política más directa y sufrió mayores prohibiciones.",
           "No tuvieron ninguna diferencia estética ni política."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Es la célebre polémica del 'posibilismo' de Buero frente al 'imposibilismo' más radical de Sastre.",
         "explanation_incorrect": "Ambos eran comprometidos, pero con estrategias distintas ante la censura."
       },
@@ -971,12 +971,12 @@
         "syllabus_ref": "El tragaluz: La madre",
         "statement": "¿Qué simboliza el personaje de la Madre en El tragaluz?",
         "options": [
-          "El sufrimiento contenido, silencioso y resignado de las víctimas de la historia familiar.",
           "La ambición capitalista.",
           "La alegría despreocupada.",
-          "La autoridad política del régimen."
+          "La autoridad política del régimen.",
+          "El sufrimiento contenido, silencioso y resignado de las víctimas de la historia familiar."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La madre sostiene el hogar en silencio, reflejando el dolor callado de la posguerra.",
         "explanation_incorrect": "Su rasgo esencial es la abnegación dolorosa y silenciosa."
       },
@@ -986,12 +986,12 @@
         "syllabus_ref": "El tragaluz: Tema central",
         "statement": "¿Cuál es el tema central de El tragaluz según el temario?",
         "options": [
-          "La necesidad de asumir el pasado y la responsabilidad individual para construir una ética del presente.",
           "El matrimonio concertado por interés.",
-          "La imposibilidad de la comunicación en el absurdo.",
-          "La conquista del poder feudal."
+          "La necesidad de asumir el pasado y la responsabilidad individual para construir una ética del presente.",
+          "La conquista del poder feudal.",
+          "La imposibilidad de la comunicación en el absurdo."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La obra plantea que el olvido es una evasión moral que impide una sociedad justa.",
         "explanation_incorrect": "Los demás temas corresponden a Moratín, Ionesco/Arrabal y Lope."
       },
@@ -1001,12 +1001,12 @@
         "syllabus_ref": "El tragaluz: El sótano",
         "statement": "¿Qué refleja el espacio del semisótano donde viven Mario y sus padres?",
         "options": [
-          "Un espacio cerrado, humilde y opresivo que simboliza la marginación, el encierro en el pasado y la posición inferior desde la que observan el mundo.",
           "Un palacio cortesano luminoso.",
           "Una estación espacial futurista.",
-          "Una plaza pública festiva."
+          "Una plaza pública festiva.",
+          "Un espacio cerrado, humilde y opresivo que simboliza la marginación, el encierro en el pasado y la posición inferior desde la que observan el mundo."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El semisótano contrasta con la calle exterior y con el mundo de éxito superficial de Vicente.",
         "explanation_incorrect": "Es un espacio realista con fuerte carga metafórica."
       },
@@ -1016,12 +1016,12 @@
         "syllabus_ref": "El tragaluz: Luz y oscuridad",
         "statement": "¿A qué conceptos se asocian los símbolos de la luz y la oscuridad en El tragaluz?",
         "options": [
-          "Al conocimiento, la verdad y la conciencia moral frente a la ocultación, el autoengaño y la culpa.",
           "Únicamente al ahorro de electricidad.",
-          "A la lucha entre ángeles y demonios románticos.",
-          "Al cambio de estaciones del campo."
+          "Al cambio de estaciones del campo.",
+          "Al conocimiento, la verdad y la conciencia moral frente a la ocultación, el autoengaño y la culpa.",
+          "A la lucha entre ángeles y demonios románticos."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El juego escénico de luces refuerza la oposición entre lucidez y evasión.",
         "explanation_incorrect": "Tiene un sentido ético y epistemológico."
       },
@@ -1032,9 +1032,9 @@
         "statement": "¿Qué sentido filosófico tiene la pregunta obsesiva del padre ('¿Quién es ese?') al recortar figuras?",
         "options": [
           "Plantea la pregunta por la identidad, el valor único de cada ser humano y la responsabilidad ante el prójimo.",
-          "Demuestra que el padre es un coleccionista de sellos.",
+          "Sirve para enseñar geografía.",
           "Es un chiste sin importancia.",
-          "Sirve para enseñar geografía."
+          "Demuestra que el padre es un coleccionista de sellos."
         ],
         "correct_index": 0,
         "explanation_correct": "Recuerda que cada individuo anónimo de la historia merece ser reconocido y no olvidado.",
@@ -1046,12 +1046,12 @@
         "syllabus_ref": "Tema 10.2: Relación con Brecht",
         "statement": "¿En qué se diferencia Buero Vallejo de Bertolt Brecht respecto a la emoción del espectador?",
         "options": [
-          "Brecht busca distanciar al espectador evitando la identificación emocional; Buero busca implicarlo emocionalmente para conducirlo a una reflexión ética.",
           "Buero prohíbe toda emoción en escena.",
           "Brecht defiende la cuarta pared stanislavskiana.",
-          "Ambos siguen idéntica técnica."
+          "Ambos siguen idéntica técnica.",
+          "Brecht busca distanciar al espectador evitando la identificación emocional; Buero busca implicarlo emocionalmente para conducirlo a una reflexión ética."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "En El tragaluz, aunque los Investigadores aportan distancia analítica, la historia familiar conmueve e implica al público.",
         "explanation_incorrect": "Buero defiende la síntesis entre catarsis emocional y conciencia crítica."
       },
@@ -1061,12 +1061,12 @@
         "syllabus_ref": "El tragaluz: División externa",
         "statement": "¿Cómo se divide externamente El tragaluz?",
         "options": [
-          "En dos partes, con continuidad dramática.",
-          "En cinco actos neoclásicos.",
           "En quince escenas esperpénticas.",
-          "En tres jornadas en verso."
+          "En dos partes, con continuidad dramática.",
+          "En tres jornadas en verso.",
+          "En cinco actos neoclásicos."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Se organiza en dos partes enmarcadas y comentadas por los Investigadores del futuro.",
         "explanation_incorrect": "Las demás divisiones corresponden a otras obras del temario."
       },
@@ -1076,12 +1076,12 @@
         "syllabus_ref": "El tragaluz: Papel de los Investigadores",
         "statement": "¿Qué actitud representan los Investigadores del futuro (Él y Ella)?",
         "options": [
+          "Dos criados cómicos.",
           "Una mirada externa, racional y analítica que recuerda al espectador que está observando críticamente un episodio histórico.",
           "Los villanos que causaron la Guerra Civil.",
-          "Dos criados cómicos.",
           "Los padres biológicos de Vicente."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Actúan como puente entre el público del presente y la historia del siglo XX reconstruida como experimento.",
         "explanation_incorrect": "No participan en la acción familiar, sino que la enmarcan."
       },
@@ -1092,9 +1092,9 @@
         "statement": "¿Qué mecanismo psicológico utiliza Vicente para convivir con su culpa del pasado?",
         "options": [
           "La autojustificación (construir relatos y excusas como que 'si no subía yo, habría subido otro' para no asumir su responsabilidad).",
+          "La amnesia biológica total.",
           "La confesión pública inmediata desde el primer día.",
-          "El ingreso en un monasterio.",
-          "La amnesia biológica total."
+          "El ingreso en un monasterio."
         ],
         "correct_index": 0,
         "explanation_correct": "Buero analiza con lucidez cómo las personas fabrican coartadas morales para justificar la injusticia o el egoísmo.",
@@ -1106,12 +1106,12 @@
         "syllabus_ref": "Tema 10.3: El individuo frente a la historia",
         "statement": "¿Cómo concibe Buero Vallejo a sus personajes frente a la historia?",
         "options": [
-          "No como héroes épicos, sino como personas corrientes atrapadas en circunstancias históricas que los superan, pero obligadas a posicionarse éticamente.",
           "Como reyes y príncipes barrocos.",
           "Como marionetas sin conciencia moral.",
+          "No como héroes épicos, sino como personas corrientes atrapadas en circunstancias históricas que los superan, pero obligadas a posicionarse éticamente.",
           "Como superhéroes invencibles."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La grandeza ética en Buero reside en la responsabilidad de las personas comunes ante su tiempo.",
         "explanation_incorrect": "Se aleja tanto del heroísmo épico como de la deshumanización caricaturesca."
       },
@@ -1121,12 +1121,12 @@
         "syllabus_ref": "Tema 10.1: Concepción del espectador",
         "statement": "¿Qué papel asigna el teatro de Buero Vallejo al espectador?",
         "options": [
+          "Ningún papel relevante.",
           "Un papel activo: debe interpretar los símbolos, completar los sentidos abiertos y tomar conciencia moral.",
           "Un papel pasivo de mero consumidor de evasión.",
-          "Un papel de actor físico obligatorio en el escenario.",
-          "Ningún papel relevante."
+          "Un papel de actor físico obligatorio en el escenario."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Sus finales abiertos y símbolos exigen la participación intelectual y ética del público.",
         "explanation_incorrect": "Buero rechaza el teatro puramente evasivo y pasivo."
       },
@@ -1138,8 +1138,8 @@
         "options": [
           "En una editorial (donde maneja intereses comerciales y censura o margina a escritores incómodos como Beltrán).",
           "En una taberna marginal.",
-          "En un barco pesquero.",
-          "En una granja rural."
+          "En una granja rural.",
+          "En un barco pesquero."
         ],
         "correct_index": 0,
         "explanation_correct": "Vicente dirige una editorial integrada en el sistema, contrastando con la ética intransigente de Mario.",
@@ -1151,12 +1151,12 @@
         "syllabus_ref": "El tragaluz: La muerte de Vicente",
         "statement": "¿Por qué resulta significativo que sea el padre quien ejecute finalmente la condena sobre Vicente?",
         "options": [
-          "Porque representa el estallido de la memoria reprimida y la justicia moral del pasado que Vicente intentó enterrar.",
           "Porque fue un accidente sin relación con el pasado.",
-          "Porque el padre quería quedarse con su editorial.",
-          "Porque Mario le ordenó hacerlo."
+          "Porque Mario le ordenó hacerlo.",
+          "Porque representa el estallido de la memoria reprimida y la justicia moral del pasado que Vicente intentó enterrar.",
+          "Porque el padre quería quedarse con su editorial."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El padre, aparentemente ajeno en su locura, recuerda con lucidez implacable la traición del tren y ejecuta el juicio.",
         "explanation_incorrect": "Conecta directamente con el trauma originario de la Guerra Civil."
       },
@@ -1167,9 +1167,9 @@
         "statement": "¿Qué sensación produce que los Investigadores utilicen proyecciones o voces del pasado como 'experimento'?",
         "options": [
           "Sitúa el drama doméstico español bajo una perspectiva histórica amplia, preguntando al espectador qué queda de nuestra ética.",
-          "Convierte la obra en una comedia ligera de enredo.",
+          "Imita el teatro barroco de Lope.",
           "Elimina toda emoción familiar.",
-          "Imita el teatro barroco de Lope."
+          "Convierte la obra en una comedia ligera de enredo."
         ],
         "correct_index": 0,
         "explanation_correct": "El marco futurista universaliza la pregunta sobre la memoria y la justicia.",
@@ -1182,9 +1182,9 @@
         "statement": "¿Qué otra obra madura de Buero Vallejo (1962) utiliza la ceguera física de unos músicos en el París del XVIII para hablar de explotación y dignidad?",
         "options": [
           "El concierto de San Ovidio.",
-          "El sí de las niñas.",
+          "Don Gil de las calzas verdes.",
           "Ninette, modas de París.",
-          "Don Gil de las calzas verdes."
+          "El sí de las niñas."
         ],
         "correct_index": 0,
         "explanation_correct": "El concierto de San Ovidio (1962) es uno de los grandes dramas históricos simbólicos de Buero.",
@@ -1196,12 +1196,12 @@
         "syllabus_ref": "El tragaluz: Progresión dramática",
         "statement": "¿Sobre qué mecanismo avanza principalmente la acción en El tragaluz?",
         "options": [
-          "Sobre la revelación progresiva de la verdad oculta y la reinterpretación moral de los hechos del pasado.",
           "Sobre la acumulación de chistes equívocos.",
+          "Sobre la ausencia total de conflicto.",
           "Sobre duelos a espada.",
-          "Sobre la ausencia total de conflicto."
+          "Sobre la revelación progresiva de la verdad oculta y la reinterpretación moral de los hechos del pasado."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Como en una indagación ética, cada diálogo desvela capas de culpa y verdad.",
         "explanation_incorrect": "El motor dramático es la confrontación con la verdad."
       },
@@ -1211,12 +1211,12 @@
         "syllabus_ref": "El tragaluz: Doble lectura",
         "statement": "¿Por qué permitió El tragaluz llegar a un público amplio bajo la censura de 1967?",
         "options": [
+          "Porque no hacía ninguna alusión a la guerra ni a la culpa.",
           "Porque funcionaba como un drama familiar realista comprensible de inmediato y, a la vez, como alegoría crítica sobre la Guerra Civil y la posguerra.",
           "Porque el régimen franquista financiaba obras republicanas.",
-          "Porque no hacía ninguna alusión a la guerra ni a la culpa.",
           "Porque estaba escrita en inglés."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La combinación de realismo accesible y simbolismo profundo caracterizó el éxito de Buero frente a la censura.",
         "explanation_incorrect": "Aludía oblicuamente a la Guerra Civil sin caer en el panfleto directo."
       },
@@ -1227,9 +1227,9 @@
         "statement": "¿Qué sugiere el diálogo final entre Mario y Encarna sobre el sentido de la 'tragedia esperanzada'?",
         "options": [
           "Que, pese a la muerte y la culpa, queda abierta la posibilidad de asumir la verdad y construir un futuro distinto para el hijo que esperan.",
-          "Que deciden olvidar todo como hacía Vicente.",
           "Que ambos se suicidan inmediatamente.",
-          "Que los Investigadores destruyen el planeta."
+          "Que los Investigadores destruyen el planeta.",
+          "Que deciden olvidar todo como hacía Vicente."
         ],
         "correct_index": 0,
         "explanation_correct": "La esperanza en Buero nace de la lucidez asumida y de la responsabilidad hacia el futuro.",
@@ -1256,12 +1256,12 @@
         "syllabus_ref": "El tragaluz: Valoración final",
         "statement": "¿Por qué El tragaluz es una obra fundamental del teatro español del siglo XX?",
         "options": [
-          "Porque integra realismo, simbolismo escénico, estructura metateatral innovadora y una profunda interrogación ética sobre la memoria histórica.",
-          "Porque es una comedia musical de éxito.",
           "Porque respeta estrictamente las tres unidades neoclásicas.",
+          "Porque es una comedia musical de éxito.",
+          "Porque integra realismo, simbolismo escénico, estructura metateatral innovadora y una profunda interrogación ética sobre la memoria histórica.",
           "Porque fue escrita en el siglo XIX."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Sintetiza lo mejor de la poética de Buero Vallejo al servicio de la memoria y la conciencia moral.",
         "explanation_incorrect": "No es comedia musical ni neoclásica."
       }
@@ -1320,12 +1320,12 @@
         "syllabus_ref": "Tema 11.2: Influencias teóricas",
         "statement": "¿Qué corrientes filosóficas y teatrales influyeron profundamente en el pensamiento de Alfonso Sastre?",
         "options": [
-          "El marxismo, el teatro épico de Brecht, el teatro político de Piscator y elementos del esperpento.",
-          "El Neoclasicismo de Moratín y el Romanticismo de Zorrilla.",
           "Únicamente la comedia de capa y espada barroca.",
-          "El teatro posdramático sin texto."
+          "El Neoclasicismo de Moratín y el Romanticismo de Zorrilla.",
+          "El teatro posdramático sin texto.",
+          "El marxismo, el teatro épico de Brecht, el teatro político de Piscator y elementos del esperpento."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Sastre integra compromiso marxista, teatro político europeo y tradición grotesca española (esperpento).",
         "explanation_incorrect": "Su poética es de compromiso político y denuncia social."
       },
@@ -1335,12 +1335,12 @@
         "syllabus_ref": "Tema 11.2: Tragedia compleja",
         "statement": "¿Qué define el concepto de 'tragedia compleja' formulado por Alfonso Sastre?",
         "options": [
-          "Una tragedia contemporánea protagonizada por individuos marginales y derrotados, condicionados por estructuras sociales injustas pero con dignidad humana, en situaciones abiertas.",
+          "Un auto sacramental alegórico.",
           "Una tragedia griega con cinco actos en verso.",
           "Una comedia ligera sin conflictos sociales.",
-          "Un auto sacramental alegórico."
+          "Una tragedia contemporánea protagonizada por individuos marginales y derrotados, condicionados por estructuras sociales injustas pero con dignidad humana, en situaciones abiertas."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "En la tragedia compleja las responsabilidades individuales aparecen atravesadas por factores históricos, económicos y políticos.",
         "explanation_incorrect": "Sustituye al héroe clásico elevado por el individuo marginal contemporáneo."
       },
@@ -1350,12 +1350,12 @@
         "syllabus_ref": "Tema 11.5: Principales obras",
         "statement": "¿Qué célebre obra de 1953 de Alfonso Sastre presenta a unos soldados condenados a una misión suicida y fue censurada poco después de su estreno?",
         "options": [
-          "Escuadra hacia la muerte.",
-          "El tragaluz.",
           "El triciclo.",
-          "Ninette y un señor de Murcia."
+          "Ninette y un señor de Murcia.",
+          "Escuadra hacia la muerte.",
+          "El tragaluz."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Escuadra hacia la muerte (1953) es una obra clave del teatro existencial y antibelicista de posguerra.",
         "explanation_incorrect": "Las demás obras pertenecen a Buero, Arrabal y Mihura."
       },
@@ -1365,12 +1365,12 @@
         "syllabus_ref": "Tema 11.5: Principales obras",
         "statement": "¿Qué drama de Sastre (1954) aborda el autoritarismo y el miedo dentro de la familia como metáfora de la represión franquista?",
         "options": [
-          "La mordaza.",
           "La malquerida.",
           "Fuenteovejuna.",
-          "Pared."
+          "Pared.",
+          "La mordaza."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La mordaza (1954) metaforiza la represión y el silencio impuesto en la dictadura.",
         "explanation_incorrect": "Las otras obras son de Benavente, Lope e Itziar Pascual."
       },
@@ -1381,9 +1381,9 @@
         "statement": "¿Sobre qué figura histórica reflexiona Alfonso Sastre en La sangre y la ceniza (1965) para denunciar el fanatismo y la intolerancia?",
         "options": [
           "Miguel Servet.",
-          "Don Juan Tenorio.",
           "El Rey Basilio.",
-          "Carlos III."
+          "Carlos III.",
+          "Don Juan Tenorio."
         ],
         "correct_index": 0,
         "explanation_correct": "La sangre y la ceniza aborda la persecución y ejecución de Miguel Servet como crítica a la intolerancia ideológica.",
@@ -1395,12 +1395,12 @@
         "syllabus_ref": "La taberna fantástica: Fechas",
         "statement": "¿Cuándo fue escrita La taberna fantástica y por qué tardó casi veinte años en estrenarse (hasta 1985)?",
         "options": [
-          "Escrita en 1966 y estrenada en 1985 debido a la censura y las dificultades políticas del franquismo.",
-          "Escrita en 1985 y estrenada en 1966.",
+          "No se escribió para ser representada.",
           "Escrita en 1920 y estrenada en 1930.",
-          "No se escribió para ser representada."
+          "Escrita en 1985 y estrenada en 1966.",
+          "Escrita en 1966 y estrenada en 1985 debido a la censura y las dificultades políticas del franquismo."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Escrita en 1966, solo pudo llegar con normalidad a los escenarios tras la llegada de la democracia (estreno triunfal en 1985).",
         "explanation_incorrect": "La censura franquista bloqueó durante años gran parte del teatro de Sastre."
       },
@@ -1412,8 +1412,8 @@
         "options": [
           "En un ambiente marginal urbano, en una taberna de barrio degradado frecuentada por jóvenes ligados a la delincuencia, el alcohol y la precariedad.",
           "En una corte palaciega del siglo XVII.",
-          "En un apartamento burgués de París.",
-          "En un convento sevillano."
+          "En un convento sevillano.",
+          "En un apartamento burgués de París."
         ],
         "correct_index": 0,
         "explanation_correct": "La obra retrata los márgenes urbanos y la violencia estructural que atrapa a los sectores excluidos.",
@@ -1425,12 +1425,12 @@
         "syllabus_ref": "La taberna fantástica: Construcción coral",
         "statement": "¿Cómo se estructura el protagonismo en La taberna fantástica?",
         "options": [
+          "Con un príncipe encerrado en una torre.",
           "De forma coral y colectiva: no hay un único héroe aislado, sino un grupo humano cuyas relaciones y tensiones generan el conflicto.",
-          "Con un único personaje que pronuncia un monólogo de dos horas.",
           "Con dos hermanos enfrentados por una herencia noble.",
-          "Con un príncipe encerrado en una torre."
+          "Con un único personaje que pronuncia un monólogo de dos horas."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El grupo de jóvenes marginales (Paco, Rogelio, Carburo, etc.) y el tabernero Luis conforman un retrato colectivo.",
         "explanation_incorrect": "La construcción coral es uno de los rasgos formales destacados de la obra."
       },
@@ -1440,12 +1440,12 @@
         "syllabus_ref": "La taberna fantástica: Espacio",
         "statement": "¿Qué simboliza el espacio único de la taberna en la obra?",
         "options": [
-          "Un microcosmos social que funciona a la vez como refugio precario y cárcel social de exclusión, pobreza y violencia cotidiana.",
-          "Un lugar de ascenso social y triunfo económico.",
           "Un espacio idílico de libertad natural.",
-          "Un salón neoclásico."
+          "Un salón neoclásico.",
+          "Un lugar de ascenso social y triunfo económico.",
+          "Un microcosmos social que funciona a la vez como refugio precario y cárcel social de exclusión, pobreza y violencia cotidiana."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La taberna refleja la imposibilidad de escapar de un entorno marginal que condiciona a los personajes.",
         "explanation_incorrect": "El espacio no es mero decorado, sino símbolo de exclusión."
       },
@@ -1456,9 +1456,9 @@
         "statement": "¿Cómo se articula el tiempo dramático en La taberna fantástica?",
         "options": [
           "Lineal y concentrado en un periodo breve, pero atravesado continuamente por recuerdos y alusiones al pasado que crean sensación de violencia repetida.",
-          "Abarca cien años con saltos al futuro.",
           "Es cíclico según las estaciones agrícolas.",
-          "Se desarrolla en el siglo XV."
+          "Se desarrolla en el siglo XV.",
+          "Abarca cien años con saltos al futuro."
         ],
         "correct_index": 0,
         "explanation_correct": "La concentración temporal se combina con la memoria de experiencias previas y relaciones deterioradas.",
@@ -1470,12 +1470,12 @@
         "syllabus_ref": "La taberna fantástica: Lenguaje",
         "statement": "¿Qué papel desempeña el lenguaje en La taberna fantástica?",
         "options": [
-          "Oralidad intensa, habla callejera y popular, expresiones vulgares y violencia verbal que dotan de autenticidad y definen la clase social.",
           "Prosa académica y elegante sin coloquialismos.",
           "Versos endecasílabos cultos.",
-          "Lenguaje infantilizado e incoherente."
+          "Lenguaje infantilizado e incoherente.",
+          "Oralidad intensa, habla callejera y popular, expresiones vulgares y violencia verbal que dotan de autenticidad y definen la clase social."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Sastre convierte el argot marginal y el habla popular en motor dramático y signo de identidad y frustración.",
         "explanation_incorrect": "El lenguaje infantilizado pertenece más bien a Arrabal en El triciclo."
       },
@@ -1485,12 +1485,12 @@
         "syllabus_ref": "La taberna fantástica: Mezcla de tonos",
         "statement": "¿Qué mezcla tonal caracteriza La taberna fantástica?",
         "options": [
-          "Realismo social, humor negro, deformación grotesca/esperpéntica y tensión trágica.",
+          "Lirismo modernista aristocrático.",
           "Pureza trágica neoclásica sin humor.",
-          "Exclusivamente comedia rosa sentimental.",
-          "Lirismo modernista aristocrático."
+          "Realismo social, humor negro, deformación grotesca/esperpéntica y tensión trágica.",
+          "Exclusivamente comedia rosa sentimental."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La comicidad amarga y el grotesco conviven con la tragedia cotidiana de la exclusión.",
         "explanation_incorrect": "Sastre hereda la estética esperpéntica combinándola con realismo crítico."
       },
@@ -1500,12 +1500,12 @@
         "syllabus_ref": "La taberna fantástica: Visión de los personajes",
         "statement": "¿Cómo evita Sastre convertir a los jóvenes delincuentes en simples villanos caricaturescos?",
         "options": [
-          "Mostrando su humanidad, necesidad afectiva, vulnerabilidad y las condiciones sociales e históricas que explican su exclusión.",
-          "Convirtiéndolos en millonarios al final.",
           "Eliminando cualquier conflicto violento.",
-          "Haciéndolos hablar como profesores universitarios."
+          "Haciéndolos hablar como profesores universitarios.",
+          "Convirtiéndolos en millonarios al final.",
+          "Mostrando su humanidad, necesidad afectiva, vulnerabilidad y las condiciones sociales e históricas que explican su exclusión."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La obra no justifica sus delitos, pero humaniza su derrota mostrando la violencia estructural del entorno.",
         "explanation_incorrect": "Conservan dignidad humana dentro de un entorno degradado."
       },
@@ -1516,8 +1516,8 @@
         "statement": "¿Por qué se afirma que Sastre adoptó una postura más radical y directa que Buero Vallejo?",
         "options": [
           "Porque Sastre señalaba frontalmente las estructuras sociales y políticas responsables de la violencia y la exclusión, sufriendo mayor censura.",
-          "Porque Buero solo escribía comedias de humor.",
           "Porque Sastre defendía el franquismo.",
+          "Porque Buero solo escribía comedias de humor.",
           "Porque Buero no trataba temas históricos."
         ],
         "correct_index": 0,
@@ -1530,12 +1530,12 @@
         "syllabus_ref": "La taberna fantástica: Temas",
         "statement": "¿Cuál de los siguientes temas NO es propio de La taberna fantástica?",
         "options": [
-          "La marginalidad social y la pobreza.",
+          "El amor redentor de una novicia en un convento sevillano.",
           "La violencia cotidiana como consecuencia del entorno.",
           "La dignidad humana en contextos degradados.",
-          "El amor redentor de una novicia en un convento sevillano."
+          "La marginalidad social y la pobreza."
         ],
-        "correct_index": 3,
+        "correct_index": 0,
         "explanation_correct": "El amor redentor de una novicia corresponde a Don Juan Tenorio de Zorrilla.",
         "explanation_incorrect": "Los demás temas son esenciales en La taberna fantástica."
       },
@@ -1545,12 +1545,12 @@
         "syllabus_ref": "La taberna fantástica: Estructuras abiertas",
         "statement": "¿Por qué las obras de Alfonso Sastre suelen presentar estructuras tensas y abiertas?",
         "options": [
-          "Porque los conflictos sociales representados no tienen una solución mágica individual, dejando patente la continuidad del problema en la sociedad.",
+          "Porque carecen de personajes.",
           "Porque el autor olvidaba escribir el último acto.",
           "Porque imitan las comedias de enredo barrocas.",
-          "Porque carecen de personajes."
+          "Porque los conflictos sociales representados no tienen una solución mágica individual, dejando patente la continuidad del problema en la sociedad."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La apertura crítica interpela al espectador sobre las causas colectivas de la injusticia.",
         "explanation_incorrect": "Es una decisión coherente con su poética de compromiso."
       },
@@ -1560,12 +1560,12 @@
         "syllabus_ref": "La taberna fantástica: El título",
         "statement": "¿Qué contraste irónico o estilístico sugiere el adjetivo 'fantástica' en el título La taberna fantástica?",
         "options": [
+          "Alude a una comedia musical infantil.",
           "Contrasta la crudeza sórdida del espacio real con los elementos grotescos, alucinados, imaginativos o esperpénticos que irrumpen en la taberna.",
-          "Indica que la obra transcurre en un castillo de hadas.",
           "Significa que los personajes son elfos y magos.",
-          "Alude a una comedia musical infantil."
+          "Indica que la obra transcurre en un castillo de hadas."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El adjetivo apunta a la dimensión esperpéntica, exagerada y casi fantasmal que adquiere esa realidad marginal.",
         "explanation_incorrect": "No es literatura fantástica juvenil, sino realismo degradado y grotesco."
       },
@@ -1575,12 +1575,12 @@
         "syllabus_ref": "La taberna fantástica: Personaje de Paco",
         "statement": "¿Qué refleja la conversación de Paco sobre vender su propia sangre en La taberna fantástica?",
         "options": [
+          "Una afición deportiva.",
           "La explotación económica y la desesperación material de los marginados que literalmente venden su vida para sobrevivir.",
           "Su trabajo como médico en un hospital.",
-          "Una afición deportiva.",
           "Un chiste sin relación con la pobreza."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La venta de sangre ilustra con crudeza realista la precariedad y el desgaste físico de los excluidos.",
         "explanation_incorrect": "Es una imagen potentísima de la desigualdad social."
       },
@@ -1590,12 +1590,12 @@
         "syllabus_ref": "La taberna fantástica: El Carburo",
         "statement": "¿Qué efecto grotesco produce la entrada de Juanito el Carburo en la taberna con casco, gafas y transistor a todo volumen?",
         "options": [
-          "Mezcla la estética moderna juvenil con el esperpento ('parece un cosmonauta', 'un buzo'), generando extrañamiento cómico y tensión.",
           "Introduce un duelo medieval.",
           "Detiene la obra para dar un mitin político.",
+          "Mezcla la estética moderna juvenil con el esperpento ('parece un cosmonauta', 'un buzo'), generando extrañamiento cómico y tensión.",
           "Convierte la escena en un auto sacramental."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Sastre combina el costumbrismo marginal con imágenes visuales grotescas y modernas.",
         "explanation_incorrect": "Refuerza el contraste entre comicidad visual y tensión latente."
       },
@@ -1605,12 +1605,12 @@
         "syllabus_ref": "Tema 11.4: Dimensión política del espacio",
         "statement": "En el teatro de Alfonso Sastre, ¿qué función cumple el espacio escénico?",
         "options": [
-          "Funciona como símbolo de exclusión, marginalidad y opresión social (cuartel, casa cerrada, taberna), con clara dimensión política.",
+          "Es completamente invisible.",
           "Es un adorno neutro sin significado.",
-          "Siempre reproduce salones aristocráticos.",
-          "Es completamente invisible."
+          "Funciona como símbolo de exclusión, marginalidad y opresión social (cuartel, casa cerrada, taberna), con clara dimensión política.",
+          "Siempre reproduce salones aristocráticos."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El espacio condiciona a los personajes y visibiliza la desigualdad social.",
         "explanation_incorrect": "Tiene un claro sentido político y social."
       },
@@ -1620,12 +1620,12 @@
         "syllabus_ref": "Tema 11.5: Muerte en el barrio",
         "statement": "¿Qué obra de 1955 de Alfonso Sastre se vincula también al realismo social en ambientes populares y conflictos urbanos?",
         "options": [
+          "Ninette, modas de París.",
           "Muerte en el barrio.",
           "Don Gil de las calzas verdes.",
-          "La vida es sueño.",
-          "Ninette, modas de París."
+          "La vida es sueño."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Muerte en el barrio (1955) forma parte de su ciclo de realismo social de los años cincuenta.",
         "explanation_incorrect": "Las demás obras son de Tirso, Calderón y Mihura."
       },
@@ -1635,12 +1635,12 @@
         "syllabus_ref": "Tema 11.5: Guillermo Tell",
         "statement": "¿Qué hace Alfonso Sastre en Guillermo Tell tiene los ojos tristes (1955)?",
         "options": [
-          "Una relectura crítica y política del mito heroico tradicional desde una perspectiva contemporánea.",
-          "Una comedia ligera sobre turistas.",
+          "Un manual de tiro con arco.",
           "Una traducción literal del siglo XVII.",
-          "Un manual de tiro con arco."
+          "Una relectura crítica y política del mito heroico tradicional desde una perspectiva contemporánea.",
+          "Una comedia ligera sobre turistas."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Sastre desmitifica el heroísmo clásico para reflexionar sobre la violencia política y la libertad.",
         "explanation_incorrect": "Es una reinterpretación crítica de un mito clásico."
       },
@@ -1650,12 +1650,12 @@
         "syllabus_ref": "La taberna fantástica: Jerarquías internas",
         "statement": "¿Cómo son las relaciones entre los habituales de la taberna?",
         "options": [
-          "Basadas en jerarquías inestables, necesidad constante de afirmación, lealtades frágiles y mezcla de dureza y vulnerabilidad.",
-          "Armoniosas y libres de cualquier conflicto.",
           "Sujetas a protocolos aristocráticos.",
-          "Completamente silenciosas."
+          "Armoniosas y libres de cualquier conflicto.",
+          "Completamente silenciosas.",
+          "Basadas en jerarquías inestables, necesidad constante de afirmación, lealtades frágiles y mezcla de dureza y vulnerabilidad."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Los personajes compiten por el respeto dentro del grupo mientras comparten la misma indefensión social.",
         "explanation_incorrect": "La tensión verbal y las jerarquías inestables son constantes."
       },
@@ -1665,12 +1665,12 @@
         "syllabus_ref": "La taberna fantástica: Comparación con Arrabal",
         "statement": "¿En qué se diferencia La taberna fantástica de Sastre de El triciclo de Fernando Arrabal?",
         "options": [
-          "Sastre parte de un realismo crítico anclado en la sociedad española concreta; Arrabal construye un universo irracional, absurdo e infantilizado fuera de la lógica realista.",
           "Arrabal es más realista y costumbrista que Sastre.",
-          "Sastre escribe en verso y Arrabal en prosa histórica.",
-          "No existe ninguna diferencia entre ambos."
+          "Sastre parte de un realismo crítico anclado en la sociedad española concreta; Arrabal construye un universo irracional, absurdo e infantilizado fuera de la lógica realista.",
+          "No existe ninguna diferencia entre ambos.",
+          "Sastre escribe en verso y Arrabal en prosa histórica."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Aunque ambos retratan a marginados, Sastre lo hace desde el realismo crítico/esperpéntico y Arrabal desde el absurdo y la crueldad vanguardista.",
         "explanation_incorrect": "Representan dos poéticas muy distintas frente a la marginalidad."
       },
@@ -1680,12 +1680,12 @@
         "syllabus_ref": "Tema 11.2: Función del espectador",
         "statement": "¿Qué pretende Alfonso Sastre provocar en el espectador?",
         "options": [
-          "Confrontarlo críticamente con las condiciones históricas, económicas y políticas que generan violencia y exclusión.",
-          "Entretenerlo para que olvide sus problemas.",
           "Sumergirlo en una ilusión romántica.",
-          "Convencerlo de que nada puede cambiar."
+          "Confrontarlo críticamente con las condiciones históricas, económicas y políticas que generan violencia y exclusión.",
+          "Convencerlo de que nada puede cambiar.",
+          "Entretenerlo para que olvide sus problemas."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Su teatro es una herramienta de intervención social y toma de conciencia política.",
         "explanation_incorrect": "Rechaza el teatro meramente evasivo o conformista."
       },
@@ -1695,12 +1695,12 @@
         "syllabus_ref": "La taberna fantástica: Frustración generacional",
         "statement": "¿Qué refleja la frustración de los jóvenes en La taberna fantástica?",
         "options": [
-          "Que viven atrapados en un presente sin salida ni posibilidades reales de integración o transformación inmediata.",
           "Que tienen demasiadas ofertas de empleo.",
-          "Que desean volver a la época medieval.",
-          "Que han triunfado económicamente."
+          "Que viven atrapados en un presente sin salida ni posibilidades reales de integración o transformación inmediata.",
+          "Que han triunfado económicamente.",
+          "Que desean volver a la época medieval."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La falta de horizonte vital explica tanto el alcoholismo como los estallidos de violencia.",
         "explanation_incorrect": "La desesperanza social es un motor clave de la obra."
       },
@@ -1710,12 +1710,12 @@
         "syllabus_ref": "La taberna fantástica: Desenlace",
         "statement": "¿Hacia qué tipo de desenlace conduce la acumulación de tensiones en La taberna fantástica?",
         "options": [
-          "Hacia un desenlace trágico que evidencia la imposibilidad de escapar de un entorno marcado por la marginación y la violencia.",
           "Hacia una boda múltiple feliz.",
+          "Hacia un baile festivo sin conflictos.",
           "Hacia la salvación religiosa milagrosa.",
-          "Hacia un baile festivo sin conflictos."
+          "Hacia un desenlace trágico que evidencia la imposibilidad de escapar de un entorno marcado por la marginación y la violencia."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La violencia latente acaba estallando trágicamente, confirmando el carácter de tragedia compleja.",
         "explanation_incorrect": "No hay final feliz restaurador."
       },
@@ -1725,12 +1725,12 @@
         "syllabus_ref": "Tema 11.4: Realismo crítico",
         "statement": "¿Por qué no es un simple realismo fotográfico el de La taberna fantástica?",
         "options": [
-          "Porque combina el realismo social con exageración grotesca, humor negro y rasgos esperpénticos.",
           "Porque transcurre en otro planeta.",
-          "Porque los personajes son dioses griegos.",
-          "Porque está escrita en latín."
+          "Porque está escrita en latín.",
+          "Porque combina el realismo social con exageración grotesca, humor negro y rasgos esperpénticos.",
+          "Porque los personajes son dioses griegos."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La deformación grotesca intensifica la crítica social más allá del costumbrismo plano.",
         "explanation_incorrect": "Integra realismo y deformación expresiva."
       },
@@ -1741,9 +1741,9 @@
         "statement": "¿Qué recurso dramático hace avanzar la tensión dentro del espacio único de la taberna?",
         "options": [
           "Las discusiones internas, la llegada de personajes, las noticias externas (policía, entierro) y los cambios de poder en el grupo.",
-          "Los cambios constantes de diez decorados distintos.",
           "La intervención de un narrador omnisciente en off.",
-          "Las proyecciones de cine mudo."
+          "Las proyecciones de cine mudo.",
+          "Los cambios constantes de diez decorados distintos."
         ],
         "correct_index": 0,
         "explanation_correct": "Todo ocurre en la taberna, pero el mundo exterior irrumpe constantemente elevando la presión.",
@@ -1755,12 +1755,12 @@
         "syllabus_ref": "Tema 11.1: Vigencia de Sastre",
         "statement": "¿Por qué mantiene vigencia La taberna fantástica en el teatro español contemporáneo?",
         "options": [
+          "Porque solo habla de costumbres del siglo XVII.",
           "Porque convierte la exclusión social, la pobreza y la violencia estructural en materia trágica profundamente humana.",
           "Porque defiende la monarquía absoluta.",
-          "Porque solo habla de costumbres del siglo XVII.",
           "Porque evita cualquier conflicto real."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Los problemas de marginalidad y desigualdad tratados por Sastre siguen plenamente vigentes.",
         "explanation_incorrect": "Es un clásico contemporáneo del teatro social."
       },
@@ -1771,9 +1771,9 @@
         "statement": "¿Qué trasfondo histórico atraviesa gran parte de la dramaturgia de Alfonso Sastre?",
         "options": [
           "Las consecuencias de la Guerra Civil, la dictadura franquista y las fracturas sociales hasta la Transición.",
-          "Las guerras carlistas del siglo XIX.",
+          "La Revolución Francesa exclusivamente.",
           "La conquista de América.",
-          "La Revolución Francesa exclusivamente."
+          "Las guerras carlistas del siglo XIX."
         ],
         "correct_index": 0,
         "explanation_correct": "Su obra dialoga constantemente con la historia reciente de España y sus heridas abiertas.",
@@ -1785,12 +1785,12 @@
         "syllabus_ref": "La taberna fantástica: Luis el tabernero",
         "statement": "¿Qué papel desempeña Luis, el dueño de la taberna, en la dinámica del grupo?",
         "options": [
-          "Representa la autoridad inmediata y pragmática detrás del mostrador, alternando frialdad interesada, burla y cierta complicidad cotidiana.",
           "Es un policía encubierto.",
           "Es el padre de Paco.",
+          "Representa la autoridad inmediata y pragmática detrás del mostrador, alternando frialdad interesada, burla y cierta complicidad cotidiana.",
           "Es un poeta modernista."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Luis controla el espacio de la taberna y regula las tensiones y deudas de los clientes habituales.",
         "explanation_incorrect": "Es el tabernero pragmático del local."
       },
@@ -1800,12 +1800,12 @@
         "syllabus_ref": "La taberna fantástica: Función del lenguaje vulgar",
         "statement": "En La taberna fantástica, ¿para qué utiliza Sastre expresiones vulgares y agresivas en boca de los personajes?",
         "options": [
-          "Para reflejar autenticidad social, frustración acumulada, agresividad defensiva y necesidad de reconocimiento.",
           "Por falta de vocabulario culto del autor.",
-          "Para imitar el lenguaje neoclásico de Moratín.",
-          "Para evitar que el público entienda la obra."
+          "Para reflejar autenticidad social, frustración acumulada, agresividad defensiva y necesidad de reconocimiento.",
+          "Para evitar que el público entienda la obra.",
+          "Para imitar el lenguaje neoclásico de Moratín."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El lenguaje cumple una función caracterizadora y social precisa.",
         "explanation_incorrect": "Es una elección estilística consciente y muy trabajada."
       },
@@ -1816,8 +1816,8 @@
         "statement": "¿Qué estrategia utiliza Alfonso Sastre en Crónicas romanas (1968)?",
         "options": [
           "Emplea el contexto histórico de la Antigüedad romana (Numancia) para reflexionar indirectamente sobre conflictos políticos contemporáneos.",
-          "Escribe una comedia musical ligera.",
           "Traduce literalmente a Aristóteles.",
+          "Escribe una comedia musical ligera.",
           "Narra un viaje turístico a Roma."
         ],
         "correct_index": 0,
@@ -1830,12 +1830,12 @@
         "syllabus_ref": "La taberna fantástica: Relación con el esperpento",
         "statement": "¿Qué rasgos esperpénticos aparecen en La taberna fantástica?",
         "options": [
-          "La exageración, la degradación de situaciones cotidianas, el humor negro ante la muerte y la caricaturización parcial.",
-          "La idealización bucólica de los pastores.",
+          "El respeto al decoro cortesano.",
           "La solemnidad heroica sin humor.",
-          "El respeto al decoro cortesano."
+          "La exageración, la degradación de situaciones cotidianas, el humor negro ante la muerte y la caricaturización parcial.",
+          "La idealización bucólica de los pastores."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Sastre hereda la mirada deformadora y amarga del esperpento valleinclaniano.",
         "explanation_incorrect": "No hay idealización ni decoro cortesano."
       },
@@ -1845,12 +1845,12 @@
         "syllabus_ref": "La taberna fantástica: Dignidad humana",
         "statement": "A pesar de la violencia y el alcohol, ¿qué rasgo impide que los personajes de La taberna fantástica sean meros monstruos?",
         "options": [
+          "Hablan en verso lírico.",
           "Conservan sentimientos, afectos familiares heridos, humor y una profunda vulnerabilidad humana.",
-          "Son personajes ricos e ilustres.",
           "Nunca cometen ningún error.",
-          "Hablan en verso lírico."
+          "Son personajes ricos e ilustres."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La mezcla de dureza externa y fragilidad humana es la clave de su dimensión trágica.",
         "explanation_incorrect": "Son vulnerables y humanos dentro de su degradación."
       },
@@ -1860,12 +1860,12 @@
         "syllabus_ref": "Tema 11.2: Frente a Brecht",
         "statement": "¿Qué añade Alfonso Sastre al modelo épico de Bertolt Brecht en su poética?",
         "options": [
-          "Una fuerte dimensión trágica, existencial y emocional ('tragedia compleja') frente al distanciamiento puramente racional.",
-          "El abandono de toda preocupación política.",
+          "La eliminación del diálogo.",
           "La defensa de las tres unidades neoclásicas.",
-          "La eliminación del diálogo."
+          "Una fuerte dimensión trágica, existencial y emocional ('tragedia compleja') frente al distanciamiento puramente racional.",
+          "El abandono de toda preocupación política."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Sastre no se limita a copiar a Brecht, sino que funde análisis político marxista con emoción trágica y existencia.",
         "explanation_incorrect": "Mantiene un compromiso político explícito."
       },
@@ -1875,12 +1875,12 @@
         "syllabus_ref": "La taberna fantástica: Concentración de la acción",
         "statement": "¿Cómo progresa la acción en La taberna fantástica?",
         "options": [
-          "De forma continua y unitaria, por acumulación de tensión hasta el desenlace trágico.",
           "Mediante saltos de veinte años entre actos.",
-          "Sin ningún hilo conductor.",
-          "Comenzando por el final."
+          "Comenzando por el final.",
+          "De forma continua y unitaria, por acumulación de tensión hasta el desenlace trágico.",
+          "Sin ningún hilo conductor."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La unidad de espacio y la concentración temporal intensifican la olla a presión dramática.",
         "explanation_incorrect": "No hay saltos de décadas."
       },

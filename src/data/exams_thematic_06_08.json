@@ -38,8 +38,8 @@
         "statement": "¿Qué tres grandes corrientes de pensamiento transforman la visión del ser humano en el teatro del siglo XX según el temario?",
         "options": [
           "El existencialismo, el psicoanálisis y el marxismo.",
-          "El escolasticismo, el neoclasicismo y el barroco.",
           "El romanticismo medieval, la astrología y la alquimia.",
+          "El escolasticismo, el neoclasicismo y el barroco.",
           "El iluminismo absolutista y la preceptiva aristotélica."
         ],
         "correct_index": 0,
@@ -53,9 +53,9 @@
         "statement": "¿Qué aportó el psicoanálisis de Freud a la dramaturgia del siglo XX?",
         "options": [
           "La exploración del inconsciente, el deseo reprimido, los sueños y las pulsiones ocultas tras la conducta racional.",
-          "La obligación de respetar las tres unidades clásicas.",
+          "La prohibición de los conflictos familiares.",
           "La sustitución de los actores por marionetas de madera.",
-          "La prohibición de los conflictos familiares."
+          "La obligación de respetar las tres unidades clásicas."
         ],
         "correct_index": 0,
         "explanation_correct": "El psicoanálisis abrió la escena al mundo interior, los impulsos ocultos, el simbolismo onírico y la represión.",
@@ -67,12 +67,12 @@
         "syllabus_ref": "Tema 6.1.3: Transformación del espectador",
         "statement": "¿Qué competencia obligó al teatro del siglo XX a redefinir su función y explorar la presencia en vivo?",
         "options": [
-          "La aparición y expansión del cine, la radio y la televisión.",
-          "La invención de la imprenta en el siglo XV.",
           "La construcción de los primeros corrales de comedias.",
-          "La prohibición de los teatros en toda Europa."
+          "La prohibición de los teatros en toda Europa.",
+          "La aparición y expansión del cine, la radio y la televisión.",
+          "La invención de la imprenta en el siglo XV."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Al perder el monopolio de la reproducción realista frente al cine y la televisión, el teatro reivindicó la presencia viva y la experiencia directa.",
         "explanation_incorrect": "Fueron los nuevos medios audiovisuales de masas del siglo XX los que impulsaron esa redefinición."
       },
@@ -82,12 +82,12 @@
         "syllabus_ref": "Tema 6.1.5: España en el siglo XX",
         "statement": "¿Qué acontecimiento histórico marca el inicio del siglo XX en España generando el movimiento regeneracionista?",
         "options": [
-          "El Desastre del 98 (pérdida de las últimas colonias).",
           "La Guerra de la Independencia de 1808.",
           "La llegada de los Borbones en 1700.",
-          "La caída del Muro de Berlín en 1989."
+          "La caída del Muro de Berlín en 1989.",
+          "El Desastre del 98 (pérdida de las últimas colonias)."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El Desastre del 98 provocó una profunda crisis de identidad nacional y el impulso regeneracionista.",
         "explanation_incorrect": "1808 y 1700 pertenecen a siglos anteriores."
       },
@@ -97,12 +97,12 @@
         "syllabus_ref": "Tema 6.1.6: Etapas del teatro español del XX",
         "statement": "¿En cuál de las cuatro etapas del teatro español del siglo XX se sitúa Jacinto Benavente?",
         "options": [
-          "Comienzos de siglo (1900–1920): realismo burgués, moral y psicológico.",
-          "Vanguardias y renovación (años 20–30).",
+          "Final de siglo (años 70–90).",
           "Posguerra y dictadura (años 40–60).",
-          "Final de siglo (años 70–90)."
+          "Vanguardias y renovación (años 20–30).",
+          "Comienzos de siglo (1900–1920): realismo burgués, moral y psicológico."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Benavente representa la etapa de comienzos de siglo, evolucionando el realismo burgués del XIX.",
         "explanation_incorrect": "Las otras etapas corresponden a Valle-Inclán/Lorca, Buero/Mihura/Sastre/Arrabal y Liddell."
       },
@@ -114,8 +114,8 @@
         "options": [
           "El Premio Nobel de Literatura.",
           "El Premio Cervantes.",
-          "La Palma de Oro de Cannes.",
-          "El Premio Nacional de Poesía."
+          "El Premio Nacional de Poesía.",
+          "La Palma de Oro de Cannes."
         ],
         "correct_index": 0,
         "explanation_correct": "Jacinto Benavente (1866–1954) recibió el Premio Nobel de Literatura en 1922.",
@@ -127,12 +127,12 @@
         "syllabus_ref": "Tema 6.2.2: Poética de Benavente",
         "statement": "¿Cómo se sitúa la poética de Jacinto Benavente respecto al melodrama decimonónico?",
         "options": [
-          "Depura sus excesos espectaculares y los sustituye por contención, sutileza psicológica, ironía y observación de las tensiones ocultas.",
           "Multiplica los duelos, los fantasmas y los gritos grandilocuentes.",
+          "Depura sus excesos espectaculares y los sustituye por contención, sutileza psicológica, ironía y observación de las tensiones ocultas.",
           "Elimina por completo los diálogos.",
           "Adopta la biomecánica de Meyerhold."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Benavente renueva el drama realista sin romper con él, privilegiando el subtexto y la crítica moderada frente al exceso melodramático.",
         "explanation_incorrect": "La contención y la precisión dialógica son señas de identidad benaventinas."
       },
@@ -142,12 +142,12 @@
         "syllabus_ref": "Tema 6.2.4: Obras de Benavente",
         "statement": "¿Cuál es la comedia más célebre de Benavente inspirada en la tradición de la commedia dell'arte que reflexiona sobre los intereses económicos?",
         "options": [
-          "Los intereses creados (1907).",
-          "La malquerida (1913).",
           "El sí de las niñas (1806).",
-          "Escuadra hacia la muerte (1953)."
+          "La malquerida (1913).",
+          "Escuadra hacia la muerte (1953).",
+          "Los intereses creados (1907)."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Los intereses creados (1907) utiliza personajes tipo (Crispín, Leandro) de la commedia dell'arte para satirizar las convenciones sociales.",
         "explanation_incorrect": "La malquerida es un drama rural realista."
       },
@@ -158,9 +158,9 @@
         "statement": "¿Qué otra obra de Benavente (1908) comparte con La malquerida el entorno rural y los conflictos dentro del matrimonio y la familia?",
         "options": [
           "Señora ama.",
-          "La noche del sábado.",
+          "Nina.",
           "Luces de Bohemia.",
-          "Nina."
+          "La noche del sábado."
         ],
         "correct_index": 0,
         "explanation_correct": "Señora ama (1908) anticipa el drama rural familiar que culmina en La malquerida (1913).",
@@ -187,12 +187,12 @@
         "syllabus_ref": "La malquerida: Argumento",
         "statement": "¿Cuál es el conflicto oculto que desencadena la violencia y la tensión en la finca de La malquerida?",
         "options": [
-          "La atracción enfermiza y deseo prohibido que Esteban siente hacia su hijastra Acacia, provocando agresiones contra quienes intentan acercarse a ella.",
           "Una disputa por los límites de riego con el alcalde del pueblo.",
           "El deseo de Acacia de marcharse a estudiar a París.",
+          "La atracción enfermiza y deseo prohibido que Esteban siente hacia su hijastra Acacia, provocando agresiones contra quienes intentan acercarse a ella.",
           "La ruina económica de Raimunda tras perder la cosecha."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Esteban, segundo marido de Raimunda, siente un deseo reprimido hacia Acacia que provoca ataques contra los pretendientes de la joven.",
         "explanation_incorrect": "El núcleo dramático es íntimo, familiar y psicológico."
       },
@@ -202,12 +202,12 @@
         "syllabus_ref": "La malquerida: Personajes",
         "statement": "¿Qué representa el personaje de Raimunda en La malquerida?",
         "options": [
-          "La autoridad materna y el intento de sostener el orden familiar aparente, hasta descubrir la verdad traumática.",
           "Una criada indiferente al destino de la casa.",
           "La hija adolescente que huye del convento.",
-          "Una figura cómica de la commedia dell'arte."
+          "Una figura cómica de la commedia dell'arte.",
+          "La autoridad materna y el intento de sostener el orden familiar aparente, hasta descubrir la verdad traumática."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Raimunda, viuda vuelta a casar con Esteban, encarna el orden familiar y la autoridad materna quebrada al revelarse la verdad.",
         "explanation_incorrect": "La criada es Juliana y la hija es Acacia."
       },
@@ -217,12 +217,12 @@
         "syllabus_ref": "La malquerida: Personajes",
         "statement": "¿Cómo vive Acacia el conflicto en el hogar familiar?",
         "options": [
-          "Atrapada entre el miedo, la culpa, la represión y la imposibilidad de escapar del entorno cerrado.",
-          "Con absoluta indiferencia y alegría cómica.",
+          "Organizando una huelga campesina.",
           "Disfrazándose de hombre para huir a Madrid.",
-          "Organizando una huelga campesina."
+          "Atrapada entre el miedo, la culpa, la represión y la imposibilidad de escapar del entorno cerrado.",
+          "Con absoluta indiferencia y alegría cómica."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Acacia es el centro del conflicto, sometida a una tensión emocional opresiva que no puede verbalizar abiertamente.",
         "explanation_incorrect": "El disfraz masculino pertenece a Don Gil de las calzas verdes."
       },
@@ -232,12 +232,12 @@
         "syllabus_ref": "La malquerida: Personajes",
         "statement": "¿Qué personaje encarna la violencia contenida y el deseo reprimido en La malquerida?",
         "options": [
+          "Don Latino.",
           "Esteban.",
           "Tío Eusebio.",
-          "Simón.",
-          "Don Latino."
+          "Simón."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Esteban reprime su deseo prohibido hacia Acacia bajo una apariencia de respeto familiar, desatando violencia latente contra sus pretendientes.",
         "explanation_incorrect": "Tío Eusebio es el padre de la víctima (Faustino)."
       },
@@ -262,12 +262,12 @@
         "syllabus_ref": "La malquerida: Estructura dramática",
         "statement": "¿Cómo está organizada la estructura de La malquerida?",
         "options": [
-          "Estructura cerrada y lineal en tres actos, basada en la acumulación progresiva de indicios hasta la revelación final.",
           "Quince escenas autónomas sin hilo causal.",
           "Estructura circular del teatro del absurdo.",
+          "Estructura cerrada y lineal en tres actos, basada en la acumulación progresiva de indicios hasta la revelación final.",
           "Un único acto sin cambios."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Benavente respeta la progresión lineal clásica en tres actos, dosificando los indicios mediante el diálogo.",
         "explanation_incorrect": "Las quince escenas autónomas corresponden a Luces de Bohemia."
       },
@@ -277,12 +277,12 @@
         "syllabus_ref": "La malquerida: Espacio y tiempo",
         "statement": "¿Qué función dramática cumple la finca rural en La malquerida?",
         "options": [
+          "Simboliza el más allá sobrenatural.",
           "Funciona como espacio cerrado de control, aislamiento y rigidez moral que intensifica las pasiones ocultas.",
           "Es un mero decorado pintoresco sin influencia en los personajes.",
-          "Representa la libertad cosmopolita de París.",
-          "Simboliza el más allá sobrenatural."
+          "Representa la libertad cosmopolita de París."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El entorno campesino cerrado refuerza el peso del honor, el qué dirán y la imposibilidad de huida.",
         "explanation_incorrect": "El temario subraya que el espacio condiciona decisivamente la dinámica del conflicto."
       },
@@ -292,12 +292,12 @@
         "syllabus_ref": "La malquerida: Lenguaje y estilo",
         "statement": "¿Qué recurso comunicativo es fundamental en el estilo de La malquerida para construir la tensión psicológica?",
         "options": [
+          "La deformación grotesca de palabras inventadas.",
           "Lo implícito: silencios, insinuaciones y tensiones no expresadas abiertamente.",
           "La declamación lírica en décimas barrocas.",
-          "La deformación grotesca de palabras inventadas.",
           "El grito ritual artaudiano."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La palabra en Benavente sugiere más de lo que declara; el subtexto y los silencios sostienen la intriga.",
         "explanation_incorrect": "Es un estilo realista y contenido, sin versos barrocos ni deformación vanguardista."
       },
@@ -307,12 +307,12 @@
         "syllabus_ref": "Tema 6.2.1: Posición en la modernidad",
         "statement": "¿Por qué se afirma que Benavente ocupa una posición 'ambigua' dentro de la modernidad teatral española?",
         "options": [
-          "Porque no rompe formalmente con el realismo burgués del XIX, pero introduce una mirada irónica, sutil y psicológicamente compleja sobre la hipocresía social.",
           "Porque escribió tanto en inglés como en alemán.",
-          "Porque prohibió que se representaran sus obras en vida.",
-          "Porque fue un autor exclusivamente posdramático."
+          "Porque no rompe formalmente con el realismo burgués del XIX, pero introduce una mirada irónica, sutil y psicológicamente compleja sobre la hipocresía social.",
+          "Porque fue un autor exclusivamente posdramático.",
+          "Porque prohibió que se representaran sus obras en vida."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Renovó el teatro comercial desde dentro sin abrazar la ruptura vanguardista.",
         "explanation_incorrect": "Su ambigüedad radica en combinar estructuras tradicionales con crítica sutil y profundidad psicológica."
       },
@@ -322,12 +322,12 @@
         "syllabus_ref": "Tema 6.1.4: Realismo burgués",
         "statement": "¿Qué principio de Émile Zola y Stanislavski asimila moderadamente el teatro realista burgués de inicios del siglo XX?",
         "options": [
-          "La influencia del medio y las circunstancias sobre la conducta (Zola) y la verdad emocional y psicológica del personaje (Stanislavski).",
-          "La supermarioneta de Craig.",
           "El efecto V-Effekt de Brecht.",
-          "La fragmentación posdramática de Lehmann."
+          "La supermarioneta de Craig.",
+          "La fragmentación posdramática de Lehmann.",
+          "La influencia del medio y las circunstancias sobre la conducta (Zola) y la verdad emocional y psicológica del personaje (Stanislavski)."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El realismo psicológico burgués se apoya en la verosimilitud ambiental y la motivación interna coherente.",
         "explanation_incorrect": "Las demás opciones pertenecen a poéticas antirrealistas o posteriores."
       },
@@ -337,12 +337,12 @@
         "syllabus_ref": "La malquerida: Título de la obra",
         "statement": "¿A qué alude el título La malquerida?",
         "options": [
-          "A Acacia, deseada de forma enfermiza y culposa por su padrastro Esteban, convirtiéndose en objeto de un amor prohibido y destructivo.",
-          "A una finca abandonada que nadie quiere comprar.",
           "A una criada extranjera.",
+          "A una finca abandonada que nadie quiere comprar.",
+          "A Acacia, deseada de forma enfermiza y culposa por su padrastro Esteban, convirtiéndose en objeto de un amor prohibido y destructivo.",
           "A la ciudad de Madrid."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Acacia es 'la malquerida', marcada por el deseo ilícito de Esteban y las sospechas del entorno.",
         "explanation_incorrect": "El título designa directamente a Acacia y la naturaleza turbia de ese afecto."
       },
@@ -352,12 +352,12 @@
         "syllabus_ref": "La malquerida: Tiempo dramático",
         "statement": "¿Cómo es el tiempo dramático en La malquerida?",
         "options": [
-          "Lineal y continuo, sin saltos temporales ni fragmentaciones.",
+          "Inverso.",
           "Cíclico y mítico.",
           "Superposición simultánea de pasado, presente y futuro.",
-          "Inverso."
+          "Lineal y continuo, sin saltos temporales ni fragmentaciones."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La continuidad lineal refuerza la verosimilitud realista y la escalada progresiva de la tensión.",
         "explanation_incorrect": "La superposición temporal corresponde a El tragaluz y el tiempo mítico a Yerma."
       },
@@ -367,12 +367,12 @@
         "syllabus_ref": "La malquerida: Personajes secundarios",
         "statement": "¿Qué papel cumple el tío Eusebio en la trama?",
         "options": [
-          "Es el padre del joven asesinado (Faustino), cuya presencia y reclamo de justicia mantienen viva la sospecha sobre lo ocurrido en la casa.",
           "Es el novio secreto de Raimunda.",
+          "Es el padre del joven asesinado (Faustino), cuya presencia y reclamo de justicia mantienen viva la sospecha sobre lo ocurrido en la casa.",
           "Es un investigador del futuro.",
           "Es el alcalde corrupto."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El tío Eusebio reclama justicia por la muerte de su hijo tras la liberación de Norberto, presionando la revelación de la verdad.",
         "explanation_incorrect": "Su dolor y sospecha impulsan el avance de la intriga."
       },
@@ -383,9 +383,9 @@
         "statement": "¿Qué revela Benavente sobre la institución familiar tradicional en La malquerida?",
         "options": [
           "Que bajo una apariencia respetable de orden y honor pueden ocultarse abusos, represión y relaciones de poder destructivas.",
+          "Que el honor garantiza siempre la felicidad.",
           "Que la familia rural es siempre un paraíso idílico sin conflictos.",
-          "Que solo las familias urbanas tienen problemas morales.",
-          "Que el honor garantiza siempre la felicidad."
+          "Que solo las familias urbanas tienen problemas morales."
         ],
         "correct_index": 0,
         "explanation_correct": "La obra expone la distancia entre la fachada moral respetable y las pasiones reprimidas que corroen el hogar.",
@@ -412,12 +412,12 @@
         "syllabus_ref": "Tema 6.1.2: Marxismo en el teatro",
         "statement": "¿Cómo influye el marxismo en la concepción del personaje y la realidad en el teatro del siglo XX?",
         "options": [
+          "Propone volver a la tragedia aristotélica pura.",
           "Concibe al individuo como producto de condiciones materiales y relaciones de poder transformables, impulsando un teatro comprometido.",
-          "Defiende que la pobreza es un castigo astrológico inmutable.",
           "Rechaza cualquier análisis histórico o social en escena.",
-          "Propone volver a la tragedia aristotélica pura."
+          "Defiende que la pobreza es un castigo astrológico inmutable."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El marxismo inspira el teatro político de Piscator y Brecht, orientado a denunciar desigualdades y despertar conciencia crítica.",
         "explanation_incorrect": "El marxismo entiende las estructuras sociales como históricas y transformables."
       },
@@ -427,12 +427,12 @@
         "syllabus_ref": "Tema 6.2.3: Tono de Benavente",
         "statement": "¿Por qué se dice que el tono de Jacinto Benavente es 'contenido'?",
         "options": [
-          "Porque la emoción se sugiere mediante diálogos medidos e insinuaciones en lugar de exhibirse con grandilocuencia melodramática.",
-          "Porque sus obras duran solo cinco minutos.",
           "Porque ningún personaje siente emociones.",
-          "Porque se representaban sin público."
+          "Porque se representaban sin público.",
+          "Porque sus obras duran solo cinco minutos.",
+          "Porque la emoción se sugiere mediante diálogos medidos e insinuaciones en lugar de exhibirse con grandilocuencia melodramática."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La contención formal refuerza el realismo psicológico de sus piezas.",
         "explanation_incorrect": "La intensidad emocional existe, pero contenida bajo la superficie social."
       },
@@ -442,12 +442,12 @@
         "syllabus_ref": "La malquerida: Desenlace",
         "statement": "¿Cómo culmina el conflicto en el tercer acto de La malquerida?",
         "options": [
+          "Sin que nadie descubra nunca lo sucedido.",
           "Con la revelación pública de la verdad sobre la pasión de Esteban y el crimen, rompiendo el orden familiar aparente en un final trágico.",
           "Con una boda feliz y cómica entre todos.",
-          "Con la huida de Raimunda a París.",
-          "Sin que nadie descubra nunca lo sucedido."
+          "Con la huida de Raimunda a París."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La verdad sale a la luz de forma desgarradora, provocando la ruptura definitiva del hogar y un desenlace trágico.",
         "explanation_incorrect": "A diferencia de las comedias irónicas de Benavente, La malquerida posee una marcada dimensión trágica."
       },
@@ -457,12 +457,12 @@
         "syllabus_ref": "Tema 6.1.5: Segunda República y Guerra Civil",
         "statement": "¿Qué supuso la Guerra Civil española (1936–1939) para la evolución del teatro español?",
         "options": [
+          "El inicio de los corrales de comedias.",
           "Una fractura cultural profunda por el asesinato, encarcelamiento o exilio de autores clave y la posterior implantación de la censura franquista.",
           "El momento de mayor libertad vanguardista sin censura.",
-          "El inicio de los corrales de comedias.",
           "La desaparición definitiva de todos los teatros."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La Guerra Civil truncó el impulso renovador de la Segunda República (La Barraca, Misiones Pedagógicas) e impuso décadas de censura.",
         "explanation_incorrect": "Provocó una grave ruptura generacional y estética."
       },
@@ -473,9 +473,9 @@
         "statement": "¿Qué rasgo distingue a La noche del sábado (1903) dentro de la obra de Benavente?",
         "options": [
           "Su carácter más simbólico y estilizado, alejándose del realismo estricto.",
+          "Estar escrita en catalán.",
           "Ser una comedia de capa y espada barroca.",
-          "Ser un esperpento callejero.",
-          "Estar escrita en catalán."
+          "Ser un esperpento callejero."
         ],
         "correct_index": 0,
         "explanation_correct": "La noche del sábado muestra la vertiente simbolista y cosmopolita de Benavente.",
@@ -487,12 +487,12 @@
         "syllabus_ref": "La malquerida: Construcción de personajes",
         "statement": "¿Por qué los personajes de La malquerida no son héroes ni villanos absolutos?",
         "options": [
-          "Porque son individuos verosímiles con contradicciones internas, deseos reprimidos y condicionamientos sociales.",
+          "Porque actúan como marionetas mecánicas.",
           "Porque son figuras alegóricas sin nombre propio.",
           "Porque carecen de motivaciones psicológicas.",
-          "Porque actúan como marionetas mecánicas."
+          "Porque son individuos verosímiles con contradicciones internas, deseos reprimidos y condicionamientos sociales."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La ambigüedad psicológica dota de complejidad realista a Raimunda, Esteban y Acacia.",
         "explanation_incorrect": "Las marionetas o figuras alegóricas pertenecen a otras estéticas."
       },
@@ -502,12 +502,12 @@
         "syllabus_ref": "La malquerida: El Rubio",
         "statement": "¿Qué papel desempeña El Rubio en el entramado de La malquerida?",
         "options": [
-          "Es el criado de confianza y cómplice de Esteban en las agresiones contra los pretendientes de Acacia.",
-          "Es el prometido inocente de Acacia.",
           "Es el médico del pueblo.",
-          "Es el padre de Raimunda."
+          "Es el criado de confianza y cómplice de Esteban en las agresiones contra los pretendientes de Acacia.",
+          "Es el padre de Raimunda.",
+          "Es el prometido inocente de Acacia."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El Rubio actúa como brazo ejecutor y elemento de tensión en la finca, generando recelos en Juliana y Raimunda.",
         "explanation_incorrect": "El pretendiente absuelto es Norberto y el asesinado es Faustino."
       },
@@ -517,12 +517,12 @@
         "syllabus_ref": "La malquerida: Función del diálogo",
         "statement": "En La malquerida, ¿cómo avanza la acción dramática?",
         "options": [
-          "Mediante el diálogo y la acumulación de indicios psicológicos más que por grandes acontecimientos espectaculares en escena.",
           "Mediante batallas campales en cada acto.",
           "Mediante canciones corales y danzas rituales.",
+          "Mediante el diálogo y la acumulación de indicios psicológicos más que por grandes acontecimientos espectaculares en escena.",
           "Sin diálogos, solo por mímica."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La tensión se construye conversando, insinuando y confrontando versiones en el ámbito doméstico.",
         "explanation_incorrect": "Es un drama psicológico de interiores, no de batallas ni danzas rituales."
       },
@@ -532,12 +532,12 @@
         "syllabus_ref": "Tema 6.1.3: Censura y democracia",
         "statement": "¿Qué permitió la llegada de la democracia tras 1975 en el teatro español?",
         "options": [
-          "La eliminación de la censura, la ampliación de espacios y la apertura a la experimentación y tendencias internacionales.",
+          "El cierre de todos los teatros públicos.",
           "La vuelta obligatoria al teatro neoclásico.",
-          "La prohibición de las obras de Lorca.",
-          "El cierre de todos los teatros públicos."
+          "La eliminación de la censura, la ampliación de espacios y la apertura a la experimentación y tendencias internacionales.",
+          "La prohibición de las obras de Lorca."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La democracia recuperó la libertad creativa, pluralizó los lenguajes escénicos y permitió estrenar obras censuradas (como La taberna fantástica).",
         "explanation_incorrect": "Al contrario, supuso la apertura y recuperación de autores censurados."
       },
@@ -547,12 +547,12 @@
         "syllabus_ref": "La malquerida: Honor rural",
         "statement": "¿Por qué el entorno rural intensifica el conflicto en La malquerida respecto al teatro urbano burgués de Benavente?",
         "options": [
-          "Porque en el ámbito campesino tradicional las normas sociales, el honor y la estructura familiar son más rígidos y opresivos.",
+          "Porque no hay casas ni familias.",
           "Porque en el campo no existen las leyes.",
           "Porque los campesinos hablan en verso barroco.",
-          "Porque no hay casas ni familias."
+          "Porque en el ámbito campesino tradicional las normas sociales, el honor y la estructura familiar son más rígidos y opresivos."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La rigidez moral y el aislamiento de la finca rural agudizan la represión y desembocan en tragedia.",
         "explanation_incorrect": "El entorno rural condiciona psicológica y socialmente a los personajes."
       },
@@ -562,12 +562,12 @@
         "syllabus_ref": "Tema 6.1.5: Teatro comercial vs renovación",
         "statement": "¿Qué dos tendencias convivieron en el teatro español de las primeras décadas del siglo XX?",
         "options": [
-          "Un teatro comercial dirigido al entretenimiento burgués y diversos intentos de renovación estética influidos por Europa.",
-          "Únicamente teatro religioso medieval.",
+          "Exclusivamente ópera italiana.",
           "Solo teatro posdramático y performance.",
-          "Exclusivamente ópera italiana."
+          "Un teatro comercial dirigido al entretenimiento burgués y diversos intentos de renovación estética influidos por Europa.",
+          "Únicamente teatro religioso medieval."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La tensión entre teatro comercial (del que Benavente fue referente renovado) y vanguardia renovadora (Valle-Inclán, Lorca) define ese periodo.",
         "explanation_incorrect": "El teatro posdramático surge a finales del siglo XX."
       },
@@ -577,12 +577,12 @@
         "syllabus_ref": "La malquerida: Registro lingüístico",
         "statement": "¿Qué registro predomina en La malquerida?",
         "options": [
-          "Natural, claro y contenido, adaptado al habla cotidiana rural sin caer en la caricatura vulgar.",
-          "Culterano y hermético.",
+          "Científico-técnico.",
           "Absurdo e incoherente.",
-          "Científico-técnico."
+          "Natural, claro y contenido, adaptado al habla cotidiana rural sin caer en la caricatura vulgar.",
+          "Culterano y hermético."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Benavente mantiene elegancia y naturalidad realista adaptadas al contexto rural castellano.",
         "explanation_incorrect": "No busca la caricatura grotesca sino la verosimilitud psicológica."
       },
@@ -594,8 +594,8 @@
         "options": [
           "Benavente mantiene la verosimilitud realista y la prosa cotidiana; Lorca poetiza la realidad con simbolismo, lirismo, coros y dimensión mítica.",
           "Benavente escribe en verso y Lorca en prosa burocrática.",
-          "Lorca sitúa Yerma en un salón burgués de Madrid.",
-          "No existe ninguna diferencia estilística."
+          "No existe ninguna diferencia estilística.",
+          "Lorca sitúa Yerma en un salón burgués de Madrid."
         ],
         "correct_index": 0,
         "explanation_correct": "Ambos abordan conflictos rurales y represión, pero Benavente desde el realismo psicológico y Lorca desde el teatro poético y ritual.",
@@ -607,12 +607,12 @@
         "syllabus_ref": "Tema 6.2.1: Crítica posterior a Benavente",
         "statement": "¿Por qué fue discutida posteriormente la obra de Benavente por generaciones más renovadoras como la de Valle-Inclán?",
         "options": [
-          "Porque la consideraban demasiado acomodada al gusto burgués y poco rupturista en lo formal.",
           "Porque les parecía demasiado vanguardista y surrealista.",
-          "Porque no tenía diálogos.",
-          "Porque defendía el marxismo revolucionario."
+          "Porque defendía el marxismo revolucionario.",
+          "Porque la consideraban demasiado acomodada al gusto burgués y poco rupturista en lo formal.",
+          "Porque no tenía diálogos."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Los autores vanguardistas y críticos reclamaban una ruptura formal más radical frente al teatro bien hecho de Benavente.",
         "explanation_incorrect": "Benavente fue precisamente el gran representante del teatro burgués de calidad."
       },
@@ -671,12 +671,12 @@
         "syllabus_ref": "Tema 7.1: Evolución estética de Valle-Inclán",
         "statement": "¿Qué evolución estética siguió la obra de Ramón María del Valle-Inclán?",
         "options": [
-          "Desde el esteticismo modernista refinado y aristocratizante hacia una mirada crítica y deformadora que culmina en el esperpento.",
           "Desde el esperpento grotesco hacia el Neoclasicismo ilustrado.",
-          "Desde el teatro posdramático hacia la comedia de capa y espada.",
-          "Mantuvo exactamente el mismo estilo naturalista toda su vida."
+          "Desde el esteticismo modernista refinado y aristocratizante hacia una mirada crítica y deformadora que culmina en el esperpento.",
+          "Mantuvo exactamente el mismo estilo naturalista toda su vida.",
+          "Desde el teatro posdramático hacia la comedia de capa y espada."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Valle-Inclán evolucionó del modernismo simbolista (Comedias bárbaras) a una fase intermedia (Divinas palabras) hasta crear el esperpento.",
         "explanation_incorrect": "Su trayectoria es un proceso progresivo de radicalización crítica y deformación formal."
       },
@@ -686,12 +686,12 @@
         "syllabus_ref": "Tema 7.2: Definición del esperpento",
         "statement": "¿En qué consiste esencialmente el 'esperpento' creado por Valle-Inclán?",
         "options": [
-          "En la deformación sistemática de la realidad (como un espejo cóncavo) para revelar su verdadera esencia grotesca e injusta.",
+          "En el respeto estricto de las tres unidades aristotélicas.",
           "En la reproducción fotográfica e imparcial de la vida burguesa.",
-          "En la idealización romántica de los héroes medievales.",
-          "En el respeto estricto de las tres unidades aristotélicas."
+          "En la deformación sistemática de la realidad (como un espejo cóncavo) para revelar su verdadera esencia grotesca e injusta.",
+          "En la idealización romántica de los héroes medievales."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Valle-Inclán parte de que la realidad española es grotesca en sí misma y exige ser distorsionada para comprenderse críticamente.",
         "explanation_incorrect": "El esperpento rompe precisamente con la mímesis realista y la idealización."
       },
@@ -701,12 +701,12 @@
         "syllabus_ref": "Tema 7.2: Conexiones europeas del esperpento",
         "statement": "¿Con qué dos corrientes teatrales europeas del siglo XX se relaciona el esperpento según el temario?",
         "options": [
-          "Con el expresionismo (por su deformación reveladora) y anticipa el teatro épico de Brecht (por la ruptura de la identificación emocional y la distancia crítica).",
           "Con el Neoclasicismo francés de Racine y el naturalismo de Zola.",
-          "Con la comedia dell'arte y el auto sacramental.",
-          "Únicamente con el teatro romántico de Victor Hugo."
+          "Únicamente con el teatro romántico de Victor Hugo.",
+          "Con el expresionismo (por su deformación reveladora) y anticipa el teatro épico de Brecht (por la ruptura de la identificación emocional y la distancia crítica).",
+          "Con la comedia dell'arte y el auto sacramental."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El esperpento conecta con el expresionismo y la teatralidad moderna (Meyerhold) y anticipa el distanciamiento crítico brechtiano.",
         "explanation_incorrect": "Se opone frontalmente al naturalismo de Zola y al Neoclasicismo."
       },
@@ -732,9 +732,9 @@
         "statement": "¿Qué tres obras pertenecen a la primera etapa de Valle-Inclán bajo el título conjunto de Comedias bárbaras?",
         "options": [
           "Águila de blasón, Romance de lobos y Cara de plata.",
+          "Escuadra hacia la muerte, La mordaza y La taberna fantástica.",
           "Los cuernos de don Friolera, Las galas del difunto y La hija del capitán.",
-          "Bodas de sangre, Yerma y La casa de Bernarda Alba.",
-          "Escuadra hacia la muerte, La mordaza y La taberna fantástica."
+          "Bodas de sangre, Yerma y La casa de Bernarda Alba."
         ],
         "correct_index": 0,
         "explanation_correct": "Las Comedias bárbaras (Águila de blasón, Romance de lobos y Cara de plata) muestran ambientes rurales violentos con lenguaje simbolista.",
@@ -746,12 +746,12 @@
         "syllabus_ref": "Tema 7.5: Obras de Valle-Inclán",
         "statement": "¿Qué obra intermedia de Valle-Inclán intensifica lo grotesco y la denuncia moral en un ambiente rural antes de Luces de Bohemia?",
         "options": [
-          "Divinas palabras.",
-          "La malquerida.",
+          "Ninette y un señor de Murcia.",
           "El sí de las niñas.",
-          "Ninette y un señor de Murcia."
+          "Divinas palabras.",
+          "La malquerida."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Divinas palabras marca la transición hacia la estética deformadora y grotesca.",
         "explanation_incorrect": "Las demás obras pertenecen a otros autores."
       },
@@ -762,9 +762,9 @@
         "statement": "¿En qué año fue escrita Luces de Bohemia (y cuándo fue ampliada con tres escenas)?",
         "options": [
           "Escrita en 1920 y ampliada en 1924.",
-          "Escrita en 1898 y ampliada en 1905.",
           "Escrita en 1936 y estrenada en 1939.",
-          "Escrita en 1966 y estrenada en 1985."
+          "Escrita en 1966 y estrenada en 1985.",
+          "Escrita en 1898 y ampliada en 1905."
         ],
         "correct_index": 0,
         "explanation_correct": "Publicada inicialmente por entregas en 1920 y ampliada en su edición definitiva de libro en 1924.",
@@ -776,12 +776,12 @@
         "syllabus_ref": "Luces de Bohemia: Argumento",
         "statement": "¿Qué narra Luces de Bohemia?",
         "options": [
+          "La rebelión de un pueblo cordobés contra un comendador.",
           "La última noche de Max Estrella, poeta ciego y arruinado, recorriendo Madrid junto a Don Latino hasta su muerte y entierro.",
           "El viaje de un señor de Murcia a París en busca de aventuras.",
-          "La rebelión de un pueblo cordobés contra un comendador.",
           "El juicio sobrenatural de un seductor en un cementerio."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El itinerario nocturno de Max Estrella permite retratar la miseria social, corrupción política y decadencia cultural de España.",
         "explanation_incorrect": "Las otras opciones resumen Ninette, Fuenteovejuna y Don Juan Tenorio."
       },
@@ -791,12 +791,12 @@
         "syllabus_ref": "Luces de Bohemia: Personajes",
         "statement": "¿Qué encarna el protagonista Max Estrella?",
         "options": [
-          "Al poeta ciego e intelectual fracasado cuya lucidez crítica contrasta con la degradación y corrupción del entorno.",
-          "A un burgués enriquecido y feliz con el sistema político.",
+          "A un joven militar ilustrado.",
           "A un ministro corrupto.",
-          "A un joven militar ilustrado."
+          "A un burgués enriquecido y feliz con el sistema político.",
+          "Al poeta ciego e intelectual fracasado cuya lucidez crítica contrasta con la degradación y corrupción del entorno."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Max Estrella combina la dignidad trágica del artista lúcido con la degradación esperpéntica de su miseria.",
         "explanation_incorrect": "Max Estrella muere pobre, ciego y olvidado en el portal de su casa."
       },
@@ -806,12 +806,12 @@
         "syllabus_ref": "Luces de Bohemia: Personajes",
         "statement": "¿Cómo se caracteriza a Don Latino de Hispalis?",
         "options": [
-          "Como una figura grotesca, oportunista y parasitaria que acompaña a Max pero lo traiciona y le roba la cartera tras su muerte.",
           "Como un amigo fiel e incorruptible.",
+          "Como una figura grotesca, oportunista y parasitaria que acompaña a Max pero lo traiciona y le roba la cartera tras su muerte.",
           "Como el padre de Max.",
           "Como el rey de España."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Don Latino es el contrapunto cínico y mezquino de Max, culminando su vileza al robarle la cartera con el décimo de lotería premiado.",
         "explanation_incorrect": "Es uno de los personajes más degradados moralmente de la obra."
       },
@@ -821,12 +821,12 @@
         "syllabus_ref": "Luces de Bohemia: Construcción de personajes",
         "statement": "¿Cómo están construidos los personajes en la lógica del esperpento?",
         "options": [
+          "Como héroes románticos redimidos.",
           "Mediante la deformación, deshumanización o animalización, funcionando como tipos, caricaturas o máscaras sociales más que como psicologías complejas.",
-          "Como modelos ideales de belleza clásica griega.",
           "Como personajes realistas psicológicos al estilo de Moratín.",
-          "Como héroes románticos redimidos."
+          "Como modelos ideales de belleza clásica griega."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "En el esperpento desaparece el héroe clásico y los personajes se convierten en muñecos, máscaras o caricaturas grotescas.",
         "explanation_incorrect": "La deformación y deshumanización son rasgos esenciales del esperpento."
       },
@@ -851,12 +851,12 @@
         "syllabus_ref": "Luces de Bohemia: Tiempo",
         "statement": "¿Cómo se organiza el tiempo dramático en Luces de Bohemia?",
         "options": [
-          "Se concentra en un recorrido de unas pocas horas (una noche hasta el entierro al día siguiente), pero con sensación de amplio descenso vital y simbólico.",
-          "Abarca cincuenta años en dos partes.",
+          "Retrocede hacia atrás desde el final.",
           "Es completamente atemporal.",
-          "Retrocede hacia atrás desde el final."
+          "Abarca cincuenta años en dos partes.",
+          "Se concentra en un recorrido de unas pocas horas (una noche hasta el entierro al día siguiente), pero con sensación de amplio descenso vital y simbólico."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La condensación nocturna intensifica la sensación de descenso a los infiernos de la sociedad española.",
         "explanation_incorrect": "No abarca cincuenta años ni es retrospectivo."
       },
@@ -866,12 +866,12 @@
         "syllabus_ref": "Luces de Bohemia: Lenguaje y estilo",
         "statement": "¿Qué caracteriza el lenguaje de Luces de Bohemia?",
         "options": [
-          "La mezcla extrema de registros (culto, modernista, vulgar, madrileño/castizo, argot), hipérboles, ironía y sarcasmo.",
-          "La uniformidad elegante del habla burguesa neoclásica.",
+          "La ausencia total de humor.",
           "El uso exclusivo de versos alejandrinos.",
-          "La ausencia total de humor."
+          "La uniformidad elegante del habla burguesa neoclásica.",
+          "La mezcla extrema de registros (culto, modernista, vulgar, madrileño/castizo, argot), hipérboles, ironía y sarcasmo."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La deformación lingüística refleja y potencia la deformación grotesca de la realidad representada.",
         "explanation_incorrect": "Su riqueza verbal mezcla lo más elevado con lo más chabacano."
       },
@@ -881,12 +881,12 @@
         "syllabus_ref": "Luces de Bohemia: Teoría del espejo cóncavo",
         "statement": "En la célebre Escena XII, ¿a qué compara Max Estrella los espejos cóncavos del Callejón del Gato?",
         "options": [
-          "A la deformación sistemática del esperpento, afirmando que los héroes clásicos reflejados en ellos dan el esperpento porque España es una deformación grotesca de la civilización europea.",
           "A la cuarta pared de Stanislavski.",
+          "A la pureza del teatro poético lorquiano.",
           "A la regla neoclásica de las tres unidades.",
-          "A la pureza del teatro poético lorquiano."
+          "A la deformación sistemática del esperpento, afirmando que los héroes clásicos reflejados en ellos dan el esperpento porque España es una deformación grotesca de la civilización europea."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "En la Escena XII, Max formula la poética del esperpento a partir de los espejos deformantes del Callejón del Gato.",
         "explanation_incorrect": "Es la declaración metateatral más famosa de Valle-Inclán."
       },
@@ -896,12 +896,12 @@
         "syllabus_ref": "Luces de Bohemia: Escena del calabozo",
         "statement": "¿Qué episodio de fuerte denuncia política ocurre cuando Max Estrella es detenido e ingresado en el calabozo?",
         "options": [
+          "Un recital alegre de zarzuela.",
           "Su diálogo con Mateo, un preso obrero anarquista catalán que prevé que lo matarán aplicándole la 'ley de fugas'.",
           "Su nombramiento como Ministro de Gobernación.",
-          "Una boda secreta con Madama Collet.",
-          "Un recital alegre de zarzuela."
+          "Una boda secreta con Madama Collet."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La Escena VI (el calabozo con el preso catalán) es uno de los momentos de mayor gravedad trágica y denuncia de la represión policial.",
         "explanation_incorrect": "La escena denuncia explícitamente la violencia estatal contra el movimiento obrero."
       },
@@ -911,12 +911,12 @@
         "syllabus_ref": "Luces de Bohemia: Mezcla de tonos",
         "statement": "¿Qué efecto busca en el espectador la convivencia constante de dolor trágico y humor negro/grotesco?",
         "options": [
-          "Producir extrañamiento y distanciamiento crítico en lugar de identificación sentimental pasiva.",
-          "Hacer olvidar los problemas políticos del país.",
           "Convertir la obra en un sainete inocente.",
-          "Probar que los personajes son felices."
+          "Hacer olvidar los problemas políticos del país.",
+          "Probar que los personajes son felices.",
+          "Producir extrañamiento y distanciamiento crítico en lugar de identificación sentimental pasiva."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Dolor y risa conviven para provocar una mirada lúcida y crítica sobre la injusticia.",
         "explanation_incorrect": "No busca evasión sino incomodidad y lucidez crítica."
       },
@@ -926,12 +926,12 @@
         "syllabus_ref": "Luces de Bohemia: Las acotaciones",
         "statement": "¿Qué papel singular desempeñan las acotaciones en Luces de Bohemia?",
         "options": [
-          "Tienen un altísimo valor literario, plástico y expresionista, describiendo luces, gestos animalizados y atmósferas deformadas.",
           "Se limitan a decir 'Sale' y 'Entra'.",
-          "No existen acotaciones en toda la obra.",
-          "Están escritas en verso octosílabo."
+          "Están escritas en verso octosílabo.",
+          "Tienen un altísimo valor literario, plástico y expresionista, describiendo luces, gestos animalizados y atmósferas deformadas.",
+          "No existen acotaciones en toda la obra."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Las acotaciones de Valle-Inclán son verdaderas piezas poéticas y visuales que guían la deformación escénica.",
         "explanation_incorrect": "Fueron tan ricas que durante años se discutió su dificultad de puesta en escena."
       },
@@ -941,12 +941,12 @@
         "syllabus_ref": "Tema 7.5: Otros esperpentos",
         "statement": "¿Cuál de las siguientes obras NO es un esperpento de Valle-Inclán?",
         "options": [
-          "La taberna fantástica.",
+          "La hija del capitán.",
           "Los cuernos de don Friolera.",
-          "Las galas del difunto.",
-          "La hija del capitán."
+          "La taberna fantástica.",
+          "Las galas del difunto."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La taberna fantástica es de Alfonso Sastre (aunque hereda la influencia del esperpento).",
         "explanation_incorrect": "Las otras tres forman la trilogía esperpéntica de Valle-Inclán."
       },
@@ -956,12 +956,12 @@
         "syllabus_ref": "Luces de Bohemia: Familia de Max",
         "statement": "¿Qué personajes forman la familia de Max Estrella que sufre las consecuencias de su miseria y su muerte?",
         "options": [
-          "Su mujer francesa Madama Collet y su hija Claudinita (quienes finalmente se suicidan).",
-          "Doña Irene y Paquita.",
+          "Elsa y Chloé.",
           "Raimunda y Acacia.",
-          "Elsa y Chloé."
+          "Su mujer francesa Madama Collet y su hija Claudinita (quienes finalmente se suicidan).",
+          "Doña Irene y Paquita."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Madama Collet y Claudinita aparecen en la pobreza del sotabanco y el velatorio, cerrando la tragedia con su suicidio.",
         "explanation_incorrect": "Las demás parejas pertenecen a Moratín, Benavente y Liddell."
       },
@@ -972,9 +972,9 @@
         "statement": "¿Qué sectores culturales y literarios satiriza Valle-Inclán en Luces de Bohemia?",
         "options": [
           "Tanto la bohemia degradada e impotente como la prensa sensacionalista, la Academia oficial y la mediocridad del mundo editorial.",
-          "Únicamente a los dramaturgos griegos.",
+          "No hay ninguna sátira literaria en la obra.",
           "Exclusivamente a los pintores italianos del Renacimiento.",
-          "No hay ninguna sátira literaria en la obra."
+          "Únicamente a los dramaturgos griegos."
         ],
         "correct_index": 0,
         "explanation_correct": "Desde el librero Zaratustra hasta los modernistas epigonales y el Ministro, Valle-Inclán retrata la corrupción y miseria cultural.",
@@ -986,12 +986,12 @@
         "syllabus_ref": "Luces de Bohemia: Escena del Ministerio",
         "statement": "¿Qué descubre Max Estrella cuando acude al Ministerio de la Gobernación a protestar por su detención?",
         "options": [
-          "Que el Ministro es un antiguo compañero suyo de juventud bohemia, hoy corrompido por el poder, que intenta comprar su silencio con dinero.",
+          "Que el Ministro renuncia a su cargo para hacerse poeta.",
           "Que el Ministro es su propio hijo.",
-          "Que el Ministerio ha sido destruido.",
-          "Que el Ministro renuncia a su cargo para hacerse poeta."
+          "Que el Ministro es un antiguo compañero suyo de juventud bohemia, hoy corrompido por el poder, que intenta comprar su silencio con dinero.",
+          "Que el Ministerio ha sido destruido."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El reencuentro con Paco (el Ministro) evidencia el contraste entre quien se vendió al sistema y quien conservó su dignidad en la miseria.",
         "explanation_incorrect": "Max acepta el dinero por necesidad pero el episodio desnuda la corrupción política."
       },
@@ -1001,12 +1001,12 @@
         "syllabus_ref": "Luces de Bohemia: Ruptura de la ilusión",
         "statement": "¿Cómo rompe Luces de Bohemia la ilusión teatral naturalista?",
         "options": [
-          "Mediante la caricatura extrema, el cambio rápido de espacios, las referencias metateatrales y la distancia irónica ante la muerte.",
-          "Mediante la construcción de una cuarta pared psicológica cerrada.",
           "Mediante el uso de tres actos en una posada real.",
+          "Mediante la construcción de una cuarta pared psicológica cerrada.",
+          "Mediante la caricatura extrema, el cambio rápido de espacios, las referencias metateatrales y la distancia irónica ante la muerte.",
           "Eliminando cualquier comentario crítico."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El espectador es consciente del artificio escénico y adopta una postura crítica.",
         "explanation_incorrect": "Se opone directamente al ilusionismo naturalista."
       },
@@ -1016,12 +1016,12 @@
         "syllabus_ref": "Tema 7.1: Contexto del 98",
         "statement": "¿Qué crisis histórica alimentó la visión desencantada y crítica de Valle-Inclán sobre España?",
         "options": [
-          "La crisis posterior al Desastre del 98, la inestabilidad política de la Restauración y la conflictividad social de principios del XX.",
-          "La Guerra de Sucesión de 1700.",
           "La Transición de 1978.",
-          "El descubrimiento de América."
+          "La crisis posterior al Desastre del 98, la inestabilidad política de la Restauración y la conflictividad social de principios del XX.",
+          "El descubrimiento de América.",
+          "La Guerra de Sucesión de 1700."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Valle-Inclán comparte la preocupación crítica por el atraso y la decadencia española tras 1898, llevándola a su expresión más radical.",
         "explanation_incorrect": "Las demás fechas no corresponden al contexto de Luces de Bohemia."
       },
@@ -1031,12 +1031,12 @@
         "syllabus_ref": "Luces de Bohemia: Escena final",
         "statement": "¿Dónde transcurre la escena final (Escena XV) de Luces de Bohemia, tras el entierro de Max?",
         "options": [
-          "En la taberna de Pica Lagartos, donde Don Latino bebe con el dinero del décimo robado y se anuncia la muerte de la mujer y la hija de Max.",
-          "En el palacio real de Madrid.",
           "En París junto a Rubén Darío.",
-          "En un convento de Sevilla."
+          "En un convento de Sevilla.",
+          "En la taberna de Pica Lagartos, donde Don Latino bebe con el dinero del décimo robado y se anuncia la muerte de la mujer y la hija de Max.",
+          "En el palacio real de Madrid."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La escena final en la taberna cierra el círculo grotesco: Don Latino brinda cínicamente mientras la tragedia familiar se consuma.",
         "explanation_incorrect": "La taberna de Pica Lagartos es el cierre amargo y grotesco de la obra."
       },
@@ -1046,12 +1046,12 @@
         "syllabus_ref": "Luces de Bohemia: Valoración",
         "statement": "¿Por qué se considera Luces de Bohemia una obra bisagra en la modernidad teatral española?",
         "options": [
-          "Porque rompe definitivamente con el realismo del XIX, inaugura el esperpento y anticipa técnicas del teatro épico y contemporáneo.",
           "Porque recupera las tres unidades neoclásicas.",
           "Porque fue la última comedia de capa y espada.",
-          "Porque imita fielmente a Benavente."
+          "Porque imita fielmente a Benavente.",
+          "Porque rompe definitivamente con el realismo del XIX, inaugura el esperpento y anticipa técnicas del teatro épico y contemporáneo."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Es la gran ruptura vanguardista de la escena española del siglo XX.",
         "explanation_incorrect": "Se opone tanto al Neoclasicismo como al realismo burgués benaventino."
       },
@@ -1062,8 +1062,8 @@
         "statement": "¿Cómo se trata el tema de la muerte en Luces de Bohemia?",
         "options": [
           "Sin solemnidad heroica ni idealización, sino rodeada de miseria, frío, cinismo y detalles grotescos (como comprobar con una cerilla si Max está muerto).",
-          "Con apoteosis angelical y redención romántica.",
           "No muere ningún personaje en toda la obra.",
+          "Con apoteosis angelical y redención romántica.",
           "Mediante un duelo caballeresco medieval."
         ],
         "correct_index": 0,
@@ -1076,12 +1076,12 @@
         "syllabus_ref": "Luces de Bohemia: El niño muerto",
         "statement": "¿Qué ocurre en la Escena XI cuando Max y Don Latino pasan por una calle tras una carga policial?",
         "options": [
-          "Una madre llora con su niño muerto en brazos por una bala perdida, mientras los transeúntes y guardias reaccionan con indiferencia o cinismo.",
-          "Se celebra una procesión festiva de bodas.",
           "Max recupera milagrosamente la vista.",
-          "Don Latino es detenido por error."
+          "Una madre llora con su niño muerto en brazos por una bala perdida, mientras los transeúntes y guardias reaccionan con indiferencia o cinismo.",
+          "Don Latino es detenido por error.",
+          "Se celebra una procesión festiva de bodas."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La Escena XI muestra la brutalidad cotidiana de la represión y la insensibilidad social.",
         "explanation_incorrect": "Es uno de los momentos más desgarradores de la obra."
       },
@@ -1091,12 +1091,12 @@
         "syllabus_ref": "Tema 7.2: Esperpento y Meyerhold",
         "statement": "¿Qué rasgo comparte el esperpento de Valle-Inclán con la teatralidad moderna de Meyerhold?",
         "options": [
-          "La conciencia del artificio escénico y el rechazo a la imitación naturalista de la vida cotidiana.",
+          "El respeto a las unidades clásicas.",
           "La defensa de la cuarta pared psicológica.",
           "La reproducción exacta de habitaciones burguesas.",
-          "El respeto a las unidades clásicas."
+          "La conciencia del artificio escénico y el rechazo a la imitación naturalista de la vida cotidiana."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Ambos celebran la teatralidad explícita y la deformación expresiva frente al realismo ilusionista.",
         "explanation_incorrect": "Meyerhold rechazaba la cuarta pared y el naturalismo."
       },
@@ -1106,12 +1106,12 @@
         "syllabus_ref": "Luces de Bohemia: Personajes reales",
         "statement": "¿Qué poeta hispanoamericano real aparece como personaje en Luces de Bohemia?",
         "options": [
-          "Rubén Darío.",
-          "Pablo Neruda.",
           "Octavio Paz.",
-          "Jorge Luis Borges."
+          "Jorge Luis Borges.",
+          "Pablo Neruda.",
+          "Rubén Darío."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Rubén Darío, amigo y referente modernista de Valle-Inclán, dialoga con Max Estrella en el café y asiste a su entierro junto al Marqués de Bradomín.",
         "explanation_incorrect": "Los demás autores pertenecen a generaciones posteriores."
       },
@@ -1121,12 +1121,12 @@
         "syllabus_ref": "Luces de Bohemia: El Marqués de Bradomín",
         "statement": "¿Qué célebre personaje de las Sonatas modernistas de Valle-Inclán reaparece en el cementerio durante el entierro de Max?",
         "options": [
-          "El Marqués de Bradomín.",
+          "Don Diego.",
           "Don Gil de las calzas verdes.",
-          "Segismundo.",
-          "Don Diego."
+          "El Marqués de Bradomín.",
+          "Segismundo."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El Marqués de Bradomín conversa con Rubén Darío en la Escena XIV, conectando el pasado modernista del autor con el esperpento.",
         "explanation_incorrect": "Los otros personajes pertenecen a Tirso, Calderón y Moratín."
       },
@@ -1137,9 +1137,9 @@
         "statement": "¿Qué gesto grotesco realiza el sepulturero o Basilio Soulinake en el velatorio de Max Estrella?",
         "options": [
           "Soulinake sostiene que Max no está muerto sino cataléptico y le quema un dedo con una cerilla para comprobarlo.",
-          "Le lee un decreto real de perdón.",
           "Lo viste de rey de Polonia.",
-          "Le devuelve la cartera robada."
+          "Le devuelve la cartera robada.",
+          "Le lee un decreto real de perdón."
         ],
         "correct_index": 0,
         "explanation_correct": "La Escena XIII (el velatorio en el sotabanco) lleva la mezcla de dolor y farsa macabra al extremo con la escena de Soulinake.",
@@ -1152,9 +1152,9 @@
         "statement": "¿Qué denuncia Valle-Inclán a través de personajes secundarios como policías, funcionarios, periodistas y usureros?",
         "options": [
           "La corrupción estructural de las instituciones y la hipocresía moral de la sociedad española.",
+          "El exceso de libertad política.",
           "La superioridad moral de la burocracia.",
-          "La falta de teatros en los pueblos.",
-          "El exceso de libertad política."
+          "La falta de teatros en los pueblos."
         ],
         "correct_index": 0,
         "explanation_correct": "Cada tipo social deformado ilustra un engranaje de la degradación colectiva.",
@@ -1166,12 +1166,12 @@
         "syllabus_ref": "Luces de Bohemia: Unidad de la obra",
         "statement": "Si Luces de Bohemia carece de progresión causal clásica, ¿qué le otorga unidad?",
         "options": [
-          "El itinerario nocturno del protagonista (Max Estrella) y la coherencia temática de la crítica social.",
-          "La presencia de un único decorado cerrado.",
           "La división en tres actos con boda final.",
-          "La lectura de un narrador omnisciente."
+          "La lectura de un narrador omnisciente.",
+          "La presencia de un único decorado cerrado.",
+          "El itinerario nocturno del protagonista (Max Estrella) y la coherencia temática de la crítica social."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La unidad episódica se sostiene en el viaje descendente del protagonista y la unidad de sentido esperpéntico.",
         "explanation_incorrect": "Tiene quince escenas en múltiples espacios."
       },
@@ -1181,12 +1181,12 @@
         "syllabus_ref": "Tema 7.2: Influencia posterior",
         "statement": "¿En qué dramaturgo posterior de nuestro temario se percibe claramente la huella del esperpento y lo grotesco de Valle-Inclán?",
         "options": [
-          "En Alfonso Sastre (especialmente en La taberna fantástica).",
           "En Leandro Fernández de Moratín.",
-          "En Tirso de Molina.",
-          "En José Zorrilla."
+          "En Alfonso Sastre (especialmente en La taberna fantástica).",
+          "En José Zorrilla.",
+          "En Tirso de Molina."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Alfonso Sastre integra rasgos del esperpento y el grotesco en La taberna fantástica para retratar la marginalidad.",
         "explanation_incorrect": "Moratín, Tirso y Zorrilla son anteriores a Valle-Inclán."
       },
@@ -1196,12 +1196,12 @@
         "syllabus_ref": "Luces de Bohemia: Ceguera de Max",
         "statement": "¿Qué paradoja simbólica encierra la ceguera física de Max Estrella?",
         "options": [
-          "Que siendo ciego es el personaje más lúcido capaz de ver y denunciar la miseria moral de España, frente a la ceguera ética de quienes tienen vista.",
-          "Que no puede hablar en escena.",
           "Que le impide salir de su habitación.",
-          "Que lo convierte en un personaje cómico sin lucidez."
+          "Que lo convierte en un personaje cómico sin lucidez.",
+          "Que no puede hablar en escena.",
+          "Que siendo ciego es el personaje más lúcido capaz de ver y denunciar la miseria moral de España, frente a la ceguera ética de quienes tienen vista."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Como el adivino ciego clásico, Max ve la verdad oculta de su tiempo.",
         "explanation_incorrect": "Max recorre todo Madrid y mantiene una lucidez mordaz hasta su muerte."
       },
@@ -1212,9 +1212,9 @@
         "statement": "¿Por qué se afirma en el temario que el destino trágico en Valle-Inclán aparece 'desde una perspectiva deformada'?",
         "options": [
           "Porque la tragedia no se presenta de forma elevada o heroica, sino envuelta en situaciones grotescas y absurdas.",
-          "Porque no ocurre ninguna desgracia.",
+          "Porque todo termina con un baile festivo.",
           "Porque los personajes hablan en latín clásico.",
-          "Porque todo termina con un baile festivo."
+          "Porque no ocurre ninguna desgracia."
         ],
         "correct_index": 0,
         "explanation_correct": "La degradación grotesca sustituye la nobleza de la tragedia clásica, subrayando el absurdo de la existencia.",
@@ -1226,12 +1226,12 @@
         "syllabus_ref": "Luces de Bohemia: La prensa",
         "statement": "¿Qué ocurre en la redacción del periódico El Popular en la Escena VII?",
         "options": [
-          "Se muestra la mediocridad, el cinismo y la falta de libertad o compromiso de la prensa comercial de la época.",
           "Los periodistas organizan la liberación de Max por la fuerza.",
+          "Se muestra la mediocridad, el cinismo y la falta de libertad o compromiso de la prensa comercial de la época.",
           "Se imprime el texto de Fuenteovejuna.",
           "Se anuncia el fin de la pobreza en Madrid."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La visita de los epígonos modernistas y Don Latino a la redacción satiriza la frivolidad e hipocresía periodística.",
         "explanation_incorrect": "Es otra pieza del mosaico crítico contra las instituciones culturales."
       },
@@ -1241,12 +1241,12 @@
         "syllabus_ref": "Luces de Bohemia: Dificultad escénica",
         "statement": "¿Por qué Luces de Bohemia tardó décadas en estrenarse con normalidad en España tras su publicación?",
         "options": [
+          "Porque Valle-Inclán quemó el manuscrito.",
           "Por la complejidad técnica de sus 15 cambios escénicos, su ruptura estética radical y, posteriormente, las restricciones políticas y de censura.",
           "Porque estaba prohibido representar obras en español.",
-          "Porque solo tenía un personaje.",
-          "Porque Valle-Inclán quemó el manuscrito."
+          "Porque solo tenía un personaje."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Su estructura cinematográfica en 15 cuadros y su virulenta crítica política y social dificultaron su puesta en escena durante décadas.",
         "explanation_incorrect": "Hoy es un clásico absoluto del repertorio español."
       },
@@ -1258,8 +1258,8 @@
         "options": [
           "La creación de un espejo deformante (esperpento) que rompe el realismo y convierte la escena en denuncia crítica de la sociedad española.",
           "La consolidación del drama burgués moralizante.",
-          "El regreso al teatro neoclásico ilustrado.",
-          "Una comedia ligera de evasión."
+          "Una comedia ligera de evasión.",
+          "El regreso al teatro neoclásico ilustrado."
         ],
         "correct_index": 0,
         "explanation_correct": "Luces de Bohemia inaugura el teatro moderno en España mediante la estética del esperpento.",
@@ -1305,12 +1305,12 @@
         "syllabus_ref": "Tema 8.1: Lorca en su contexto",
         "statement": "¿En qué generación literaria y contexto histórico desarrolló Federico García Lorca su teatro de madurez?",
         "options": [
-          "En la Generación del 27, durante el periodo cultural de la Segunda República (1931–1939).",
-          "En el Neoclasicismo borbónico del siglo XVIII.",
+          "En la Transición democrática de los años ochenta.",
           "En el Romanticismo de 1835.",
-          "En la Transición democrática de los años ochenta."
+          "En la Generación del 27, durante el periodo cultural de la Segunda República (1931–1939).",
+          "En el Neoclasicismo borbónico del siglo XVIII."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Lorca (1898–1936) es figura clave de la Generación del 27 y vivió el impulso cultural de la Segunda República hasta su asesinato en 1936.",
         "explanation_incorrect": "Su obra dramática madura pertenece a los años treinta del siglo XX."
       },
@@ -1320,12 +1320,12 @@
         "syllabus_ref": "Tema 8.1: La Barraca",
         "statement": "¿Qué fue 'La Barraca', dirigida por Federico García Lorca?",
         "options": [
-          "Una compañía teatral universitaria ambulante que llevó el teatro clásico español por zonas rurales durante la Segunda República.",
+          "Una taberna marginal de Alfonso Sastre.",
           "Un corral de comedias del siglo XVII en Madrid.",
-          "Un grupo de teatro del absurdo fundado en París.",
-          "Una taberna marginal de Alfonso Sastre."
+          "Una compañía teatral universitaria ambulante que llevó el teatro clásico español por zonas rurales durante la Segunda República.",
+          "Un grupo de teatro del absurdo fundado en París."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La Barraca materializó el proyecto republicano de acercar el teatro clásico a los pueblos como herramienta social y pedagógica.",
         "explanation_incorrect": "Fue una iniciativa cultural universitaria de la Segunda República."
       },
@@ -1335,12 +1335,12 @@
         "syllabus_ref": "Tema 8.2: Poética de Lorca",
         "statement": "¿Qué síntesis define la poética teatral de Federico García Lorca?",
         "options": [
-          "La fusión de tradición popular española (canciones, ritmos, mundo rural) con simbolismo, surrealismo y modernidad escénica.",
-          "La copia estricta de la comedia burguesa de Benavente.",
           "La aplicación científica del naturalismo de Zola.",
+          "La copia estricta de la comedia burguesa de Benavente.",
+          "La fusión de tradición popular española (canciones, ritmos, mundo rural) con simbolismo, surrealismo y modernidad escénica.",
           "La exclusión total de la música y la poesía."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Lorca une lo popular y lo culto, creando un teatro poético y simbólico universal.",
         "explanation_incorrect": "Rechaza el naturalismo plano y convierte lo cotidiano en símbolo poético."
       },
@@ -1350,12 +1350,12 @@
         "syllabus_ref": "Tema 8.2: Conexiones teatrales",
         "statement": "¿Con qué teórico teatral europeo del siglo XX presenta afinidades el teatro lorquiano por su dimensión ritual, corporal y ceremonial?",
         "options": [
+          "Con Erwin Piscator.",
           "Con Antonin Artaud (además de influencias del simbolismo y surrealismo).",
-          "Con Leandro Fernández de Moratín.",
           "Con Émile Zola.",
-          "Con Erwin Piscator."
+          "Con Leandro Fernández de Moratín."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El uso de coros, música, repeticiones y tensión visceral acerca el teatro ritual de Lorca a la concepción ceremonial de Artaud.",
         "explanation_incorrect": "No sigue el racionalismo neoclásico ni el documentalismo de Piscator."
       },
@@ -1365,12 +1365,12 @@
         "syllabus_ref": "Tema 8.5: Tragedias rurales",
         "statement": "¿Qué tres obras componen las llamadas 'tragedias rurales' de madurez de García Lorca?",
         "options": [
-          "Bodas de sangre (1933), Yerma (1934) y La casa de Bernarda Alba (1936).",
+          "La malquerida, Señora ama y Los intereses creados.",
           "El público, Así que pasen cinco años y El maleficio de la mariposa.",
           "Luces de Bohemia, Divinas palabras y Cara de plata.",
-          "La malquerida, Señora ama y Los intereses creados."
+          "Bodas de sangre (1933), Yerma (1934) y La casa de Bernarda Alba (1936)."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Bodas de sangre, Yerma y La casa de Bernarda Alba forman el núcleo trágico rural de Lorca.",
         "explanation_incorrect": "El público y Así que pasen cinco años pertenecen a su teatro experimental/surrealista."
       },
@@ -1382,8 +1382,8 @@
         "options": [
           "El público y Así que pasen cinco años.",
           "Mariana Pineda y La zapatera prodigiosa.",
-          "Fuenteovejuna y El alcalde de Zalamea.",
-          "El triciclo y El tragaluz."
+          "El triciclo y El tragaluz.",
+          "Fuenteovejuna y El alcalde de Zalamea."
         ],
         "correct_index": 0,
         "explanation_correct": "El público y Así que pasen cinco años representan la vertiente vanguardista y surrealista más arriesgada de Lorca.",
@@ -1395,12 +1395,12 @@
         "syllabus_ref": "Yerma: Datos y argumento",
         "statement": "¿En qué año se estrenó Yerma y cuál es su conflicto central?",
         "options": [
-          "1934; el conflicto entre el deseo obsesivo de maternidad frustrada y la represión moral y emocional del entorno.",
-          "1913; el deseo de un padrastro por su hijastra.",
           "1953; unos soldados condenados a muerte.",
+          "1913; el deseo de un padrastro por su hijastra.",
+          "1934; el conflicto entre el deseo obsesivo de maternidad frustrada y la represión moral y emocional del entorno.",
           "1920; la última noche de un poeta ciego."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Estrenada en 1934, Yerma plantea la tragedia de una mujer estéril en un matrimonio sin amor ni deseo.",
         "explanation_incorrect": "Las otras fechas y argumentos corresponden a Benavente, Sastre y Valle-Inclán."
       },
@@ -1410,12 +1410,12 @@
         "syllabus_ref": "Yerma: Desenlace",
         "statement": "¿Cómo concluye trágicamente Yerma?",
         "options": [
-          "Yerma mata (estrangula) a su marido Juan durante la romería, destruyendo definitivamente cualquier posibilidad de tener un hijo y afirmando su propia esterilidad.",
-          "Yerma tiene finalmente un hijo con Víctor.",
           "Juan abandona el pueblo para irse a París.",
-          "Yerma ingresa felizmente en un convento."
+          "Yerma tiene finalmente un hijo con Víctor.",
+          "Yerma ingresa felizmente en un convento.",
+          "Yerma mata (estrangula) a su marido Juan durante la romería, destruyendo definitivamente cualquier posibilidad de tener un hijo y afirmando su propia esterilidad."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "En el clímax ritual de la romería, al confesar Juan que tampoco quiere hijos, Yerma lo mata y grita haber matado a su propio hijo.",
         "explanation_incorrect": "El desenlace es irreversiblemente trágico."
       },
@@ -1425,12 +1425,12 @@
         "syllabus_ref": "Yerma: Estructura",
         "statement": "¿Cómo se estructura externamente Yerma?",
         "options": [
-          "En tres actos, dividido cada uno en dos cuadros.",
-          "En quince escenas autónomas.",
           "En dos partes con salto de diez años.",
-          "En cinco actos neoclásicos."
+          "En cinco actos neoclásicos.",
+          "En quince escenas autónomas.",
+          "En tres actos, dividido cada uno en dos cuadros."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Consta de tres actos de dos cuadros cada uno, respondiendo a una progresión emocional y simbólica creciente.",
         "explanation_incorrect": "No tiene quince escenas ni cinco actos."
       },
@@ -1440,12 +1440,12 @@
         "syllabus_ref": "Yerma: Personajes",
         "statement": "¿Qué representa Juan, el marido de Yerma?",
         "options": [
+          "La rebeldía política revolucionaria.",
           "El orden social tradicional, el trabajo, la seguridad económica, el qué dirán y la represión del deseo.",
           "La libertad erótica y poética.",
-          "La rebeldía política revolucionaria.",
           "El criado gracioso."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Juan encarna la frialdad emocional, el encierro doméstico y la obsesión por la honra externa.",
         "explanation_incorrect": "El deseo y la posibilidad vital no realizada se asocian a Víctor."
       },
@@ -1455,12 +1455,12 @@
         "syllabus_ref": "Yerma: Personajes",
         "statement": "¿Qué función cumplen los personajes secundarios como las lavanderas o la Vieja pagana?",
         "options": [
+          "Son investigadores del futuro.",
           "Funcionan como voces colectivas que reflejan la presión social, la tradición, el juicio comunitario y las creencias populares.",
-          "Son espectadores ajenos que no hablan.",
           "Representan a la policía de Madrid.",
-          "Son investigadores del futuro."
+          "Son espectadores ajenos que no hablan."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "El coro de lavanderas y la Vieja cumplen una función casi coral clásica, amplificando la presión moral del pueblo.",
         "explanation_incorrect": "Los investigadores del futuro pertenecen a El tragaluz."
       },
@@ -1471,9 +1471,9 @@
         "statement": "¿Qué oposición espacial simbólica estructura Yerma?",
         "options": [
           "Los espacios abiertos y naturales (campo, arroyo, romería) frente a los espacios cerrados de la casa, que simbolizan opresión y esterilidad.",
-          "Una posada frente a un ministerio.",
           "Un sótano frente a un aeropuerto.",
-          "Un corral de comedias frente a un palacio."
+          "Un corral de comedias frente a un palacio.",
+          "Una posada frente a un ministerio."
         ],
         "correct_index": 0,
         "explanation_correct": "El contraste entre la casa cerrada (vigilada por Juan y sus hermanas) y el campo fértil subraya la prisión moral de Yerma.",
@@ -1485,12 +1485,12 @@
         "syllabus_ref": "Yerma: Tiempo dramático",
         "statement": "¿Qué carácter tiene el tiempo en Yerma?",
         "options": [
-          "Cíclico y ligado a los ritmos de la naturaleza (estaciones, fertilidad), reforzando la sensación de espera estéril y destino inevitable.",
+          "Completamente detenido en un segundo.",
           "Rigor cronometrado de diez horas nocturnas.",
-          "Fragmentado con saltos al siglo XXII.",
-          "Completamente detenido en un segundo."
+          "Cíclico y ligado a los ritmos de la naturaleza (estaciones, fertilidad), reforzando la sensación de espera estéril y destino inevitable.",
+          "Fragmentado con saltos al siglo XXII."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El paso de los años y las estaciones contrasta la fecundidad cíclica de la tierra con el cuerpo estéril de Yerma.",
         "explanation_incorrect": "Las diez horas nocturnas corresponden a El sí de las niñas."
       },
@@ -1500,12 +1500,12 @@
         "syllabus_ref": "Yerma: Símbolos naturales",
         "statement": "¿Qué simbolizan habitualmente el agua corriente, la leche y la sangre en el universo poético de Yerma?",
         "options": [
-          "La vida, la fecundidad, la pasión y el linaje frente a la sequedad, la roca y la arena de la esterilidad.",
           "La contaminación industrial de las ciudades.",
           "La riqueza monetaria de la burguesía.",
-          "El poder político de la monarquía."
+          "El poder político de la monarquía.",
+          "La vida, la fecundidad, la pasión y el linaje frente a la sequedad, la roca y la arena de la esterilidad."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Lorca construye un código simbólico telúrico donde agua y sangre encarnan la fertilidad y la fuerza vital.",
         "explanation_incorrect": "Son símbolos poéticos naturales ligados al deseo y la maternidad."
       },
@@ -1515,12 +1515,12 @@
         "syllabus_ref": "Yerma: Nombre de la protagonista",
         "statement": "¿Qué significa literalmente el nombre 'Yerma'?",
         "options": [
-          "Tierra estéril, árida, sin fruto ni cultivo.",
-          "Mujer alegre y despreocupada.",
+          "Estrella luminosa.",
           "Reina poderosa.",
-          "Estrella luminosa."
+          "Mujer alegre y despreocupada.",
+          "Tierra estéril, árida, sin fruto ni cultivo."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El propio nombre de la protagonista anticipa simbólicamente su destino trágico de esterilidad.",
         "explanation_incorrect": "'Yermo/a' significa terreno inhabitable o infecundo."
       },
@@ -1531,8 +1531,8 @@
         "statement": "¿Qué escena del Acto III culmina la dimensión ritual y mítica de Yerma?",
         "options": [
           "La romería en la ermita con la danza simbólica del Macho y la Hembra y los cantos de fertilidad.",
-          "Una reunión de negocios en un café.",
           "Una clase universitaria.",
+          "Una reunión de negocios en un café.",
           "Un interrogatorio judicial."
         ],
         "correct_index": 0,
@@ -1545,12 +1545,12 @@
         "syllabus_ref": "Yerma: Temas",
         "statement": "¿Por qué no busca Yerma un hijo fuera del matrimonio a pesar de que la Vieja se lo insinúa?",
         "options": [
-          "Porque su propio sentido rígido del honor y la moral tradicional la ata a Juan, intensificando su conflicto irresoluble.",
-          "Porque está enamorada locamente de Juan.",
           "Porque en realidad no quiere tener hijos.",
-          "Porque Juan se lo permite con otro hombre."
+          "Porque Juan se lo permite con otro hombre.",
+          "Porque su propio sentido rígido del honor y la moral tradicional la ata a Juan, intensificando su conflicto irresoluble.",
+          "Porque está enamorada locamente de Juan."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Yerma es víctima tanto de su deseo frustrado como de su propio código de honor y castidad.",
         "explanation_incorrect": "La contradicción entre deseo y honra hace imposible una salida."
       },
@@ -1560,12 +1560,12 @@
         "syllabus_ref": "Yerma: Lenguaje y estilo",
         "statement": "¿Qué combinación estilística caracteriza el diálogo de Yerma?",
         "options": [
-          "La mezcla de habla cotidiana rural con una intensa carga lírica, metáforas telúricas, repeticiones rítmicas, canciones y silencios.",
           "La prosa científica y técnica.",
+          "La ausencia de metáforas.",
           "El argot callejero marginal de los años sesenta.",
-          "La ausencia de metáforas."
+          "La mezcla de habla cotidiana rural con una intensa carga lírica, metáforas telúricas, repeticiones rítmicas, canciones y silencios."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "El lenguaje de Yerma es evocador y rítmico, elevando lo cotidiano a categoría poética y trágica.",
         "explanation_incorrect": "El argot marginal de los sesenta corresponde a Sastre."
       },
@@ -1575,12 +1575,12 @@
         "syllabus_ref": "Yerma: Hermanas de Juan",
         "statement": "¿Qué función cumplen las dos cuñadas de Yerma (las hermanas de Juan) en el Acto II?",
         "options": [
+          "Representan la libertad moderna.",
           "Actúan como vigilantes silenciosas que encarnan la reclusión, el control doméstico y la opresión moral.",
-          "Ayudan a Yerma a escapar con Víctor.",
           "Son personajes cómicos que cantan coplas alegres.",
-          "Representan la libertad moderna."
+          "Ayudan a Yerma a escapar con Víctor."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Su presencia constante y silenciosa convierte la casa en una cárcel moral para Yerma.",
         "explanation_incorrect": "Simbolizan la vigilancia represiva del orden familiar."
       },
@@ -1590,12 +1590,12 @@
         "syllabus_ref": "Tema 8.3: Temas recurrentes en Lorca",
         "statement": "¿Qué conflicto esencial atraviesa toda la obra dramática de García Lorca?",
         "options": [
-          "El choque entre el deseo individual (libertad, amor, instinto) y las normas sociales represivas (honor, moral, autoridad).",
           "La disputa entre científicos y astrólogos.",
-          "La sátira contra las comedias barrocas.",
-          "La crítica a los turistas en París."
+          "La crítica a los turistas en París.",
+          "El choque entre el deseo individual (libertad, amor, instinto) y las normas sociales represivas (honor, moral, autoridad).",
+          "La sátira contra las comedias barrocas."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "La tensión entre principio de placer/deseo y principio de autoridad/norma es el eje del universo lorquiano.",
         "explanation_incorrect": "Las demás opciones pertenecen a Calderón, Moratín y Mihura."
       },
@@ -1605,12 +1605,12 @@
         "syllabus_ref": "Yerma: Evolución de la protagonista",
         "statement": "¿Cómo evoluciona Yerma a lo largo de los tres actos?",
         "options": [
-          "Pasa de la esperanza ilusionada inicial a la obsesión angustiosa y, finalmente, a la desesperación trágica.",
           "Pasa de la tristeza a la alegría cómica.",
-          "Olvida su deseo de ser madre en el acto II.",
-          "Permanece indiferente ante su matrimonio."
+          "Permanece indiferente ante su matrimonio.",
+          "Pasa de la esperanza ilusionada inicial a la obsesión angustiosa y, finalmente, a la desesperación trágica.",
+          "Olvida su deseo de ser madre en el acto II."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Cada acto intensifica su frustración interior hasta desembocar en el crimen final.",
         "explanation_incorrect": "Su trayectoria es un descenso trágico hacia la desesperación."
       },
@@ -1635,12 +1635,12 @@
         "syllabus_ref": "Tema 8.5: Primeras obras de Lorca",
         "statement": "¿Qué drama histórico-lírico estrenó Lorca con éxito en 1927 antes de sus tragedias rurales?",
         "options": [
+          "El matrimonio Palavrakis.",
           "Mariana Pineda.",
-          "La taberna fantástica.",
           "Don Gil de las calzas verdes.",
-          "El matrimonio Palavrakis."
+          "La taberna fantástica."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Mariana Pineda (1927) ya combinaba lirismo poético y conflicto trágico en torno a la libertad.",
         "explanation_incorrect": "Las otras obras no son de Lorca."
       },
@@ -1650,12 +1650,12 @@
         "syllabus_ref": "Yerma: Las lavanderas",
         "statement": "¿Qué papel desempeña el coro de lavanderas al inicio del Acto II?",
         "options": [
+          "Anuncian la muerte de Juan antes de que ocurra.",
           "Comentan la situación de Yerma entre cantos rítmicos y murmullos, representando la voz pública, el cotilleo y la presión moral de la comunidad.",
           "Son amigas secretas que le regalan un hijo.",
-          "Discuten sobre política internacional.",
-          "Anuncian la muerte de Juan antes de que ocurra."
+          "Discuten sobre política internacional."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Las lavanderas combinan trabajo cotidiano, canto ritual y juicio social sobre la esterilidad de Yerma.",
         "explanation_incorrect": "Funcionan como coro popular que expone las habladurías del pueblo."
       },
@@ -1666,9 +1666,9 @@
         "statement": "¿Por qué la naturaleza en Yerma no es un simple decorado costumbrista?",
         "options": [
           "Porque refleja los estados emocionales de los personajes y simboliza la fertilidad negada a la protagonista.",
+          "Porque no se menciona nunca el campo.",
           "Porque está pintada con carteles brechtianos.",
-          "Porque ocurre dentro de una nave espacial.",
-          "Porque no se menciona nunca el campo."
+          "Porque ocurre dentro de una nave espacial."
         ],
         "correct_index": 0,
         "explanation_correct": "Lorca transforma elementos rurales reales (tierra, agua, rebaños, yerbas) en símbolos trágicos.",
@@ -1680,12 +1680,12 @@
         "syllabus_ref": "Tema 8.2: Influencia del surrealismo",
         "statement": "¿Qué rasgo conecta el teatro de Lorca con el surrealismo y el psicoanálisis?",
         "options": [
-          "La exploración de pulsiones profundas, deseos reprimidos, imágenes oníricas y símbolos irracionales.",
           "La defensa estricta de la razón ilustrada.",
-          "El respeto al decoro neoclásico.",
-          "La imitación fotográfica de la burguesía."
+          "La exploración de pulsiones profundas, deseos reprimidos, imágenes oníricas y símbolos irracionales.",
+          "La imitación fotográfica de la burguesía.",
+          "El respeto al decoro neoclásico."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Lorca indaga en los impulsos ocultos del deseo y el inconsciente mediante metáforas e imágenes poéticas.",
         "explanation_incorrect": "Se aleja de la razón ilustrada y del realismo fotográfico."
       },
@@ -1696,9 +1696,9 @@
         "statement": "¿Qué busca Yerma al acudir a la casa de Dolores y al cementerio?",
         "options": [
           "Rituales y remedios mágicos o populares contra la esterilidad, mostrando su desesperación creciente.",
+          "Un abogado para divorciarse.",
           "Dinero prestado para comprar tierras.",
-          "Un pasaporte para viajar a Francia.",
-          "Un abogado para divorciarse."
+          "Un pasaporte para viajar a Francia."
         ],
         "correct_index": 0,
         "explanation_correct": "La búsqueda de oraciones y ritos nocturnos subraya la angustia y el choque entre deseo y superstición.",
@@ -1712,8 +1712,8 @@
         "options": [
           "La presencia de un destino inevitable, la dimensión coral y un conflicto irresoluble que desemboca en catástrofe.",
           "El uso del verso griego antiguo.",
-          "La intervención de dioses olímpicos en máquina.",
-          "La unidad de lugar en un palacio ateniense."
+          "La unidad de lugar en un palacio ateniense.",
+          "La intervención de dioses olímpicos en máquina."
         ],
         "correct_index": 0,
         "explanation_correct": "Lorca reinterpreta la tragedia clásica desde una sensibilidad moderna y rural española.",
@@ -1725,12 +1725,12 @@
         "syllabus_ref": "Yerma: Subtítulo de la obra",
         "statement": "¿Cómo subtituló Federico García Lorca su obra Yerma?",
         "options": [
-          "'Poema trágico en tres actos y seis cuadros'.",
-          "'Esperpento en quince escenas'.",
+          "'Auto sacramental'.",
           "'Comedia de costumbres en prosa'.",
-          "'Auto sacramental'."
+          "'Esperpento en quince escenas'.",
+          "'Poema trágico en tres actos y seis cuadros'."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Lorca la definió como 'poema trágico', subrayando la unión inseparable entre lirismo y fatalidad.",
         "explanation_incorrect": "Las demás denominaciones pertenecen a Valle-Inclán, Moratín y Calderón."
       },
@@ -1740,12 +1740,12 @@
         "syllabus_ref": "Yerma: Silencios",
         "statement": "¿Qué función cumplen los silencios en Yerma?",
         "options": [
-          "Intensifican la represión, el deseo callado y la incomunicación entre Yerma y Juan.",
-          "Indican olvidos del actor.",
           "Sirven para cambiar el decorado neoclásico.",
-          "Tienen una función puramente cómica."
+          "Indican olvidos del actor.",
+          "Tienen una función puramente cómica.",
+          "Intensifican la represión, el deseo callado y la incomunicación entre Yerma y Juan."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Lo callado pesa tanto como lo cantado o dicho en la atmósfera opresiva del hogar.",
         "explanation_incorrect": "Los silencios refuerzan la tensión trágica."
       },
@@ -1756,9 +1756,9 @@
         "statement": "¿Qué suceso trágico truncó la vida y carrera de Federico García Lorca en 1936?",
         "options": [
           "Su asesinato al inicio de la Guerra Civil española.",
-          "Su muerte natural a los noventa años en Madrid.",
+          "Un accidente marítimo.",
           "Su exilio definitivo en París en 1828.",
-          "Un accidente marítimo."
+          "Su muerte natural a los noventa años en Madrid."
         ],
         "correct_index": 0,
         "explanation_correct": "Lorca fue fusilado en agosto de 1936, simbolizando la fractura cultural provocada por la Guerra Civil.",
@@ -1771,9 +1771,9 @@
         "statement": "¿Cómo se sitúa el personaje de Yerma entre la psicología y el símbolo?",
         "options": [
           "Posee profundidad emocional humana, pero al mismo tiempo encarna una fuerza universal: el deseo frustrado frente a la esterilidad y la norma.",
-          "Es una caricatura grotesca sin emociones.",
+          "Es un ente abstracto sin nombre.",
           "Es un personaje tipo cómico de capa y espada.",
-          "Es un ente abstracto sin nombre."
+          "Es una caricatura grotesca sin emociones."
         ],
         "correct_index": 0,
         "explanation_correct": "Los personajes lorquianos combinan encarnadura humana y proyección simbólica universal.",
@@ -1785,12 +1785,12 @@
         "syllabus_ref": "Yerma: Condición de la mujer",
         "statement": "¿Qué denuncia social subyace en Yerma respecto a la condición de la mujer en la sociedad tradicional?",
         "options": [
+          "Que el matrimonio garantiza siempre la realización personal.",
           "Que la mujer queda reducida a esposa y madre, encerrada en el hogar, sin libertad para elegir su destino ni vivir su deseo.",
           "Que las mujeres tienen demasiado poder político en el pueblo.",
-          "Que el matrimonio garantiza siempre la realización personal.",
           "Que las mujeres no deben trabajar."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La obra evidencia cómo la moral patriarcal asfixia el cuerpo, la voz y el deseo femenino.",
         "explanation_incorrect": "El conflicto nace precisamente de la falta de autonomía femenina."
       },
@@ -1800,12 +1800,12 @@
         "syllabus_ref": "Yerma: Comparación con Valle-Inclán",
         "statement": "¿En qué se distingue la ruptura del realismo en Lorca frente a Valle-Inclán?",
         "options": [
-          "Valle-Inclán deforma la realidad hacia lo grotesco y caricaturesco (esperpento); Lorca la eleva y poetiza mediante el símbolo, el lirismo y la tragedia ritual.",
           "Lorca deforma grotescamente y Valle-Inclán escribe tragedias líricas.",
-          "Ambos escriben comedias burguesas de salón.",
-          "Ninguno rompe con el realismo."
+          "Valle-Inclán deforma la realidad hacia lo grotesco y caricaturesco (esperpento); Lorca la eleva y poetiza mediante el símbolo, el lirismo y la tragedia ritual.",
+          "Ninguno rompe con el realismo.",
+          "Ambos escriben comedias burguesas de salón."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "Son las dos grandes vías renovadoras de los años 20-30: el espejo deformante esperpéntico frente al teatro poético-trágico.",
         "explanation_incorrect": "Ambos superan el realismo tradicional por caminos estéticos distintos."
       },
@@ -1815,12 +1815,12 @@
         "syllabus_ref": "Yerma: Primera escena",
         "statement": "¿Con qué imagen simbólica comienza el Acto I de Yerma mientras ella duerme?",
         "options": [
-          "Con una escena onírica en la que un pastor lleva de la mano a un niño vestido de blanco, simbolizando su anhelo de maternidad.",
-          "Con un duelo a espada entre Juan y Víctor.",
+          "Con la llegada de unos científicos del futuro.",
           "Con una discusión sobre política en una taberna.",
-          "Con la llegada de unos científicos del futuro."
+          "Con una escena onírica en la que un pastor lleva de la mano a un niño vestido de blanco, simbolizando su anhelo de maternidad.",
+          "Con un duelo a espada entre Juan y Víctor."
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "El cuadro onírico inicial introduce desde el primer instante la obsesión y el sueño maternal de Yerma.",
         "explanation_incorrect": "Los científicos del futuro pertenecen a El tragaluz."
       },
@@ -1830,12 +1830,12 @@
         "syllabus_ref": "Yerma: Estructura de cuadros",
         "statement": "¿Por qué la progresión de Yerma responde más a una lógica simbólica y emocional que a una causalidad realista estricta?",
         "options": [
-          "Porque avanza mediante situaciones, coros, ritos y variaciones que intensifican la obsesión interior más que por giros externos de intriga.",
+          "Porque termina antes de plantear el conflicto.",
           "Porque carece de diálogo.",
           "Porque cambia de protagonista en cada cuadro.",
-          "Porque termina antes de plantear el conflicto."
+          "Porque avanza mediante situaciones, coros, ritos y variaciones que intensifican la obsesión interior más que por giros externos de intriga."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "La estructura rítmica y ceremonial acompaña el crescendo emocional hacia la catástrofe.",
         "explanation_incorrect": "Yerma es la protagonista absoluta de principio a fin."
       },
@@ -1845,12 +1845,12 @@
         "syllabus_ref": "Yerma: Papel de la Vieja pagana",
         "statement": "¿Qué visión del mundo representa la Vieja 1ª frente a Yerma?",
         "options": [
+          "El racionalismo ilustrado.",
           "Una sabiduría vitalista, terrenal y natural que vincula la fecundidad al placer y al deseo amoroso, frente a la frialdad del matrimonio de Yerma.",
           "La devoción religiosa estricta.",
-          "El racionalismo ilustrado.",
           "La indiferencia urbana."
         ],
-        "correct_index": 0,
+        "correct_index": 1,
         "explanation_correct": "La Vieja recuerda que los hijos nacen del deseo y la alegría corporal, no de la obligación triste.",
         "explanation_incorrect": "Es una voz pagana y vitalista ligada a la tierra."
       },
@@ -1860,12 +1860,12 @@
         "syllabus_ref": "Tema 8.5: Bodas de sangre y Bernarda Alba",
         "statement": "¿Qué elemento común une a Yerma con Bodas de sangre y La casa de Bernarda Alba?",
         "options": [
-          "El protagonismo femenino en un entorno rural opresivo donde el deseo choca trágicamente con la norma social y el honor.",
-          "El humor absurdo de posguerra.",
           "La ambientación en el París de los años sesenta.",
-          "El uso exclusivo de la prosa documental."
+          "El humor absurdo de posguerra.",
+          "El uso exclusivo de la prosa documental.",
+          "El protagonismo femenino en un entorno rural opresivo donde el deseo choca trágicamente con la norma social y el honor."
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "explanation_correct": "Las tres tragedias rurales comparten el protagonismo de mujeres atrapadas entre pasión y represión.",
         "explanation_incorrect": "París años sesenta corresponde a Ninette."
       },
@@ -1875,12 +1875,12 @@
         "syllabus_ref": "Yerma: Frase final",
         "statement": "¿Qué proclama Yerma en sus últimas palabras tras matar a Juan?",
         "options": [
-          "'¡Marchita, marchita, pero segura! Ahora sí que lo sé de cierto... Yo misma he matado a mi hijo.'",
-          "'Ahora seré libre para casarme con Víctor.'",
           "'Todo ha sido un sueño de palacio.'",
+          "'Ahora seré libre para casarme con Víctor.'",
+          "'¡Marchita, marchita, pero segura! Ahora sí que lo sé de cierto... Yo misma he matado a mi hijo.'",
           "'Fuenteovejuna lo hizo.'"
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation_correct": "Con lucidez atroz, Yerma asume que al matar a su marido ha clausurado para siempre su única posibilidad legítima de ser madre.",
         "explanation_incorrect": "Las otras frases pertenecen a Calderón y Lope."
       },
@@ -1891,9 +1891,9 @@
         "statement": "¿Cuál es la gran aportación de Yerma al teatro contemporáneo?",
         "options": [
           "Elevar un conflicto íntimo y cotidiano a tragedia poética y ritual universal mediante el símbolo, la música y el lirismo.",
-          "Introducir la comedia de enredo urbana.",
           "Consolidar el naturalismo científico.",
-          "Crear el teatro documento político."
+          "Crear el teatro documento político.",
+          "Introducir la comedia de enredo urbana."
         ],
         "correct_index": 0,
         "explanation_correct": "Yerma es una cumbre del teatro poético europeo del siglo XX.",
